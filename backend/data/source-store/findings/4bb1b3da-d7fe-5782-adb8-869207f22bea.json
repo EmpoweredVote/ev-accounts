@@ -1,6 +1,114 @@
 {
   "politician_id": "4bb1b3da-d7fe-5782-adb8-869207f22bea",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b645403057ac22eb3cb9eee0cad6452b8b32ad152cf84f91241c4bb75e3c911c",
+      "kind": "own-words",
+      "url": "https://www.mcfarlandforsheriff.org/priorities",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "When we protect life at every stage, we strengthen our entire community.",
+      "note": "Own campaign site, page with the priorities, campaign of 2026 for county sheriff. Abortion is not named: the section is about crimes against children and detectives. A local news story of January 2026 says that the campaign \"centers on protecting life at every stage\", in words that are not a quote (https://max983.net/2026/01/mcfarland-officially-files-for-sheriff/).",
+      "subjects": [
+        "protecting life"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 68: search for own words and acts",
+        "fetched_at": "2027-01-02T09:58:21.142Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4f242d30fec01716e1dd0c905e6f413794eae579212e68b4c14bf9c44a65b70b",
+      "kind": "own-words",
+      "url": "https://www.mcfarlandforsheriff.org/priorities",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "I strongly support the Second Amendment and believe law-abiding citizens have the right to protect themselves and their families. I will never support any effort to infringe upon this constitutional right.",
+      "note": "Own campaign site, page with the priorities, campaign of 2026 for county sheriff. No gun law is named.",
+      "subjects": [
+        "Second Amendment",
+        "gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 68: search for own words and acts",
+        "fetched_at": "2027-01-02T09:58:21.142Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a4e42574571b7b9f3f35fb0415c4f7c5afa7cf6bfb674b210d9e8442b0abf7e4",
+      "kind": "own-words",
+      "url": "https://www.mcfarlandforsheriff.org/priorities",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "As your Sheriff, I will work cooperatively with federal agencies to enforce existing laws, including immigration enforcement. I believe in the rule of law, and that applies to everyone. When federal partners need local assistance in enforcing immigration statutes, I will support those efforts while ensuring our Department remains focused on public safety and serving all members of our community.",
+      "note": "Own campaign site, page with the priorities, campaign of 2026 for county sheriff. Asylum is not named.",
+      "subjects": [
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 68: search for own words and acts",
+        "fetched_at": "2027-01-02T09:58:21.142Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df2b0bde9035b446a4cbdfe797bce6e2d72b3c88344026d2b11301bcdf461ab7",
+      "kind": "record",
+      "url": "https://www.bourbon-in.gov/download_file/257/228",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Ordinance 2024-03, Solar Panels: passed",
+      "local_record": true,
+      "note": "Bourbon Town Council, April 9, 2024: yea (tally 3–0), as a member of the council. The three members were present and the minutes give 3 ayes; they do not list the names at the vote. The final text was not found. The minutes of October 10, 2023 say that the plan commission asked for an ordinance to limit solar panel installation to roofs only. A news story of March 2024 says that the changed ordinance has rules on types, size, height, permits and removal, and a fine. Oil, gas and coal are not named.",
+      "subjects": [
+        "solar energy",
+        "zoning"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 68: search for own words and acts",
+        "fetched_at": "2027-01-02T09:58:54.489Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5887af50869b354b22505375ae6ee9d16d5e0ac1866ce910a4da6ad770af0d5",
+      "kind": "record",
+      "url": "https://www.bourbon-in.gov/download_file/217/228",
+      "date": "2023-11-14",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Motion to send Ordinance 2023-11 on solar panels back to the plan commission: passed",
+      "local_record": true,
+      "note": "Bourbon Town Council, November 14, 2023: yea (tally 3–0), as a member of the council; this person seconded the motion. A news story says that the ordinance allowed solar panels on homes only flat on the roof, and that the motion asked for more liberal rules for the area within two miles of the town (https://max983.net/2023/11/bourbon-town-council-holds-sends-solar-ordinance-back-to-plan-commission). Oil, gas and coal are not named. The minutes are a scan, read by machine.",
+      "subjects": [
+        "solar energy",
+        "zoning"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 68: search for own words and acts",
+        "fetched_at": "2027-01-02T09:58:54.489Z",
+        "method": "ocr"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +139,283 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 1,
+      "at": "2027-01-02T09:58:21.142Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 1,
+      "at": "2027-01-02T09:58:21.142Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 1,
+      "at": "2027-01-02T09:58:21.142Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.142Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.142Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.143Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.143Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.143Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.143Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T09:58:21.143Z",
+      "by": "late additions, step 68: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Les McFarland Marshall County Indiana sheriff oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Les McFarland Marshall County Indiana sheriff Plymouth candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "67 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "a member of the Bourbon town council for about 15 years: 99 sets of minutes, 2020 to 2026, searched for the words of the topics (69 are scans, read by machine)",
+        "gap: the minutes before 2020 are not on the town's site",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "pages of other places named Marshall in other states were left out",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/voter-guide/indiana/marshall-county",
+        "closed to our tools: https://www.wndu.com/2026/05/06/les-mcfarland-wins-republican-primary-marshall-county-sheriff/"
+      ],
+      "found": 2,
+      "at": "2027-01-02T09:58:54.489Z",
+      "by": "late additions, step 68: search for own words and acts"
     }
   ]
 }
