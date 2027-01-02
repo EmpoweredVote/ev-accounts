@@ -1,6 +1,89 @@
 {
   "politician_id": "cee86191-773c-4aaa-ac54-c220ff0aa270",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c385a08bf26005dfe69261bcb2e7dcb6958c59ed60c6470b9774c912d6c1b3c8",
+      "kind": "own-words",
+      "url": "https://vote4nydia.com/policies",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’ll protect your voting access and stop the pay to play politics that is the norm in Tarrant County right now. ​ The Issue: Closing 30% of polling locations is unacceptable.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "polling places",
+        "access to voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.427Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a3f74bd475d378f7a882e21155963231e087e4dffebf3c12a66c1f4b9f0657cf",
+      "kind": "own-words",
+      "url": "https://vote4nydia.com/values",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "They've made voting harder rather than easier. They've reduced public comment to one meeting per month at 10 am making it challenging for working families to participate. They continue to create barriers between us and our county government. ​ The Question: If you can't easily vote or speak, how can you hold power accountable? Democracy only works when participation is prioritized, not obstructed.",
+      "note": "Own campaign website. On the county board.",
+      "subjects": [
+        "access to voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.427Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b03f6fd4894738fce52d8b9d68b0608d46d63a3feab58db936355a3a4613da15",
+      "kind": "own-words",
+      "url": "https://vote4nydia.com/policies",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I'll advocate for fair property taxes so we can increase healthcare access and invest in child care.",
+      "note": "Own campaign website. Who should pay for care is not named.",
+      "subjects": [
+        "access to care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.427Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "49120646780c165dbcbd871860902af7d39a5690ee66407eab0aa7108c37c9d0",
+      "kind": "own-words",
+      "url": "https://vote4nydia.com/values",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Current leadership recklessly outsourced health and human services on top of making cuts to our county hospital district budget, leaving our most vulnerable neighbors without the support systems we all need.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "county hospital district",
+        "public health services"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.427Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +114,281 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: this person's own answers may be on a page that is closed to our tools",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.keranews.org/elections-2026/2026-03-04/democrat-nydia-cardenas-looks-to-face-republican-manny-ramirez-for-northwest-tarrant-seat",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://bluevoterguide.org/fr/TX/candidate_Nydia_Cardenas/720089",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.426Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.426Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "a voter guide says in its own words that this person is against money for the county's partnership with ICE; the own site has no such words; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://dallasexpress.com/?p=300226",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.426Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 2,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.keranews.org/elections-2026/2026-03-04/democrat-nydia-cardenas-looks-to-face-republican-manny-ramirez-for-northwest-tarrant-seat",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://bluevoterguide.org/fr/TX/candidate_Nydia_Cardenas/720089",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.keranews.org/elections-2026/2026-03-04/democrat-nydia-cardenas-looks-to-face-republican-manny-ramirez-for-northwest-tarrant-seat",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://bluevoterguide.org/fr/TX/candidate_Nydia_Cardenas/720089",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 2,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Nydia Cardenas Tarrant County Texas commissioner same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Nydia Cardenas Tarrant County Texas commissioner Fort Worth candidate 2026 campaign website questionnaire",
+        "19 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://fortworthreport.org/2026/10/04/nydia-cardenas-democratic-nominee-for-tarrant-county-commissioner-precinct-4/",
+        "closed to our tools: https://fortworthreport.org/2026/03/04/3-democrats-on-primary-ballot-to-represent-northwest-tarrant-county-on-commissioners-court/",
+        "closed to our tools: https://ballotpedia.org/Nydia_Cardenas",
+        "closed to our tools: https://www.kera.org/2026/10/07/incumbent-manny-ramirez-faces-nydia-cardenas-in-tarrant-county-commissioner-precinct-4-race/"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.427Z",
+      "by": "late additions, step 56: search for own words and acts"
     }
   ]
 }

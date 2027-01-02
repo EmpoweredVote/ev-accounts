@@ -1,6 +1,70 @@
 {
   "politician_id": "fb9afbd5-a74b-41c7-b943-a24b71a5a9d2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7fa3f8edcc10dbe56f3b298fd4d4312591d9a47075088c9ae5f811bf09ba2821",
+      "kind": "own-words",
+      "url": "https://www.heraldextra.com/news/2026/jun/10/utah-county-clerk-candidate-corey-astill-discusses-campaign-with-daily-herald/",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "The bottom line is, we are not seeing widespread fraud, and he’s claimed that — that’s what he ran on — and it’s just not true,” Astill said. “It’s not true. That’s not what we’re seeing. It would be something if we were seeing that, and we would need to address it, but we are not, and so I think that it completely undermines the system. It completely undermines trust in elections.",
+      "note": "Words to a newspaper on mail ballots and voter fraud in the county; the newspaper puts a few of its own words in between.",
+      "subjects": [
+        "mail ballots",
+        "election integrity",
+        "voter fraud"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.443Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "63cdd7f5fca2cae14d79bc4495a68875da160804f74ed18afe3806bdfb58f63b",
+      "kind": "own-words",
+      "url": "https://www.heraldextra.com/news/2026/jun/10/utah-county-clerk-candidate-corey-astill-discusses-campaign-with-daily-herald/",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "We can actually do a little bit better. We can help the voters. We can do better customer service,” he said. “That’s entirely different than spending every legislative session being up there bashing mail-in ballots, making it basically a crusade to get rid of mail-in ballots, to make it harder to vote by mail.",
+      "note": "Words to a newspaper on what the county clerk's office should do.",
+      "subjects": [
+        "mail ballots"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.443Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "795fe6555fe14a234be30e413dcb032391ea15f8ab39133fdf9bb49e8a144522",
+      "kind": "own-words",
+      "url": "https://coreyastill.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Utah County deserves a Clerk who prioritizes the integrity of our elections without injecting personal agendas or creating unnecessary barriers for voters. I’ve spent my career fighting for efficient government and conservative values, and I’m running to ensure every voice is heard fairly and securely.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "election integrity",
+        "barriers for voters"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.443Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +95,251 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.abc4.com/news/wasatch-front/deputy-elections-controversial-activist/amp/",
+        "closed to our tools: https://www.sltrib.com/news/politics/2026/06/12/kai-schwemmers-hiring-by-utah/?ct=1781525897186",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.442Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://sltrib.com/news/politics/2026/10/23/utah-county-clerk-sent-incorrect/",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 3,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "own words say there is no widespread fraud in the county; the election of 2020 is not named; not filed here",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sltrib.com/news/politics/2026/06/12/kai-schwemmers-hiring-by-utah/?ct=1781525897186",
+        "closed to our tools: https://sltrib.com/news/politics/2026/10/23/utah-county-clerk-sent-incorrect/",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "a newspaper gives a view on ranked-choice voting in the reporter's words; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.deseret.com/utah/2023/9/20/23882574/why-lehi-recounted-primary-election-results/",
+        "closed to our tools: https://vote.utahcounty.gov/cms/uploads/2026_Primary_NEW_Sample_Ballot_bc20f40434.pdf",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Corey Astill Utah County clerk same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Corey Astill Utah County clerk elections candidate 2026 campaign website questionnaire",
+        "21 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.sltrib.com/news/politics/2026/06/12/kai-schwemmers-hiring-by-utah/?ct=1781525897186",
+        "closed to our tools: https://www.sway.co/candidate/corey-astill-18703c12-4920-4b8a-bb9d-45a1ded6cbf1"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.443Z",
+      "by": "late additions, step 56: search for own words and acts"
     }
   ]
 }
