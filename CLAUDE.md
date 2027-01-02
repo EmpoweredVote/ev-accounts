@@ -185,7 +185,9 @@ It reads the shared copy (`essentials.bill_text_documents`, CA_0776) and downloa
 `npm run page --prefix backend -- save --url <address> --topic <key> --people <id>`, never with a script of your own. Cite the original
 address, never our copy. Rules: `.claude/skills/season-topic-prep/SOURCE-STORE.md` § "Web pages".
 
-Need council, county or school-board minutes or packets? Ask `npm run local-record:documents --prefix backend -- --scopes` first (`SOURCE-STORE.md`, § "Local votes and documents").
+Need council, county or school-board votes, minutes or files? `npm run council --prefix backend -- "<Place, ST>" --words "<phrase>"`: it looks in our own documents, then in the
+place's record system, and its last line says what was and was not read. Never a fetch script of your own (`SOURCE-STORE.md`, § "Council, county and school-board records"). Only our own
+documents: `npm run local-record:documents --prefix backend -- --scopes`.
 
 ## Compass chairs are five distinct stances, not a polarity rating
 

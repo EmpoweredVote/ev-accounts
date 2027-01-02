@@ -86,7 +86,8 @@ If they are on a race, also `extract-otr.mjs --race <race_id> --names "Full Name
 
 `scripts/record-topics/candidate-record-items.ts`. 🔴 A candidate item is a LEAD, never evidence.
 🔴 For a `local` or `school` politician, run it and look in the documents we hold
-(`npm run local-record:documents --prefix backend -- --scopes`) before any web search. Optional for the other levels.
+(`npm run local-record:documents --prefix backend -- --scopes`), then ask the place's record system (`npm run council --prefix backend -- "<Place, ST>" --words "<phrase>"`),
+before any web search. Optional for the other levels.
 
 ## STEP 1 — Research each politician yourself → Read `reference/step1-research-contract.md`
 

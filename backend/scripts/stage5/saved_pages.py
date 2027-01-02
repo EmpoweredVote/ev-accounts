@@ -9,7 +9,8 @@
   check  --topic <key>         exit 1 while a saved page of this topic is not in the store (part of closing a topic)
   verify                       read every file back from the store that was not read back yet, and compare its sha256
   link   [--people <file of ids>] [--write] [--out <tsv>]     point findings at our copy of their page, where their words stand on it
-  tidy   [--go] [--hours 24]   delete the originals (.html .htm .raw .pdf) in saved-pages/ that the store gave back whole; every .txt stays
+  tidy   [--go] [--hours 24]   delete the originals (.html .htm .raw .pdf) in saved-pages/ that the store gave back whole; every .txt stays.
+                               The same for html/orig-<hash>.html in a topic's search folder, once nothing in that folder changed for 24 hours
   original --url <address> [--quote "<words>"] --out <file>   bring back the page as it came, to look at it
   copy-of --url <address> [--quote "<words>"]     the sha256 of our copy, for a finding's provenance.saved_copy
 
@@ -240,8 +241,8 @@ def network_was_down(F, silent):
     return back * 4 >= len(some)   # one or two that come back are slow sites, not a drop
 
 
-def save(root, research, a):
-    """Fetch, keep, send. One line a page: SAVED, or why not."""
+def save(root, research, a, fetcher=None):
+    """Fetch, keep, send. One line a page: SAVED, or why not. `fetcher`: for a command that has read the page already (council/ask.py)."""
     want = [(u, a.people or '') for u in a.url or []]
     if a.urls:
         with open(a.urls, encoding='utf-8') as f: want += [((x := l.rstrip('\n').split('\t'))[0].strip(), x[1] if len(x) > 1 else a.people or '') for l in f if l.strip()]
@@ -254,7 +255,7 @@ def save(root, research, a):
     today = datetime.date.today().isoformat()
     d = os.path.realpath(a.dir or os.path.join(research, 'saved-pages', a.topic))
     if not d.startswith(os.path.realpath(research) + os.sep): sys.exit(f'--dir must be inside the research folder: {d}')
-    os.makedirs(d, exist_ok=True); F = ps.Fetcher(); out, hand = [], []; dead = []
+    os.makedirs(d, exist_ok=True); F = fetcher or ps.Fetcher(); out, hand = [], []; dead = []
 
     def one(x):
         u, p = x; robots, code, body, final = F.page(ps.clean_address(u))
@@ -368,6 +369,26 @@ def copy_of(a):
     print('no copy' if not hits else 'the words are on none of our copies', file=sys.stderr); return 1
 
 
+SEARCH_ORIGINAL = re.compile(r'orig-[0-9a-f]{24}\.html$')   # <unit>/html/orig-<hash of the address>.html, kept by a topic's search for the links on the page
+QUIET = 24 * 3600
+
+
+def search_originals(research):
+    """(path, None or why it stays) of the page originals that topics' searches keep outside saved-pages/. The scripts fetch a missing one from the
+    store before they read it (need_links), but not in the middle of a run: a unit where any file changed in the last 24 hours is left alone."""
+    for d, ds, fs in os.walk(os.path.realpath(research)):
+        ds[:] = [x for x in ds if x not in ('saved-pages', 'legiscan-cache', 'bill-history', 'node_modules') and not x.startswith('.')]
+        mine = [f for f in fs if SEARCH_ORIGINAL.match(f)] if os.path.basename(d) == 'html' else []
+        if not mine: continue
+        newest = 0
+        for u, _, names in os.walk(os.path.dirname(d)):
+            for x in names:
+                try: newest = max(newest, os.lstat(os.path.join(u, x)).st_mtime)
+                except FileNotFoundError: newest = time.time()   # it went away while we looked: somebody works here
+        busy = 'a search worked here in the last 24 hours' if time.time() - newest < QUIET else None
+        for f in mine: p = os.path.join(d, f); yield p, 'a link' if os.path.islink(p) else busy
+
+
 def tidy(root, research, a):
     """Delete originals that the store holds and gave back whole. Anything else stays, and is counted by its reason."""
     top = os.path.join(os.path.realpath(research), 'saved-pages'); store = ps.open_store(); todo, stay = [], {}
@@ -383,9 +404,13 @@ def tidy(root, research, a):
             elif os.path.relpath(s, os.path.realpath(research)) in wait: stays(p, 'waits for the store')
             elif os.lstat(p).st_mtime > young: stays(p, f'saved in the last {a.hours:g} hours')
             else: todo.append(p)
+    search = set()
+    for p, why in search_originals(research):
+        if why: stays(p, why)
+        else: search.add(p); todo.append(p)
     def shas(p):
         out = []
-        for x in (p, os.path.splitext(p)[0] + '.txt'):
+        for x in (p,) if p in search else (p, os.path.splitext(p)[0] + '.txt'):   # a search original has no text of the same name; its own bytes are the proof
             with open(x, 'rb') as f: out.append(hashlib.file_digest(f, 'sha256').hexdigest())
         return out
     unread = {s for s, _ in store.unverified()}; n = size = 0

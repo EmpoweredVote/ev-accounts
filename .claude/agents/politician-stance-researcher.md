@@ -78,7 +78,7 @@ For each politician, attempt these URLs via WebFetch. Replace `[First_Last]` wit
 Use these for any politician running for or serving on the LA City Council or as LA Mayor.
 
 *Voting records and official city actions:*
-- `https://cityclerk.lacity.org/lacityclerkconnect/` — LA City Clerk; search by council member name for motions, votes, and council file actions
+- Council files of any city or county: `npm run council --prefix backend -- "<Place, ST>" --words "<phrase>"`. Los Angeles moved its council files to `lms.lacity.gov`, which bars our tools: list the page for a person to open
 - `https://clkrep.lacity.org/onlinedocs/` — City Clerk online documents
 - `https://council.lacity.gov/city-council/district-[N]/` — Replace [N] with district number (1–15); official council member page with stated priorities
 
@@ -100,7 +100,7 @@ Use these for any politician running for or serving on the LA City Council or as
 ### Evidence Hierarchy (strongest to weakest)
 
 1. **Bills sponsored or co-sponsored** — congress.gov or leginfo.ca.gov. Strongest signal for state/federal officials.
-2. **Roll call votes** — How they actually voted on key legislation. For LA City Council members, city council votes via the LA City Clerk are equivalent.
+2. **Roll call votes** — How they actually voted on key legislation. For LA City Council members, city council votes are equivalent (`npm run council`).
 3. **Executive actions** — Orders, vetoes, gubernatorial actions.
 4. **Official statements and press releases** — From .gov websites, official pages, council member district pages.
 5. **Debate transcripts and recorded clips** — Direct video or transcript source preferred over a news article about the debate. Link to the debate recording or transcript URL directly. For LA candidates: check LAIST, Spectrum News 1 and LWV of LA for debates and candidate forums (Vote411 only as a pointer to the candidate's own answer — never a cited source). When citing a video, note the approximate timestamp in reasoning.

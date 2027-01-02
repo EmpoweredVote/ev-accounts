@@ -89,7 +89,26 @@ npm run local-record:documents --prefix backend -- --scope <scope> [--from D] [-
 - The words around a hit may be another speaker's, or a packet's draft. Read who says it before you credit anyone.
 - Cite the official address on the file's `#` line, never our copy. Votes come from minutes or a memorandum; a packet
   or a passage marked `[agenda …]` is written before the meeting and proves no vote.
-- A place that is not in `--scopes`: search its official site as before.
+
+## Council, county and school-board records: `npm run council`
+
+🔴 **One command for every place.** It looks in the documents above, then in the record system that the place uses, and saves the pages it cites:
+
+```bash
+npm run council --prefix backend -- "Duluth, MN" --words "tenant" [--words "renter"] [--from D] [--to D] --topic <key> --person <uuid>
+npm run council --prefix backend -- "Duluth, MN" --file 25-016-O --text      # one file by its number, with its text
+npm run council --prefix backend -- ALL --words "same-sex marriage" --topic <key>      # every place that has a reader, for co-sponsors
+```
+
+- **Write a county with the word County.** Many cities and counties share a name.
+- **Read the last line, and carry it into your notes in those words.** Only `NO MATCH` means searched and not there. `RECORDS DO NOT GO THAT FAR`,
+  `CLOSED TO US`, `COULD NOT CHECK` and `PLACE UNKNOWN` are gaps, never "nothing found".
+- `NO MATCH` covers what the `NOTE` lines say was searched. Legistar is searched by title only: try the words a clerk would write, or the file's number.
+- `COULD NOT CHECK … no reader yet`: read the page it names with `npm run page -- save`, one meeting at a time. Never write a loop or a fetch script.
+- `CLOSED TO US`: put the page it names on the list for a person to open. Never send another browser name or header to get in.
+- A vote under `NAMES WORKED OUT` was not printed by name: say so in the finding. A record with no names says where the minutes are.
+- Cite the `cite:` page or the page of the vote, never the data service.
+- `PLACE UNKNOWN`, and you found the system yourself: add the line to `backend/data/council-places.json` with how you know that it is this place's.
 
 ## The topic-list hash
 
@@ -222,9 +241,12 @@ a voter guide questionnaire asks about ten topics at once.
 - **The originals leave the Mac, the texts stay** (2026-12-29: originals were 10 GB of the 11 GB). `npm run page -- verify`, then
   `npm run page -- tidy --go`, deletes each `.html` / `.pdf` / `.raw` in `saved-pages/` that the store gave back byte for byte and that is
   older than 24 hours. Run both when a topic closes. While a topic runs, the topic runner does it: before each step it starts
-  `npm run page -- clean --hours 12 --go` (both commands in one, one at a time on the Mac) in the background, because two topics saved 19 GB of
+  `npm run page -- clean --hours 3 --go` (both commands in one, one at a time on the Mac) in the background, because two topics saved 19 GB of
   pages in one night (2026-12-30). A topic worked without the runner needs that command by hand, once a day. A missing original is normal and never means that the page was not saved. To look at
   the page itself (a circled answer, a highlight): `npm run page -- original --url "<address>" --out <file>`.
+- **A search's own originals leave too** (2027-01-01: 4.2 GB stood in the search folders of two topics, 99% of it in the store). `tidy` and `clean` also
+  take `<unit>/html/orig-<hash>.html` under any topic folder, when the store gave the same bytes back and nothing in that unit changed for 24 hours.
+  A script that reads links from such a file first brings missing ones back (`need_links` in the search's `pg.py`, or `page -- original`). Never read a missing one as "no links".
 - **HTML is stored compressed** (gzip, since 2026-12-30), under the page's own sha256. Our commands unpack it. A file taken from the bucket
   another way may be gzip although its name ends in `.html`; code older than PR "HTML stored as gzip" reads it as NOT MATCHING: merge master.
 - 🔴 **Cite the original address, always.** Our copy is private, for research and proof: never link it, never show it to a voter.

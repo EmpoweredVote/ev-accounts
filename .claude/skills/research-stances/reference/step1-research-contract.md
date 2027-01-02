@@ -189,7 +189,8 @@ HARD RULES (Compass Stance Program; do not violate):
   detector flag is wrong; a blank that follows honest re-research stands (C64, spec §6.4).
 - Run a positive control on every search before trusting a "nothing found" result (C60, spec §6.1).
 - In source order, On the Record transcripts come first (C50, spec §5.1). For a local or school official, the votes and
-  documents we already hold come next, before any web search (`npm run local-record:documents --prefix backend -- --scopes`).
+  documents we already hold come next, before any web search (`npm run local-record:documents --prefix backend -- --scopes`), then the
+  place's record system (`npm run council --prefix backend -- "<Place, ST>" --words "<phrase>"`).
 - The MCP server named `supabase-local` is production. There is no local database — the name is
   misleading, which is why this is a rule (C14, spec §2).
 

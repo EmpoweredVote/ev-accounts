@@ -37,6 +37,7 @@
     "lint": "eslint src scripts test",
     "typecheck": "tsc --noEmit",
     "source-store": "tsx scripts/source-store.ts",
+    "council": "python3 -W ignore scripts/council/council.py",
     "page": "python3 -W ignore scripts/stage5/saved_pages.py",
     "session": "python3 -I -W ignore scripts/legiscan/sessions.py",
     "bill-text": "python3 -I scripts/bill_text.py",

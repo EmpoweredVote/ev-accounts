@@ -41,14 +41,16 @@ const NOT_PAGES: Record<string, string> = {
 const files = (...globs: string[]): string[] =>
   execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', ...globs], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 << 20 }).split('\0').filter(Boolean);
 const read = (f: string): string => readFileSync(join(ROOT, f), 'utf8');
-const scripts = files(...['backend/scripts/stage5', 'backend/scripts/lib', '.claude/skills'].flatMap((d) => ['py', 'ts', 'mjs', 'cjs', 'js', 'sh'].map((e) => `:(glob)${d}/**/*.${e}`)))
+const scripts = files(...['backend/scripts/stage5', 'backend/scripts/lib', 'backend/scripts/council', '.claude/skills'].flatMap((d) => ['py', 'ts', 'mjs', 'cjs', 'js', 'sh'].map((e) => `:(glob)${d}/**/*.${e}`)))
   .filter((f) => !/(^|\/)(test_[^/]*|[^/]*\.test\.ts|check_tools\.py)$|\/fixtures\/|\/tests\//.test(f));
 
 const savesAnotherWay = (list: Array<[string, string]>): string[] => list.filter(([f, s]) => NET.test(s) && KEEPS.test(s) && !DOOR.test(s) && !(f in NOT_PAGES)).map(([f]) => f);
 const curlWithoutDoor = (list: Array<[string, string]>): string[] => list.filter(([, s]) => /`curl[^`]*-s?L|one `curl`/.test(s) && !DOOR.test(s)).map(([f]) => f);
 /** An instruction that sends a session to the web must say, in the same file, where we look first. */
 const WEB = /\bWebSearch\b|\bWebFetch\b|\bweb (?:search|research)\b/i;
-const STORE = /npm run (?:-s )?(?:page|bill-text|local-record:documents)\b|`bill-text\b/;
+const STORE = /npm run (?:-s )?(?:page|bill-text|local-record:documents|council)\b|`bill-text\b/;
+/** Council records have one command, `npm run council`: a hand-written request or an old lookup script in a guide sends a session around it. */
+const OWN_COUNCIL_LOOKUP = /webapi\.legistar\.com\/v1|\b(?:_matter(?:_search|_votes|_text)?|_legistar_gateway|_read_matter_text)\.mjs|\blegistar_(?:matters|votes)\.py/;
 const NO_STORE_NEEDED: Record<string, string> = {
   '.claude/skills/research-stances/reference/step0.6-record-leads.md': 'it is itself the look in what we hold',
   '.claude/skills/research-stances/reference/step4a-prepush-qa.md': 'it proves a quote on the live page',
@@ -88,6 +90,13 @@ describe('saved web pages have one door', () => {
     const docs = files(':(glob).claude/skills/**/*.md', ':(glob).claude/agents/*.md').filter((f) => !/\/lessons\//.test(f));
     expect(webWithoutStore(docs.map((f) => [f, read(f)])), 'name the store, or name the file in NO_STORE_NEEDED with the reason').toEqual([]);
     for (const f of Object.keys(NO_STORE_NEEDED)) expect(docs, f).toContain(f);
+  });
+
+  it('no guide tells a session to look up council records by hand', () => {
+    for (const s of ["ask `webapi.legistar.com/v1/<city>/matters`", 'run `_matter_votes.mjs`']) expect(OWN_COUNCIL_LOOKUP.test(s), s).toBe(true); // control
+    const docs = files(':(glob).claude/**/*.md', 'CLAUDE.md', 'backend/scripts/stance-news/README.md').filter((f) => !/\/lessons\//.test(f));
+    expect(docs).toContain('CLAUDE.md');
+    expect(docs.filter((f) => OWN_COUNCIL_LOOKUP.test(read(f))), 'name `npm run council` instead').toEqual([]);
   });
 
   it('nothing a voter can see names our copy: a citation links the original page', () => {
