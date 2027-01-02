@@ -2834,6 +2834,31 @@
       "gate_by_topic": {
         "school-vouchers": "none"
       }
+    },
+    {
+      "id": "b94b064f98a0a2b147acbc15fe0d124384992a00309a18b09557c2b8c7fa7edd",
+      "kind": "own-words",
+      "url": "https://assets.nationbuilder.com/lwvmaryland/pages/15592/attachments/original/1791400927/Frederick_County_2026_General_EN_rev.pdf?1791400927=",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I was a co-sponsor of the bill to eliminate the 287(g) program. Immigrants are a vital part of our economy and the vast majority are hard-working individuals who should have their rights protected.",
+      "note": "Written answer in the League of Women Voters guide for the November 2026 election, as a candidate for the Maryland Senate. The question: what will you do to support immigrant communities in Maryland? Page opened with a person present. 287(g) is a program in which local police help federal immigration officers. Asylum is not named.",
+      "subjects": [
+        "287(g)",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/a06960863538eb2648637119b74d6444020d1086f8241b58440a4cc0a981f2ed",
+          "sha256": "a06960863538eb2648637119b74d6444020d1086f8241b58440a4cc0a981f2ed"
+        }
+      }
     }
   ],
   "searches": [
@@ -2926,9 +2951,10 @@
         "border immigration"
       ],
       "places": [
-        "search 1 \"Karen Lewis Young\" Maryland state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+        "search 1 \"Karen Lewis Young\" Maryland state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
     },

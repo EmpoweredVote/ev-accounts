@@ -20,6 +20,31 @@
         "fetched_at": "2027-01-01T17:32:47Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f4852b18e6f1de85ad4cfef0eb6440d08bf054433b75dc27119818cbbeaeb26f",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/voter-guides/contests/district-4/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The escalation of electricity costs across the country is being driven by the electricity demands of data centers. We either have to generate more clean electricity or reduce demand.",
+      "note": "Written answer in the voter guide of the news site Maryland Matters for the November 2026 election, as a candidate for the Maryland House of Delegates. The question: what makes utility costs rise in Maryland, and how will you address it? Page opened with a person present. Drilling and mining are not named.",
+      "subjects": [
+        "clean electricity",
+        "data centers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7f9378d8f346a3df4437f1bfd4ebcea52dc54f1bf2a09dca31771cdf8483d34c",
+          "sha256": "7f9378d8f346a3df4437f1bfd4ebcea52dc54f1bf2a09dca31771cdf8483d34c"
+        }
+      }
     }
   ],
   "searches": [
@@ -238,19 +263,16 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "gap: earlier service on the Frederick County Council was found, but its minutes were not read",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://www.baltimoresun.com/2026/05/20/maryland-general-assembly-district-4-candidates-2026-election/",
         "closed to our tools: https://www.sierraclub.org/sites/default/files/sce/maryland-chapter/Politics/2022-general-election-endorsements/Frederick%202022%20General.pdf",
         "closed to our tools: https://assets.nationbuilder.com/lwvmaryland/pages/14140/attachments/original/1778596186/2026_Frederick_County_ENGLISH_FINAL.pdf?1778596186=",
         "closed to our tools: https://assets.nationbuilder.com/lwvmaryland/pages/15592/attachments/original/1790103632/Frederick_County_2026_GenElec_Guide_ENGLISH.pdf?1790103632=",
-        "closed to our tools: https://assets.nationbuilder.com/lwvmaryland/pages/15592/attachments/original/1791400927/Frederick_County_2026_General_EN_rev.pdf?1791400927=",
         "closed to our tools: https://wfmd.com/2022/06/28/get-to-know-jerry-donald-for-frederick-county-council-district-1",
-        "closed to our tools: https://marylandmatters.org/voter-guides/contests/district-4/",
         "closed to our tools: https://marylandmatters.org/voter-guides/contests/district-4-democratic-primary/",
-        "closed to our tools: https://www.wypr.org/wypr-news/2026-09-24/frederick-county-council-gets-mixed-feedback-on-proposed-ice-policy",
-        "closed to our tools: https://www.wfmd.com/?p=129922"
+        "closed to our tools: https://www.wfmd.com/?p=129922",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T18:43:33.718Z",
       "by": "late additions step 44"
     },

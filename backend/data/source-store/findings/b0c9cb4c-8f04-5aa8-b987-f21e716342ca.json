@@ -1,6 +1,31 @@
 {
   "politician_id": "b0c9cb4c-8f04-5aa8-b987-f21e716342ca",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4d03caf04eeda4a15a9f60e84979a9a972ecef7ffeb132ca1ccb018923b94c1e",
+      "kind": "own-words",
+      "url": "https://thisisreno.com/election2026/county-commission/brian-wadsworth/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "To address the warming effects in Washoe County, I would also support efforts made by Sustainability Program to promote a “safe, secure, and healthy community” with its initiated for greenhouse gas emissions reductions for the county.",
+      "note": "Written answer to a local news site's question on what to do about Reno getting hotter, as a candidate for the Washoe County Commission. Page opened with a person present. Drilling and mining are not named.",
+      "subjects": [
+        "greenhouse gas emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/899d1ffa1858fcd9e2eff50b2b82311c263cca191a178f9abd7cd04830fb7ba8",
+          "sha256": "899d1ffa1858fcd9e2eff50b2b82311c263cca191a178f9abd7cd04830fb7ba8"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -133,14 +158,13 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "earlier service on a tribal council: no minutes were found",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://www.2news.com/party/democrat/brian-wadsworth/candidate_345147a7-5bcb-52ba-a11d-804e42bf276c.html",
-        "closed to our tools: https://thisisreno.com/election2026/county-commission/brian-wadsworth/",
         "closed to our tools: https://votes.decisiondeskhq.com/races/2026-11-03/nevada-washoe-county-commission-district-5-general-election",
         "closed to our tools: https://cpo.soar.com/articles/7248786/Washoe-County/Nevada/Two-local-residents-announce-runs-for-Washoe-County-Commission-District-5-at-Gerlach-CAB-meeting",
-        "closed to our tools: https://citizenportal.ai/articles/9467857/Nevada/Washoe-County/Candidate-reports-Stallion-Fire-flooding-and-outages-during-public-comment"
+        "closed to our tools: https://citizenportal.ai/articles/9467857/Nevada/Washoe-County/Candidate-reports-Stallion-Fire-flooding-and-outages-during-public-comment",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T16:09:17.801Z",
       "by": "late additions step 41"
     },
