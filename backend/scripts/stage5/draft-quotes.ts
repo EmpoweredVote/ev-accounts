@@ -112,9 +112,9 @@ async function main() {
       if (u.topic_id !== at[0] || u.season_id !== at[1]) throw new Error('the undo file is of another topic or season');
       await db.query(`delete from ${E} where id = any($1::uuid[]) and topic_id = $2 and season_id = $3`, [u.added, ...at]);
       await db.query(`insert into ${E} select * from jsonb_populate_recordset(null::${E}, $1::jsonb)`, [JSON.stringify(u.quotes)]);
-      await db.query(`update ${X} x set reasoning = o.reasoning, sources = o.sources, updated_at = o.updated_at
-        from jsonb_populate_recordset(null::${X}, $1::jsonb) o
-        where x.politician_id = o.politician_id and x.topic_id = $2 and x.season_id = $3`, [JSON.stringify(u.contexts), ...at]);
+      await db.query(`update ${X} x set reasoning = was.reasoning, sources = was.sources, updated_at = was.updated_at
+        from jsonb_populate_recordset(null::${X}, $1::jsonb) was
+        where x.politician_id = was.politician_id and x.topic_id = $2 and x.season_id = $3`, [JSON.stringify(u.contexts), ...at]);
     };
     if (undo) {
       const u = JSON.parse(readFileSync(undoFile, 'utf8'));
@@ -129,7 +129,7 @@ async function main() {
     const ids = [...p.rows.map((r) => r.id), ...p.drop];
     const watch = async (): Promise<Watch> => ({
       'positions, every season': await one(`select ${sum('a')} from inform.politician_answers a where topic_id = $1`, [at[0]]),
-      'outcomes of the draft': await one(`select ${sum('o')} from inform.topic_research_outcomes o where topic_id = $1 and season_id = $2`, at),
+      'outcomes of the draft': await one(`select ${sum('r')} from inform.topic_research_outcomes r where topic_id = $1 and season_id = $2`, at),
       'explanations of everyone else': await one(`select ${sum('x')} from ${X} x where topic_id = $1 and not (season_id = $2 and politician_id = any($3::uuid[]))`, [...at, touched]),
       'every other quote': await one(`select ${sum('e')} from ${E} e where topic_id = $1 and not id = any($2::uuid[])`, [at[0], ids]),
     });
