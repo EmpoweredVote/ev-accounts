@@ -1,6 +1,177 @@
 {
   "politician_id": "4578198a-0940-5d28-8ab3-ad2126f9e8e2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6540e129bdb33cb3c8e701436cc955803ada157f76fb39a1f44e631843bda94e",
+      "kind": "record",
+      "url": "https://boulderreportinglab.org/?p=21259",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Package of city gun laws: passed",
+      "note": "Boulder City Council, 2022-06-07: yea. The news report says that the council passed the package unanimously; it does not list the names of the votes. The package has a ban on assault weapons and large magazines, among others.",
+      "subjects": [
+        "guns",
+        "assault weapons",
+        "city gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.987Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "07b3433c33586defdb5ced758d54d31c476576fe22634e0a1b272c806073fac3",
+      "kind": "own-words",
+      "url": "https://boulderreportinglab.org/?p=21259",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "Gun violence continues to escalate in a maddening trend upward that is daunting to watch and horrific to experience. But shrugging or turning away and accepting a worsening status quo is not OK,",
+      "note": "Words as a city council member, as quoted on a news site.",
+      "subjects": [
+        "guns",
+        "city gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.987Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3dffabc212b24dbc3b337ccf3f741486c0fcf10661ab759a1f9d2825c1a53d3c",
+      "kind": "own-words",
+      "url": "https://boulderbeat.news/2019/10/07/rachel-friend-follow-facts-data-to-guide-boulders-future/",
+      "date": "2019-10-07",
+      "date_precision": "day",
+      "passage": "“I liken it to how disgusted and outraged we are at the national level that we’ve got people sleeping in (immigrant) detention centers on cement floors under aluminum blankets. And yet they’re warmer than people in Boulder are. (What’s happening at the detention centers) is disgusting and vile, and yet it shines a light on how disgusting and vile it is that those things are happening here.”",
+      "note": "Words as a candidate for city council, as quoted on a news site, on detention centers. Asylum at the border is not named.",
+      "subjects": [
+        "detention centers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.987Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "50d9290cccc3f8b17c9f74adf7990193296f13ecd61f68d1968d819b83ec187b",
+      "kind": "own-words",
+      "url": "https://boulderbeat.news/2019/10/07/rachel-friend-follow-facts-data-to-guide-boulders-future/",
+      "date": "2019-10-07",
+      "date_precision": "day",
+      "passage": "If this world is going to be saved, places like Boulder have to lead the way",
+      "note": "Words as a candidate for city council, as quoted on a news site. Oil, gas and coal are not named.",
+      "subjects": [
+        "climate change"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.988Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3e00decdda81aa718d65133e16a0c659bcdc9cbfebadfedad1c1251fec006a73",
+      "kind": "record",
+      "url": "https://boulderbeat.news/2021/07/22/boulder-tent-ban/",
+      "date": "2021-07-20",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Emergency measure on tents and propane tanks: passed",
+      "note": "Boulder City Council, 2021-07-20: nay (tally 6–3), as reported by a news site. The measure bans tents and propane tanks in public places.",
+      "subjects": [
+        "homelessness",
+        "camping bans",
+        "tents"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.988Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1f22c70b2f26f81f7dfab00885e9953ab5b5ef8fb0d073444a9b7f9954933cf2",
+      "kind": "own-words",
+      "url": "https://boulderbeat.news/2021/01/21/boulder-will-keep-removing-homeless-camps/",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "“(If) the benefit of jail is addiction treatment and stable housing, to me it’s obviously going to be better to cut jail out of that and go straight to treatment and housing,” she said. “Why are we looking at jail in this mix if those are the goals? … We can pay for jail beds or we can pay for rehab beds.”",
+      "note": "Words as a city council member, as quoted on a news site.",
+      "subjects": [
+        "homelessness",
+        "camping bans",
+        "services"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.988Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2283e619ebb8bad5d956d915535e48e2369bb22dad8e91552cbc799076ea763f",
+      "kind": "own-words",
+      "url": "https://yellowscene.com/2021/02/26/council-steps-back-from-the-brink/",
+      "date": "2021-02-26",
+      "date_precision": "day",
+      "passage": "have the option to come inside from potentially lethal cold.",
+      "note": "Words from an e-mail as a city council member, as quoted in a magazine.",
+      "subjects": [
+        "homelessness",
+        "shelters"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.988Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5a0d3c488310ff955da0f70d98901f8330785c79c596d5fde68af14a4f87741b",
+      "kind": "own-words",
+      "url": "https://boulderbeat.news/2019/10/07/rachel-friend-follow-facts-data-to-guide-boulders-future/",
+      "date": "2019-10-07",
+      "date_precision": "day",
+      "passage": "“People need to be able to be safe in the world. Period,”",
+      "note": "Words as a candidate for city council, as quoted on a news site.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 50: search for own words and acts",
+        "fetched_at": "2027-01-02T01:56:52.988Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +202,363 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20230225/281857237731046",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2023-February/002696.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220614/9b9b2eb0/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211223/fc479676/attachment.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.987Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: a news report with own words on why cities make gun laws is closed to our tools; a city page on the ordinances was refused",
+        "closed to our tools: https://www.foxnews.com/us/boulder-passes-sweeping-anti-gun-bill-pro-2a-nonprofit-vows-to-sue-individual-councilmembers.amp",
+        "closed to our tools: https://katu.com/news/local/blocked-boulder-assault-weapons-ban-renews-gun-law-questions",
+        "closed to our tools: https://bouldercolorado.gov/news/city-council-unanimously-passes-six-gun-violence-prevention-measures",
+        "closed to our tools: https://news.yahoo.com/upon-passage-resolution-boulder-advocate-040100071.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 2,
+      "at": "2027-01-02T01:56:52.987Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200815/206cd93a/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220814/5495d0a7/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211223/fc479676/attachment.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 1,
+      "at": "2027-01-02T01:56:52.987Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2022-July/002554.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2022-June/002533.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220614/9b9b2eb0/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.987Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220614/9b9b2eb0/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.987Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2022-July/002554.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2022-June/002533.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220614/9b9b2eb0/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.988Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20210907/d01d61a9/attachment-0001.pdf",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 1,
+      "at": "2027-01-02T01:56:52.988Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: a news report on a vote against money for camp cleanups is closed to our tools",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20230225/281857237731046",
+        "closed to our tools: https://www.westword.com/news/boulder-homeless-encampments-policing-urban-camping-11957817",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2023-February/002696.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200815/206cd93a/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2020-September/002286.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/2022-August/002571.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220814/5495d0a7/attachment.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 4,
+      "at": "2027-01-02T01:56:52.988Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.988Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20230225/281857237731046",
+        "closed to our tools: https://combinebh.wildapricot.org/resources/Documents/Boulder%20City%20Council%20contemporaneous%20tweets.pdf",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.988Z",
+      "by": "late additions, step 50: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Rachel Friend Boulder City Council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Rachel Friend Boulder City Council county treasurer candidate 2026 campaign website questionnaire",
+        "5 more follow-up searches on this person, an earlier office or a bill, answered",
+        "35 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: Boulder City Council, November 2019 to 2023: its minutes were not read by name; its public data service is closed to our tools; two votes were found in news reports",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20211109/dd89a3d1/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20220614/9b9b2eb0/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20200313/ae96eb34/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20210201/d327a902/attachment.html",
+        "closed to our tools: https://webappsprod.bouldercolorado.gov/mailing-lists/mailman-archive/bouldercouncilhotline/attachments/20221129/d60e377c/attachment.pdf",
+        "closed to our tools: https://www.westword.com/?p=40747797",
+        "closed to our tools: https://news.yahoo.com/boulder-city-council-unanimously-supports-141400477.html",
+        "closed to our tools: https://news.yahoo.com/tents-propane-tanks-now-prohibited-040100766.html",
+        "closed to our tools: https://www.durangoherald.com/?p=173807",
+        "closed to our tools: https://www.cpr.org/2023/11/08/boulder-approves-schools-safe-zones-camping-ban/",
+        "closed to our tools: https://news.yahoo.com/boulder-set-spend-2-7m-140800308.html",
+        "closed to our tools: https://www.pressreader.com/usa/daily-camera-boulder/20210912/282054805155942"
+      ],
+      "found": 0,
+      "at": "2027-01-02T01:56:52.988Z",
+      "by": "late additions, step 50: search for own words and acts"
     }
   ]
 }
