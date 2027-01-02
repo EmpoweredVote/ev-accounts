@@ -327,6 +327,81 @@
         "fetched_at": "2026-12-31T12:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b5cf89501fc576372955aea5546ef8487b66952c741aa57f018201cfb5ced61d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB%20%2016&Page=00939",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "passage": "CSHB 16 (STA) Third Reading Final Passage YEAS: 22 NAYS: 18 EXCUSED: 0 ABSENT: 0 Yeas: Burke, Carrick, Dibert, Edgmon, Eischeid, Fields, Foster, Galvin, Gray, Hall, Hannan, Himschoot, Holland, Jimmie, Josephson, Kopp, Mears, Mina, Ruffridge, Schrage, Story, Stutes Nays: Allard, Bynum, Costello, Coulombe, Elam, Johnson, McCabe, Moore, Nelson, Prax, Rauscher, Saddler, Schwanke, Stapp, Tilton, Tomaszewski, Underwood, Vance",
+      "act": "nay",
+      "motion": "HB 16: limit on what one person may give a candidate, $2,000 in each election cycle",
+      "instrument_id": "AK-HB-16-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Alaska House, final passage, 22 to 18: no. The page names every member.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "f4f759370dda48792c7916f550dc420e727977f2b4d4b9bea36750946e42b170",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB%20%2016&Page=02966",
+      "date": "2026-05-20",
+      "date_precision": "day",
+      "passage": "CSHB 16 (STA) am S Concur YEAS: 21 NAYS: 19 EXCUSED: 0 ABSENT: 0 Yeas: Carrick, Dibert, Edgmon, Eischeid, Fields, Foster, Frier, Galvin, Gray, Hall, Hannan, Himschoot, Holland, Jimmie, Josephson, Kopp, Mears, Mina, Schrage, Story, Stutes Nays: Allard, Bynum, Costello, Coulombe, Elam, Johnson, McCabe, Moore, D.Nelson, G.Nelson, Prax, Ruffridge, Saddler, Schwanke, St. Clair, Stapp, Tomaszewski, Underwood, Vance",
+      "act": "nay",
+      "motion": "HB 16: limit on what one person may give a candidate, $2,000 in each election cycle",
+      "instrument_id": "AK-HB-16-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Alaska House, vote to accept the Senate's change, which made the bill final, 21 to 19: no. The page names every member.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "51eb7b2bb6e24cce83144bd4c3cb7223619c9513d124f984818a832ba4df7ca6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/PDF/34/Bills/HB0016Z.PDF",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "(1) $2,000 each election cycle [$500 PER YEAR] to a nongroup entity",
+      "act": "other",
+      "motion": "HB 16: limit on what one person may give a candidate, $2,000 in each election cycle",
+      "instrument_id": "AK-HB-16-2025",
+      "note": "The bill as both chambers passed it. Words in [brackets] are taken out of the law: the older text says $500 a year. The same limit holds for gifts to a candidate. The governor vetoed the bill on July 9, 2026.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

@@ -24,6 +24,57 @@
           "sha256": "27ac0259269d3c27fda35a5af268f5bc2402fed295ce1113207a18cc3f7fcb34"
         }
       }
+    },
+    {
+      "id": "a00f67e533d7affa37dc09b196c5f792964fc265ba881e0a6b62a576334a98d4",
+      "kind": "record",
+      "url": "https://citycouncildocuments.acfw.net/documents/download/2019-09-12/12-12-2017%20Minutes.pdf",
+      "date": "2017-12-12",
+      "date_precision": "day",
+      "passage": "6 Ayes- Arp, Ensley, Crawford, Didier, Freistroffer, Jehl 3 Nays - Barranda, Hines, Paddock",
+      "act": "yea",
+      "motion": "Fort Wayne Ordinance No. G-17-11-12 (the number of the council's bill): no city contracts for businesses that gave more than a set amount to city candidates",
+      "instrument_id": "IN-FORT-WAYNE-BILL-G-17-11-12-2017",
+      "local_record": true,
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Fort Wayne City Council, 2017-12-12: vote to override the mayor's veto, 6 to 3. The minutes name every member.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3d69bbc8fda0b062a7f6b198f818ee020a2f97755ddeff34d007f7051fc9bf8",
+      "kind": "record",
+      "url": "https://citycouncildocuments.acfw.net/documents/download/2017-12-08/G-17-11-12.pdf",
+      "date": "2017-12-08",
+      "date_precision": "day",
+      "passage": "shall make any contribution of money, or pledge of a contribution including an in-kind contribution in excess of amounts specified",
+      "act": "other",
+      "motion": "Fort Wayne Ordinance No. G-17-11-12 (the number of the council's bill): no city contracts for businesses that gave more than a set amount to city candidates",
+      "instrument_id": "IN-FORT-WAYNE-BILL-G-17-11-12-2017",
+      "local_record": true,
+      "note": "The text of the bill: no business that seeks or holds a city contract may give more than a set amount to city candidates who decide on the contract, from the first talks until the contract ends, and the city gives no contract to a business that gave more than that in the year before. The amount is the one that state law sets for gifts from companies and unions. The page is a scan.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
