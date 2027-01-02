@@ -448,8 +448,9 @@ def write():
     back = lambda n: f"{tsx} scripts/stage5/readback.ts --topic {c['topic']} {B}/pids-write.txt --batch-id {batch} > {B}/readback-{n}.txt 2>&1"
     # the verifier's --apply on the draft season names what allows it: the runner's words, or the batch-write log
     allow = f'--auto {shlex.quote(B + "/auto-yes-batch-write.json")}' if auto else f'--yes {shlex.quote((yes or "").strip())}'
+    closed = ' --no-page-requests' if c.get('no_page_requests') else ''   # pages a person opened and that stay closed: ask none of them here either
     steps = [('write', f"zsh scripts/stage5/write-batch.sh {c['stage5']} {B} {c['topic']} {c['unit']} apply"),
-             ('verify', f"{tsx} scripts/verify-stance-research.ts --dir {B} --season draft --threshold 1 --batch-id {batch} --apply --editor-id {editor} {allow} > {B}/verify-apply.txt 2>&1"),
+             ('verify', f"{tsx} scripts/verify-stance-research.ts --dir {B} --season draft --threshold 1 --batch-id {batch} --apply --editor-id {editor} {allow}{closed} > {B}/verify-apply.txt 2>&1"),
              ('read-back', back(1))]
     # under --auto the own-words seats auto_yes.py's batch-approve check found listed in approve-skip.txt stay pending
     # for a person: read the list after that check's log is verified, so the list passed is the list checked

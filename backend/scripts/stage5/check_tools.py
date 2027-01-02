@@ -1471,6 +1471,19 @@ def desk_write_runs_the_write_stop_as_one_command_and_only_on_a_yes(t):
 
 
 @check
+def desk_write_asks_no_page_for_a_batch_of_hand_opened_pages(t):
+    """Campaign finance cl70 (2027-01-02): the rehearsals of a batch of hand-opened pages asked no page, and the write's verifier
+    then asked them all. With "no_page_requests" in recipe.json the write passes --no-page-requests too, under a person's yes and --auto."""
+    F = desk_write_fixture(t); go, fresh, ran = F['go'], F['fresh'], F['ran']
+    for closed in (False, True):
+        for yes in (('--yes', 'ok'), ('--auto',)):
+            B = fresh(); r = json.load(open(f'{B}/recipe.json')); json.dump({**r, 'no_page_requests': closed}, open(f'{B}/recipe.json', 'w')); n = len(ran)
+            assert go(*yes) == 0, (closed, yes)
+            vc = [c for c in ran[n if len(ran) > n else 0:] if 'verify-stance' in c]
+            assert len(vc) == 1 and ('--no-page-requests' in vc[0]) == closed, (closed, yes, vc)
+
+
+@check
 def desk_write_auto_runs_checks_write_approve_in_order(t):
     """Stance-skills project 2: --auto replaces the standing yes. It runs auto_yes.py's batch-write check, the write,
     the batch-approve check and the approval, in that order, and PREVIEW.md names the log each step acted on."""
