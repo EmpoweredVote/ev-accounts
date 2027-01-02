@@ -44,8 +44,7 @@ def search(system, q, ask):
     root = system['base'].rstrip('/'); today = str(date.today())
     def between(a, b):
         us = lambda d: f'{d[5:7]}%2F{d[8:]}%2F{d[:4]}'
-        _, t = ask.page(f'{root}/Meetings/Search?dropid=11&dropsv={us(a)}&dropev={us(b)}', A.SEARCH if b >= shift(today, -365) else A.RECORD)
-        if 'Meeting Search Results' not in t: raise A.Down('its search gave an error page')
+        _, t = ask.page(f'{root}/Meetings/Search?dropid=11&dropsv={us(a)}&dropev={us(b)}', A.SEARCH if b >= shift(today, -365) else A.RECORD, 'Meeting Search Results', 'its search gave an error page')
         L = listed(t, root)
         # the sites that keep the list as data have the sentence in every page, inside a script
         full = re.search(r'"WarningCode": ?"SEARCHLIMITHIT"', t) if '"Meetings":[' in t else 'The Search Limit has been reached' in t
@@ -56,4 +55,4 @@ def search(system, q, ask):
     around = docs + between(shift(start, -60), shift(start, -1)) + (between(shift(end, 1), min(today, shift(end, 60))) if end < today else [])
     days = [d.day for d in around if q.boards or minutes.governs(d.body)]; out.first, out.last = min(days, default=''), max(days, default='')
     out.notes.append('The dates above are only of the meetings seen around this period: the site does not say where its records start.')
-    return minutes.read(docs, q, ask, out)
+    return minutes.read(docs, q, ask, out, {d.body for d in around})

@@ -58,7 +58,7 @@ def outcome(results, q, own, own_unread='', today=None):
     if down or unread: return 'COULD NOT CHECK', '; '.join(down + unread)
     if shut: return 'CLOSED TO US', '; '.join(shut)
     if gap: return 'RECORDS DO NOT GO THAT FAR', f'nothing matches in what is there; not covered: {gap}'
-    return 'NO MATCH', '; '.join(f"{s['system']}: {a.searched}, records of {a.first} to {a.last}" for s, x, a in results if x == 'ok')
+    return 'NO MATCH', '; '.join(f"{s['system']}: {a.searched}, records of {a.first} to {a.last}{', not read: other boards (' + a.skipped + ')' if a.skipped else ''}" for s, x, a in results if x == 'ok')
 
 
 def missing(ok, q, today=None):
@@ -116,7 +116,7 @@ def everywhere(L, argv, a, ask):
     ask = ask or new_ask()   # one for all: the pause between two requests, and the stop after five refusals, count for the whole run
     for p in L:
         said = io.StringIO()
-        with contextlib.redirect_stdout(said): code = main([p['id'] if x == 'ALL' else x for x in argv], ask)
+        with contextlib.redirect_stdout(said): code = main([p['id'] if x == 'ALL' else x for x in argv] + ['--place-of-all'], ask)
         last = said.getvalue().strip().split('\n')[-1].removeprefix('OUTCOME\t'); lines.append((code, f"{p['name']}, {p['state']}\t{last}"))
         if last.startswith('FOUND'): print(said.getvalue(), flush=True)
     print('\nEVERY PLACE ASKED\n' + '\n'.join(x for _, x in lines)); return max(c for c, _ in lines)
@@ -128,12 +128,14 @@ def main(argv=None, ask=None):
     for o in ('--from', '--to', '--file', '--out'): ap.add_argument(o, default='')
     ap.add_argument('--topic', default='council'); ap.add_argument('--limit', type=int, default=10)
     ap.add_argument('--read', type=int, default=60); ap.add_argument('--all-boards', action='store_true')
+    ap.add_argument('--place-of-all', action='store_true', help=argparse.SUPPRESS)   # set by ALL
     for o in ('--text', '--where', '--no-save'): ap.add_argument(o, action='store_true')
     a = ap.parse_args(argv); start, end = getattr(a, 'from'), a.to
     for d in (start, end):
         try: d and datetime.date.fromisoformat(d)
         except ValueError: ap.error(f'dates are YYYY-MM-DD, not {d}')
         if d and not re.fullmatch(r'\d{4}-\d\d-\d\d', d): ap.error(f'dates are YYYY-MM-DD, not {d}')
+    if any(d and not '1800' <= d[:4] <= '2200' for d in (start, end)): ap.error('the year is not right')
     if start and end and start > end: ap.error('--from is after --to')
     a.words = [w.strip() for w in a.words if w.strip()]
     if not (a.words or a.file or a.where): ap.error('give --words "<phrase>" or --file <number>')
@@ -161,12 +163,13 @@ def main(argv=None, ask=None):
     research = home(); ask = ask or new_ask(); results = []
     for s in p['systems']:
         k = SYSTEMS[s['system']]
+        if a.place_of_all and not k['titles']: results.append((s, 'down', f"not asked in a search of every place, because its minutes are opened one by one. Ask for this place alone. Page to open: {s['base']}")); continue
         if not k['open']: results.append((s, 'closed', f"{k['why']}. Page to open: {s['base']}")); continue
         if not k['reader']: results.append((s, 'down', f"no reader yet. Page to open: {s['base']}")); continue
         try: results.append((s, 'ok', importlib.import_module(k['reader']).search(s, q, ask)))
         except A.Closed as e: results.append((s, 'closed', f'{e}. Page to open: {e.page or s["base"]}'))
         except A.Down as e: results.append((s, 'down', f'{e}. Page to open: {e.page or s["base"]}'))
-        except (KeyError, TypeError, AttributeError, ValueError, IndexError) as e: results.append((s, 'down', f'its answer has a form our reader does not know ({type(e).__name__}: {e}). Page to open: {s["base"]}'))
+        except (KeyError, TypeError, AttributeError, ValueError, IndexError, OverflowError) as e: results.append((s, 'down', f'its answer has a form our reader does not know ({type(e).__name__}: {e}). Page to open: {s["base"]}'))
     for s, state, r in results:
         if state != 'ok': print(f"\n{'CLOSED' if state == 'closed' else 'NOT CHECKED'}\t{s['system']}\t{r}"); continue
         print(f"\nSEARCHED\t{s['system']}\t{len(r.items) + r.more} records\tit holds {r.first or '?'} to {r.last or '?'}")

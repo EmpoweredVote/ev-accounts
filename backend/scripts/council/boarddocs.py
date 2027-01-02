@@ -25,20 +25,24 @@ def run(*args):
         if os.path.exists(out): os.remove(out)
 
 
-def committees(t): return dict((i, html.unescape(n)) for i, n in re.findall(r'committeeid="([A-Z0-9]+)"[^>]*aria-label="([^"]*)"', t))
+def committees(t):
+    out = {i: html.unescape(n) for i, n in re.findall(r'committeeid="([A-Z0-9]+)"[^>]*aria-label="([^"]*)"', t)}
+    if not out: raise A.Down('its page names no board')
+    return out
 
 
 def search(system, q, ask):
     site = re.fullmatch(r'https://go\.boarddocs\.com/([a-z]+/[\w-]+)/Board\.nsf/Public', system['base'])[1]; root = f'https://go.boarddocs.com/{site}/Board.nsf/'; today = str(date.today())
     of = lambda name, days, short, *args: ask.kept(root + name, days, lambda _, b: short(b.decode('utf-8-sig', 'replace')), get=lambda: (root + name, run(*args)))
     there = of('Public', A.SEARCH, committees, 'page', site); boards = {i: n for i, n in there.items() if q.boards or minutes.governs(n)}
-    if not boards and len(there) == 1: boards = there
+    main = set(boards) if not q.boards else {i for i, n in there.items() if minutes.governs(n)}
+    if len(there) == 1: boards = there; main = set(there)
     if not boards: raise A.Down('its page names no governing board')
     docs = []
     for i, name in boards.items():
         for m in of(f'BD-GetMeetingsList?open&committee={i}', A.SEARCH, json.loads, 'meetings', site, i):
             d = m.get('numberdate') or ''
             if len(d) != 8 or f'{d[:4]}-{d[4:6]}-{d[6:]}' > today: continue
-            docs.append(minutes.Doc(f'{d[:4]}-{d[4:6]}-{d[6:]}', f"{name}, {m['name']}", 'motions', f"{root}goto?open&id={m['unique']}", get=lambda i=i, u=m['unique']: run('agenda', site, i, u)))
+            docs.append(minutes.Doc(f'{d[:4]}-{d[4:6]}-{d[6:]}', f"{name}, {m['name']}", 'motions', f"{root}goto?open&id={m['unique']}", get=lambda i=i, u=m['unique']: run('agenda', site, i, u), own='board' if i in main else ''))
     days = [d.day for d in docs]; out = Answer(first=min(days, default=''), last=max(days, default='')); start, end = minutes.period(q, out)
     return minutes.read([d for d in docs if start <= d.day <= end], q, ask, out)

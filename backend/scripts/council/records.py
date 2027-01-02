@@ -52,6 +52,7 @@ class Answer:
     items: list = field(default_factory=list)
     first: str = ''                             # the system covers first..last; '' = not known
     last: str = ''
+    skipped: str = ''                           # other boards, whose files were not read
     searched: str = ''                          # what was searched: 'titles', '12 minutes'
     notes: list = field(default_factory=list)   # what this search did not read
     unread: list = field(default_factory=list)  # what may hold a match and was not read: with any of these, "no match" is not true
@@ -59,9 +60,9 @@ class Answer:
 
 
 def word_start(phrase):
-    """`rent` matches "rental" and never "concurrent". A space matches any run of spaces or line breaks, and ' matches the curly one."""
-    one = lambda x: re.sub(r'\\?[-–—]', '[-–—]', re.sub("['‘’]", "['‘’]", re.escape(x)))
-    return re.compile(r'(?<!\w)' + r'\s+'.join(one(x) for x in phrase.split()), re.I)
+    """`rent` matches "rental" and never "concurrent". A space or a dash matches a space, a dash or a line break, and ' matches the curly one."""
+    one = lambda x: re.sub("['‘’]", "['‘’]", re.escape(x)); parts = [x for x in re.split(r'[\s–—-]+', phrase) if x] or [phrase]
+    return re.compile(r'(?<!\w)' + r'(?:\s*[-–—]\s*|\s+)'.join(map(one, parts)), re.I)
 
 
 PRINTED = re.compile(r'\b(yeas?|ayes?|nays?|noes|not present|present|absent|abstain(?:ed|ing)?|abstentions?|recused)[ :-]*(\d+) ?\(([^()]+)\)', re.I)
