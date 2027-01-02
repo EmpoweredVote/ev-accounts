@@ -369,6 +369,31 @@
         "fetched_at": "2026-12-31T11:48:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fe8125bd3954c28b485b8f9eaa6353da71ec96bacecf93ad5ead480c84463561",
+      "kind": "own-words",
+      "url": "https://dailyjournal.net/?p=1920437",
+      "date": "2024-06-21",
+      "date_precision": "day",
+      "passage": "“Unless it is a true case of asylum,” Beckwith said. “In that case, then yes, we welcome them.”",
+      "note": "Said at a town hall on illegal immigration in Whiteland, Indiana, on June 20, 2024, as a candidate for lieutenant governor, and quoted by the Daily Journal. In the story's words, just before: the \"loving thing\" to do would be to get the illegal immigrants back to their homeland. We looked for a recording or minutes of the meeting and found none. Page opened with a person present.",
+      "subjects": [
+        "asylum",
+        "illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/808d684cf8286ada944539cb9c25e31e873b1d05712ab4a864e1e5b3e467ea4c",
+          "sha256": "808d684cf8286ada944539cb9c25e31e873b1d05712ab4a864e1e5b3e467ea4c"
+        }
+      }
     }
   ],
   "searches": [
@@ -491,9 +516,10 @@
         "border immigration"
       ],
       "places": [
-        "search 1 \"Micah Beckwith\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"claim asylum\" OR \"asylum seekers\": finished"
+        "search 1 \"Micah Beckwith\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"claim asylum\" OR \"asylum seekers\": finished",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
     },

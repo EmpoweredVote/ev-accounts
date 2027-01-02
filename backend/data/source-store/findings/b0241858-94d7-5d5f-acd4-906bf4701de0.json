@@ -1,6 +1,32 @@
 {
   "politician_id": "b0241858-94d7-5d5f-acd4-906bf4701de0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "34ff6525d56203cc8970f4395f2a25e749a3772b8c4e28e1d218643f77c0ff72",
+      "kind": "own-words",
+      "url": "https://www.wdio.com/front-page/top-stories/kris-eilers-announces-run-for-st-louis-county-commission-district-1-seat/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "I will push to prohibit ICE from accessing county properties and I will fight to tax the wealthiest corporations so that they are paying their fair share.",
+      "note": "From the announcement of the run for the St. Louis County Commission, as printed by the TV station WDIO. ICE is the federal immigration enforcement agency. Asylum is not named. Page opened with a person present.",
+      "subjects": [
+        "immigration enforcement",
+        "ICE"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e2ae7e00cc1459405b329643dc37b8e5bf70f6e182543804d6938d9c653cdb5f",
+          "sha256": "e2ae7e00cc1459405b329643dc37b8e5bf70f6e182543804d6938d9c653cdb5f"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -99,15 +125,13 @@
         "local-record documents: this place is not covered",
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://www.wdio.com/front-page/top-stories/kris-eilers-announces-run-for-st-louis-county-commission-district-1-seat/",
         "closed to our tools: https://www.wdio.com/top-stories/eilers-unseats-harala-in-st-louis-county-district-1-race/",
-        "closed to our tools: https://www.northernnewsnow.com/2026/08/06/primary-preview-st-louis-county-board-district-1/",
         "closed to our tools: https://www.fox21online.com/news/political/kris-eilers-running-for-st-louis-county-commissioner-district-1/article_8eb77b85-c477-407a-a3ca-18a59eb7a32a.html",
         "closed to our tools: https://www.northernnewsnow.com/2026/11/04/non-partisian-kris-eilers-wins-st-louis-county-commissioner-race/",
-        "closed to our tools: https://www.duluthnewstribune.com/news/local/eilers-harala-move-forward-in-st-louis-county-race"
+        "closed to our tools: https://www.duluthnewstribune.com/news/local/eilers-harala-move-forward-in-st-louis-county-race",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T04:46:10.963Z",
       "by": "late additions, step 54: search for own words and acts"
     },

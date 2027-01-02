@@ -1,6 +1,32 @@
 {
   "politician_id": "b0e30ef6-ac40-5401-a2bf-63e6db9320ab",
-  "findings": [],
+  "findings": [
+    {
+      "id": "673d9fad430789e8e677746be6a18d17adba9c8d00eba63664805c6be312a9c7",
+      "kind": "own-words",
+      "url": "https://www.newsinthegrove.com/forest-grove-council-candidate-mallory-hiefield-answers-our-questionnaire/",
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "passage": "Sanctuary policies and emergency declarations must mean more than words alone. We are still in a state of emergency with ICE continuing to infiltrate our streets and pull families apart. With the recent incident of an ICE agent being allowed to use the FGPD restroom, this brought understandable concerns about the City’s relation with ICE and the integrity of our Sanctuary City status. We need to renew our emergency declaration and show we are a Sanctuary City by abiding to our promise. I would support continued collaboration with community groups to provide legal and financial resources to those residents who have been affected.",
+      "note": "Written answer to a local news site's questionnaire, as a candidate for the Forest Grove City Council. The question is on the city's emergency declaration over federal immigration enforcement and its sanctuary status. Asylum is not named. Page opened with a person present.",
+      "subjects": [
+        "sanctuary city",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/990f29dc5cf110bec56074e09771f329da5f2e4c7db8a3fd31dea2ca55df5aa2",
+          "sha256": "990f29dc5cf110bec56074e09771f329da5f2e4c7db8a3fd31dea2ca55df5aa2"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -95,13 +121,12 @@
         "local-record documents: this place is not covered",
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://www.newsinthegrove.com/forest-grove-council-candidate-mallory-hiefield-answers-our-questionnaire/",
         "closed to our tools: https://www.votemalloryhiefield.com/meet_mallory",
         "closed to our tools: https://www.newsinthegrove.com/hiefield-valenzuela-and-martinez-lead-forest-grove-city-council-race/",
-        "closed to our tools: https://www.newsinthegrove.com/seven-candidates-run-for-three-forest-grove-city-council-seats/"
+        "closed to our tools: https://www.newsinthegrove.com/seven-candidates-run-for-three-forest-grove-city-council-seats/",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T04:46:10.968Z",
       "by": "late additions, step 54: search for own words and acts"
     },
@@ -220,12 +245,10 @@
         "local-record documents: this place is not covered",
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
-        "real lead: this person's own answers are on a page that is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://www.newsinthegrove.com/forest-grove-council-candidate-mallory-hiefield-answers-our-questionnaire/",
         "closed to our tools: https://www.votemalloryhiefield.com/meet_mallory",
         "closed to our tools: https://www.newsinthegrove.com/hiefield-valenzuela-and-martinez-lead-forest-grove-city-council-race/",
-        "closed to our tools: https://www.newsinthegrove.com/seven-candidates-run-for-three-forest-grove-city-council-seats/"
+        "closed to our tools: https://www.newsinthegrove.com/seven-candidates-run-for-three-forest-grove-city-council-seats/",
+        "the answers to a local news site's questionnaire of October 2026, opened with a person present on 2027-01-02, have nothing on help for people who are homeless"
       ],
       "found": 0,
       "at": "2027-01-02T04:46:10.969Z",

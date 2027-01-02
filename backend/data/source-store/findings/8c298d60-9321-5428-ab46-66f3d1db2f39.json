@@ -1,6 +1,31 @@
 {
   "politician_id": "8c298d60-9321-5428-ab46-66f3d1db2f39",
-  "findings": [],
+  "findings": [
+    {
+      "id": "455b0a102aa67c18e407fb1fee7004696d21a2cbaa8bf8b7d6118f0544e2e013",
+      "kind": "own-words",
+      "url": "https://GrubbsForClerk.com/#:~:text=Let%27s%20find%20ways%20to%20improve%20experiences%20while%20ensuring",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Let's find ways to improve experiences while ensuring your Constitutional Right to vote and be heard.",
+      "note": "From the home page of the own campaign site, as a candidate for circuit court clerk. Proof of identity or citizenship is not named. Page opened with a person present.",
+      "subjects": [
+        "right to vote"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/2f347b0caa82143350ab68a76729e7bcc0446275284d4501202f40539221de84",
+          "sha256": "2f347b0caa82143350ab68a76729e7bcc0446275284d4501202f40539221de84"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -123,13 +148,11 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "a party page speaks of a safe and secure election in its own words; not filed",
-        "real lead: the own campaign site is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://ballotpedia.org/Cameron_Grubbs_(Delaware_County_Circuit_Court_Clerk,_Indiana,_candidate_2026)",
         "closed to our tools: https://facebook.com/GrubbsforClerk",
-        "closed to our tools: https://GrubbsForClerk.com"
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T07:19:45.395Z",
       "by": "late additions, step 60: search for own words and acts"
     },
@@ -296,11 +319,9 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "a party page says in its own words that this person wants the county to offer marriage services again so that people can marry those they love; not this person's own words; not filed",
-        "real lead: the own campaign site is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://ballotpedia.org/Cameron_Grubbs_(Delaware_County_Circuit_Court_Clerk,_Indiana,_candidate_2026)",
         "closed to our tools: https://facebook.com/GrubbsforClerk",
-        "closed to our tools: https://GrubbsForClerk.com"
+        "the own campaign site, opened with a person present on 2027-01-02, has nothing on marriage of same-sex couples"
       ],
       "found": 0,
       "at": "2027-01-02T07:19:45.396Z",
