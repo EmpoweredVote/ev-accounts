@@ -300,6 +300,10 @@ class LiveStore:
     def known_files(self, shas):
         return set(self.sql("select to_jsonb(f.sha256) from essentials.saved_page_files f join j on f.sha256 = j.d #>> '{}'", list(shas))) if shas else set()
 
+    def known_bills(self, shas):
+        """Which of these files are in the store of bill texts (`npm run bill-text`), which records each one's own address."""
+        return set(self.sql("select to_jsonb(b.sha256) from essentials.bill_text_documents b join j on b.sha256 = j.d #>> '{}'", list(shas))) if shas else set()
+
     def put(self, files):
         """files: {sha256: (type, bytes)}. Bytes first, so a row in the table always has its file."""
         def one(x):
@@ -402,6 +406,7 @@ class FolderStore:
             return save
         return json.load(open(p)) if os.path.exists(p) else {}
     def known_files(self, shas): return set(shas) & set(self._t('files'))
+    def known_bills(self, shas): return set(shas) & set(self._t('bills'))
     def put(self, files):
         for s, (k, b) in files.items():
             if b:

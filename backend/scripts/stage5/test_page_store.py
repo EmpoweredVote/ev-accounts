@@ -423,6 +423,23 @@ class T(unittest.TestCase):
         lost = self.file(w + f"pages/{name(self.u + '/lost')}.txt", '200\nA page the store never got.'); self.assertEqual(go(), 1, 'in the map, not in the store'); os.remove(lost)
         self.file(w + 'pages/' + 'ab' * 12 + '.txt', '200\nNot in the map.'); self.assertEqual(go(), 1)
 
+    def test_a_batchs_working_copy_is_known_by_the_page_map_beside_it(self):
+        """The write tools name a batch's pages sha1(address).txt: 2,721 such copies of stored pages kept a topic's check red (2027-01-01)."""
+        import hashlib, page_scan
+        u, lost = 'https://b.org/2', 'https://b.org/lost'; n = lambda x: 's3-prep-lamps/stage5/write/w/pages/' + hashlib.sha1(x.encode()).hexdigest() + '.txt'
+        rels = [n(u), n(lost), n('https://b.org/not-in-the-map')]
+        self.assertEqual(page_scan.mapped_copies(self.d, rels, {'b.org/2'}), set(), 'no map: nobody knows the address')
+        self.file('s3-prep-lamps/stage5/write/w/pagemap.json', json.dumps({u: 1, lost: 1}))
+        self.assertEqual(page_scan.mapped_copies(self.d, rels, {'b.org/2'}), {n(u)}, 'only the address that the store has')
+
+    def test_a_bill_text_in_the_bill_store_needs_no_saved_page(self):
+        """A bill text kept byte for byte in the bill store has its address there (168 files, 2027-01-01). Any other file still needs one."""
+        import page_scan, saved_pages
+        go = lambda: page_scan.check(os.path.join(self.d, 'person-pages'), self.d, 'lamps', [], saved_pages.missing_lines, ps.FolderStore(self.store), '2026-01-01')
+        b = b'A BILL to light every lamp.'; self.file('s3-prep-lamps/stage5/texts/law/x.html', b.decode()); self.assertEqual(go(), 1, 'not in the bill store')
+        json.dump({ps.sha(b): {}}, open(os.path.join(self.store, 'bills.json'), 'w')); self.assertEqual(go(), 0)
+        self.file('s3-prep-lamps/stage5/texts/law/y.html', 'Another text.'); self.assertEqual(go(), 1)
+
     def test_a_congressional_record_page_is_known_by_its_name(self):
         """The same Record page fetched twice differs by a few bytes; 17 such files kept a topic's check red (2026-12-28)."""
         import page_scan
