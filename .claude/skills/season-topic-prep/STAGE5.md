@@ -731,6 +731,16 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   which, for example "house committee printing"), never the enrolled bill, whose lines differ.
 - **Newly elected people: read their own sites too** (school-vouchers, 2027-01-01). One search a person missed them. BallotReady's page of a
   person lists the own sites; check the office on it (namesakes), then save the site's issue pages in one `npm run page -- save --urls` run.
+- **A new local official can be a former legislator, and the old votes are in no file we hold** (late additions, 2027-01-02). A county auditor had sat in the
+  Indiana House in 2009 and 2010; 36 votes counted. Indiana before 2013: the bill lists, digests and roll-call PDFs are on `archive.iga.in.gov/<year>/bills/` (open to our tools).
+- **Words on a campaign site can belong to the site's template.** One sheriff's site has hidden labels ("Securing America's Borders", "West Virginia Energy") left
+  from a candidate in another state. Our text copy shows them like headings. A heading that no sentence under it takes up is no evidence: look at the page's HTML.
+- **Minutes behind a download button:** the address with a token expires in hours. Save the PDF's text under the lasting page address with
+  `page save --manifest`, and cite that address.
+- **County zoning minutes can be a list of hundreds of PDFs on `*.datapitstop.us`** (Grant County, Indiana; late additions, 2027-01-02). Searches found
+  2; the county's own list held 153, with a vote and remarks on solar farms by a person who was a board member before the office. Minutes that come back
+  "EMPTY" are scans: read them by machine. "UNREAD (short)" was a notice that no meeting was held, or a scan: look at each.
+- **Local groups ask the candidates too**, also for coroner or assessor, and print the written answers (for example `muncieresists.org`).
 - 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
   verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
   `dry-run-1.txt` counts no passages and the read-back holds the batch.
@@ -792,8 +802,13 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   A video is not a reason to hold a person: read its captions first (`yt-dlp --skip-download --write-auto-subs`, or the
   caption track of the page's own player). Whole captions read and nothing on the topic: mark the row `nothing` and say so in
   the search record. Captions that touch the topic have gaps and name no speaker: run On the Record on the sound (section 9).
+  The video site may refuse the sound: do not work around it. Most podcasts publish the same episode as a file in their own feed
+  (the `enclosure` address; robots.txt first). With two guests, never guess from the words who speaks: in late additions step 64
+  the answer on voter ID looked like our person's, and the voices showed that it was the other candidate's.
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
+  **Import once.** A second `topic-stage5-find.ts import` of the same folder writes every search record again (the findings stay
+  single). To change a note before the commit, put the people's files back with git first, then import again, and count the searches.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
   store with its reason; a merge never brings it back, except from a page a person saved. Then judge everybody whose
   result cited it again, and take its passages out of the draft: `check-explained.ts` names every row that still quotes one.
