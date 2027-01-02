@@ -1,6 +1,48 @@
 {
   "politician_id": "10f19df4-8609-598d-afd5-59156543ed4c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bd1f2e955796e346749bf3aec14f6a4ff2018910b0528cb520eea2a83ef95e8e",
+      "kind": "own-words",
+      "url": "https://www.wuky.org/2026-04-27/council-district-5-primary-candidates-answer-questions-about-their-campaigns",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "passage": "I've served on the boards of The Nest, Planned Parenthood of Kentucky, and the Bluegrass Wildwater Association.",
+      "note": "Own answer to a public radio station's questions. It names a seat on the board of Planned Parenthood of Kentucky; it states no position on abortion law.",
+      "subjects": [
+        "abortion",
+        "Planned Parenthood"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.237Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "11038f4cb70c666af7560582200d4388cc3c19393aaf28be8808c31910590786",
+      "kind": "own-words",
+      "url": "https://www.lex18.com/news/covering-kentucky/public-policy-professional-stephenie-hoelscher-to-run-for-lfucg-council-district-5-seat",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "“I will take a balanced, thoughtful approach to addressing homelessness, lack of affordable housing, student housing, historic preservation, infill, and the Urban Service Boundary,” Hoelscher said. “Too often, we get into our respective corners on these sensitive issues because there are no easy answers. I will listen to constituents and stakeholder groups and make informed decisions to address our current and future needs.”",
+      "note": "Words from the press release on the start of the campaign, as quoted by a TV station; the page shows no date.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.237Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +73,319 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 1,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://bluevoterguide.org/KY/candidate_Stephenie_Hoelscher/726670",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://feeds.lexingtonky.news/article/primary-election-results-it-s-gorton-vs-carter-plus-other-local-race-outcomes",
+        "closed to our tools: https://bluevoterguide.org/KY/candidate_Stephenie_Hoelscher/726670",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://feeds.lexingtonky.news/article/primary-election-results-it-s-gorton-vs-carter-plus-other-local-race-outcomes",
+        "closed to our tools: https://bluevoterguide.org/KY/candidate_Stephenie_Hoelscher/726670",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 1,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.237Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Stephenie Hoelscher Lexington Kentucky council same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Stephenie Hoelscher Lexington Kentucky council candidate 2026 campaign website questionnaire",
+        "3 more follow-up searches on this person, an earlier office or a bill, answered",
+        "29 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-05-19/kentucky-lexington-city-council-5-nonpartisan-primary",
+        "closed to our tools: https://ballotpedia.org/Sephenie_Hoelscher",
+        "closed to our tools: https://www.stephforlex.com/",
+        "closed to our tools: https://www.aol.com/news/hoelscher-wolter-face-off-november-012309770.html",
+        "closed to our tools: https://www.kentuckyelection.org/survey-responses",
+        "closed to our tools: https://www.kentuckyelection.org/general-survey-responses",
+        "closed to our tools: https://lex.vote/fiscal-court"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.238Z",
+      "by": "late additions, step 52: search for own words and acts"
     }
   ]
 }
