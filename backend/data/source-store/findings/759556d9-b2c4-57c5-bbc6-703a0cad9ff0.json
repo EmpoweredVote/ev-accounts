@@ -1,6 +1,91 @@
 {
   "politician_id": "759556d9-b2c4-57c5-bbc6-703a0cad9ff0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "964625df41a7c4e2af2029355344df2338cb14391d1d28744a2a8ebace599c26",
+      "kind": "own-words",
+      "url": "https://www.fox5atlanta.com/news/south-fulton-ordinance-ice-detention-center",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "passage": "\"ICE detainment centers are not something that we want in our communities,\" Willis said. \"We are not cooperating or collaborating with ICE in the raids arresting nonviolent immigrants.\"",
+      "note": "Words as a city council member on an own resolution against ICE detention centers in the city, as quoted in a TV news report. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "detention centers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44250d5b4723ad6da4456b42354c1c72a9ac92270a60f725fb6181deddcddf62",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/atlanta/news/south-fulton-passes-ban-on-ice-detention-centers-as-federal-plans-face-backlash-in-metro-atlanta/",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "passage": "\"Several residents were concerned that ICE detainee centers may be a consideration for the City of South Fulton because there is a huge warehouse industry,\" said councilwoman Helen Willis, who introduced the resolution. \"This resolution says that we will put in our zoning code that we don't want the allowable use of ICE detaining centers in our city.\"",
+      "note": "Words as the council member who introduced the resolution, as quoted in a TV news report. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "detention centers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "29c855ceedcd9cd5a677645da0bfab45a36d10d254d87955296800882a0ead4f",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/atlanta/news/south-fulton-passes-ban-on-ice-detention-centers-as-federal-plans-face-backlash-in-metro-atlanta/",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "passage": "\"We want our industry where we have warehouses to be used for warehouse industry. We don't want it to house immigrants and we don't want immigrants mistreated, non-violent immigrants specifically,\"",
+      "note": "Words as the council member who introduced the resolution, as quoted in a TV news report. Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "detention centers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "991877539f518d00ba6c300b2cc3deb93c6082be369451cf478519cc3026d51c",
+      "kind": "own-words",
+      "url": "https://www.helenzwillis.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Expand access to healthcare, mobile care, senior wellness, and mental health access.",
+      "note": "Own campaign website. Who should pay for care is not named.",
+      "subjects": [
+        "access to care",
+        "seniors"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 52: search for own words and acts",
+        "fetched_at": "2027-01-02T02:53:24.217Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +116,318 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.216Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "real lead: a news page of May 2022 on a wish to ban guns in city parks is closed to our tools; it is not known which council member it is about",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://helenzwillis-for-d3.squarespace.com/meet-helen",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://www.atlantanewsfirst.com/2022/05/02/city-south-fulton-council-member-wants-guns-banned-city-parks/",
+        "closed to our tools: https://georgiacarry.org/cms/?p=5166",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the city resolution against ICE detention centers, February 2026, is known only from news reports, which differ on the count of votes; the vote was not filed",
+        "closed to our tools: https://www.atlantanewsfirst.com/2026/02/26/south-fulton-city-council-votes-adopt-resolution-banning-ice-detention-centers/?outputType=amp",
+        "closed to our tools: https://www.wrdw.com/2026/02/15/ga-senator-south-fulton-councilmember-propose-legislation-stop-ice-detention-centers/?outputType=amp",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 3,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://helenzwillis-for-d3.squarespace.com/meet-helen",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.change.org/decision-makers/helen-willis-south-fulton-city-council-district-3",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://atlantadailyworld.com/?p=359891",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.aol.com/news/south-fulton-district-3-town-113537453.html",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.aol.com/news/south-fulton-district-3-town-113537453.html",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "the own site speaks of money for libraries, not of which books they hold; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://atlantadailyworld.com/?p=359891",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.aol.com/news/south-fulton-district-3-town-113537453.html",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 1,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Helen Willis Fulton County commissioner South Fulton same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Helen Willis Fulton County commissioner South Fulton South Fulton city council candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "20 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "gap: South Fulton City Council, 2017 to 2026: its votes were not read by name; its public data service refuses our tools",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://goodparty.org/people/helen-willis-f2c6cd37",
+        "closed to our tools: https://atlantadailyworld.com/2025/10/25/helen-willis-campaign-for-fulton-county-commission-gains-early-lead-following-successful-kickoff/",
+        "closed to our tools: https://atlantadailyworld.com/2026/06/17/helen-zenobia-willis-wins-democratic-nomination-for-fulton-county-commission-district-5/",
+        "closed to our tools: https://www.aol.com/news/south-fulton-district-3-town-113537453.html",
+        "closed to our tools: https://www.walb.com/video/2026/02/25/south-fulton-vote-resolution-banning-ice-facilities/",
+        "closed to our tools: https://www.11alive.com/video/news/south-fulton-blocks-ice-detention-facilities/85-a8294286-3a9b-4271-8aab-5e9152ad2119",
+        "closed to our tools: https://www.helenzwillis.com/issues"
+      ],
+      "found": 0,
+      "at": "2027-01-02T02:53:24.217Z",
+      "by": "late additions, step 52: search for own words and acts"
     }
   ]
 }
