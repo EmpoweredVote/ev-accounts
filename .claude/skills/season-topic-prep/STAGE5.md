@@ -99,6 +99,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   lines are a lead, not a signature. ▶ Also look for a state office that collects local laws (California's ethics
   agency keeps every city's rules on campaign gifts): the certificate at the end of an ordinance prints who voted how. A scan comes
   back EMPTY; read the kept PDF with `pdftoppm` and `tesseract`, and look at the page image where old words are struck out.
+  🔴 Pages can be scanned upside down, and `tesseract` then prints letters that look like text: read each page at 0 and 180 degrees (also 90 and
+  270 if both are poor) and keep the reading with the most common English words. One county: 170 of 237 pages were turned (2027-01-02).
   **After several rounds, measure before you search again.** Abortion step 38 (2026-12-27): people with "nothing found" were drawn
   at random, with 20 known people hidden among them (17 came back). Three new searches each found words or an act for 16 of 100 state
   and federal people, and for 0 of 100 local people. So search the state and federal group again, and stop for the local group.
