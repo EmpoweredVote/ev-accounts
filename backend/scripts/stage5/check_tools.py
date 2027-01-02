@@ -15023,6 +15023,30 @@ def check_run_left_the_default_scorecard_alone(t):
 # --jobs <n>: run the checks in n processes side by side (default: half the cores, at most 8; 1 = one after another). Each
 # process takes every n-th check, in its own temp and lessons folders; no check changes. The scorecard guard runs here, last.
 GUARD = 'check_run_left_the_default_scorecard_alone'
+@check
+def named_beside_finds_the_colleague_a_cited_passage_names(t):
+    """Campaign finance step 76 (2027-01-02): the author of a resolution and an aye in a roll call stood as "nothing found", while the
+    passages that name them were cited for colleagues only. A namesake of another council, a page filed for the person, and an
+    act nobody cites must stay out; surnames count only inside one body."""
+    import csv as _c
+    def person(i, name, office, state='XX'): return dict(politician_id=i, full_name=name, office_id=office, level='local', state=state)
+    who = [person('a', 'Ann Able', 'o1'), person('b', 'Ben Böll, Jr.', 'o2'), person('c', 'Cy Cole -', 'o3'), person('d', 'Di Cole', 'o9'), person('e', 'Ed Eve', 'o4'), person('f', 'Ben Boll', 'o8', 'YY')]
+    os.makedirs(f'{t}/codes'); os.makedirs(f'{t}/findings')
+    with open(f'{t}/roster.tsv', 'w', newline='') as f: w = _c.DictWriter(f, who[0], delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(who)
+    def put(d, i, x):
+        with open(f'{t}/{d}/{i}.json', 'w') as f: json.dump(x, f)
+    F = lambda i, u, s: dict(id=i, url=u, act='yea', passage=s)
+    put('findings', 'a', dict(findings=[F('1', 'u1', 'Author: Councilmember Ben Boll; co-sponsors Able, Eve'), F('2', 'u2', 'Ayes: Able, Cole, Eve'), F('3', 'u3', 'Ed Eve spoke')]))
+    put('findings', 'e', dict(findings=[F('4', 'u1', 'x'), F('5', 'u2', 'x')]))
+    put('codes', 'a', dict(outcome='doesnt-fit', finding_ids=['1', '2'])); put('codes', 'b', dict(outcome='no-stance')); put('codes', 'e', dict(outcome='no-stance'))
+    with open(f'{t}/bodies.json', 'w') as f: json.dump({'o1': 'Xtown', 'o2': 'Xtown', 'o3': 'Xtown', 'o4': 'Xtown', 'o9': 'Ytown'}, f)
+    go = lambda *m: subprocess.run([sys.executable, '-I', f'{TOOLS}/named_beside.py', '--roster', f'{t}/roster.tsv', '--codes', f'{t}/codes', '--findings', f'{t}/findings', *m], capture_output=True, text=True)
+    r = go('--bodies', f'{t}/bodies.json'); got = sorted(tuple(x.split('\t')[:2]) for x in r.stdout.split('\n') if '\t' in x)
+    assert r.returncode == 1 and got == [('FULL', 'b'), ('SURNAME', 'c')], (r.stdout, r.stderr)
+    r = go(); assert r.returncode == 1 and 'NOT CHECKED' in r.stdout and 'SURNAME' not in r.stdout, r.stdout
+    os.remove(f'{t}/codes/a.json'); r = go(); assert r.returncode == 2 and 'NOTHING CHECKED' in r.stdout, r.stdout
+
+
 CHECKS = [f for f in CHECKS if not ONLY or ONLY in f.__name__ or f.__name__ == GUARD]
 PART = os.environ.get('CHECK_TOOLS_PART', '')   # "<i>/<n>", set for the processes below
 

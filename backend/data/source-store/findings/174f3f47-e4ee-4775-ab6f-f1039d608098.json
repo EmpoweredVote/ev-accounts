@@ -1,6 +1,53 @@
 {
   "politician_id": "174f3f47-e4ee-4775-ab6f-f1039d608098",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9298a89f353d83a2894bc3df3853514fd55c374f43b7d8955ee6f790abc837e5",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_compton.pdf",
+      "date": "2021-02-09",
+      "date_precision": "day",
+      "passage": "The City Council hereby imposes no limit on the campaign contributions that a candidate for Elective City office may receive for any separate City election.",
+      "act": "yea",
+      "motion": "Compton Ordinance No. 2,331: no limit on gifts to candidates for city office",
+      "local_record": true,
+      "note": "Compton City Council, 2021-02-09: yes (4 to 0, 1 absent), its own item with a named vote. A state law put a default limit on cities without one of their own from January 1, 2021. The signed paper bears the number 2,330; the minutes of the meeting call it 2,331.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 76",
+        "fetched_at": "2027-01-02T17:09:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "58c15b14ded429ada51c1d56bf1c9998fc6e89b1b1323d5555b572a45c6db521",
+      "kind": "record",
+      "url": "https://www.fppc.ca.gov/siteassets/documents/tad/ordinances/cities/r_compton.pdf",
+      "date": "2021-02-09",
+      "date_precision": "day",
+      "passage": "AYES: COUNCIL MEMBERS- Chambers,McCoy,Sharif,Brown",
+      "act": "yea",
+      "motion": "Compton Ordinance No. 2,331: no limit on gifts to candidates for city office",
+      "local_record": true,
+      "note": "The vote as certified by the city clerk, 2021.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 76",
+        "fetched_at": "2027-01-02T17:09:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -152,6 +152,9 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
 - 🔴 **Found the official roll call? File it for everyone who voted, not only for the people on your list.** (Guns step 71,
   2026-12-27.) The list held two Bend councilors. The minutes named seven, and four of the others stood as "nothing found" after
   one search. Check every name in the vote against the roster, both sides and the mover and seconder. The same goes for a county board.
+- 🔴 **Before "nothing found" is written, run `named_beside.py --bodies`** (tools README). (Campaign finance step 76, 2027-01-02.) Three officials stood
+  as "nothing found" while the store held the passage that names them, filed for colleagues only: the author of a Berkeley resolution and an aye in a
+  San Francisco roll call among them. Run it again after every batch that adds council votes. Each line is a lead: check the office, then read the page.
 - 🔴 **Never ask for the name near the word in minutes.** (School library books, 2027-01-01.) A search of saved pages that wanted the surname
   within 600 characters of "banned books" passed over an Atlanta roll call: the names stand in a list after the motion, as surnames. Four
   council members who voted yes stood as "nothing found" or were about to. In minutes, journals and other papers with a list of votes, take
