@@ -83,6 +83,31 @@
         "fetched_at": "2027-01-01T18:43:33.717Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f0b3752106f97a86c49325f1c5609b0537b128712008bc3ec11b5256d621a7f1",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/voter-guides/contests/district-34b-one-seat/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The General Assembly has erred greatly in halting the critical 287(g) program, which permitted cooperation between local corrections and federal law enforcement, removing dangerous criminal illegal aliens from our communities. I will fight to restore this critical program to keep all Marylanders safe. Marylanders of all backgrounds deserve to feel secure in their own communities, and I will fight for policies to hold criminals accountable and keep our families safe.",
+      "note": "Written answer in the voter guide of the news site Maryland Matters for the November 2026 election, as a candidate for the Maryland House of Delegates. The question: what will you do to support immigrant communities in Maryland? Page opened with a person present. Asylum is not named.",
+      "subjects": [
+        "287(g)",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 83 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T04:13:43.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/5dc69f92c78c02a3b0c527fc5ae1ba4e5431f8670082646494ab01561592acc4",
+          "sha256": "5dc69f92c78c02a3b0c527fc5ae1ba4e5431f8670082646494ab01561592acc4"
+        }
+      }
     }
   ],
   "searches": [
@@ -168,12 +193,11 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "namesake left out: another member of the Maryland legislature with this last name",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://www.baltimoresun.com/2026/05/20/maryland-general-assembly-senate-district-34-house-34a-34b-candidates-2026-election/",
-        "closed to our tools: https://marylandmatters.org/voter-guides/contests/district-34b-one-seat/",
-        "closed to our tools: https://marylandmatters.org/voter-guides/contests/district-34b/"
+        "closed to our tools: https://marylandmatters.org/voter-guides/contests/district-34b/",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T18:43:33.717Z",
       "by": "late additions step 44"
     },
