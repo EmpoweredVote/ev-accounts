@@ -597,6 +597,56 @@
         "fetched_at": "2027-01-02T09:13:38.215Z",
         "method": "api"
       }
+    },
+    {
+      "id": "752730927795424bddceddaa51c08ed032e7a4c8832887e94193ecf6b3818a2a",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2016/bills/house/1005/",
+      "date": "2016-03-09",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1005-2016",
+      "act": "yea",
+      "motion": "- Rules Suspended. Conference Committee Report 1",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, - Rules Suspended. Conference Committee Report 1, 2016-03-09: yea (tally 52–43).",
+      "subjects": [
+        "change several education rules, including letting families under an income limit apply for private school vouchers in the middle of the scho"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 60 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-02T16:31:56Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "424dab4fd9c303ce9bf99fba9a5be3e92aa3c701cbdca31ffb129994376db3e0",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2014/bills/senate/282/",
+      "date": "2014-02-24",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-282-2014",
+      "act": "yea",
+      "motion": "Floor -",
+      "gate_by_topic": {
+        "school-vouchers": "none"
+      },
+      "note": "IN House, Floor -, 2014-02-24: yea (tally 62–36).",
+      "subjects": [
+        "add special education money to private school vouchers, which have an income limit"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 60 (roll calls from the datasets on disk), by member id",
+        "fetched_at": "2027-01-02T16:31:56Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -708,15 +758,12 @@
         "gap: county council member and county commissioner before 2013, and the city plan commission now: no minutes were read; our tool does not know where the county keeps them",
         "the automatic captions of a recorded interview or forum with this person read: nothing on this topic",
         "pages of other places named Johnson in other states were left out",
-        "real lead: a news story on a county forum on illegal immigration with candidates is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://dailyjournal.net/2026/11/03/whos-on-the-ballot-these-candidates-are-up-for-election-today-in-johnson-county/",
         "closed to our tools: https://dailyjournal.net/2026/05/05/gabehart-price-win-gop-nods-for-johnson-county-council/",
-        "closed to our tools: https://dailyjournal.net/?p=1920437",
-        "closed to our tools: https://dailyjournal.net/?p=1902069",
         "closed to our tools: https://dailyjournal.net/2026/05/04/whos-on-the-ballot-these-candidates-are-up-for-election-tuesday-in-johnson-county-4/",
         "closed to our tools: https://dailyjournal.net/2026/05/05/live-updates-2026-election-results-for-johnson-county/",
-        "closed to our tools: https://dailyjournal.net/?p=1694616"
+        "closed to our tools: https://dailyjournal.net/?p=1694616",
+        "two news stories on county meetings on illegal immigration in 2024, opened with a person present on 2027-01-02, do not name this person as speaking or attending"
       ],
       "found": 0,
       "at": "2027-01-02T09:13:38.214Z",

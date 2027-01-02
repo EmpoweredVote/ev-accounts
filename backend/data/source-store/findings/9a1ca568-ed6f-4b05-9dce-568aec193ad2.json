@@ -1,6 +1,69 @@
 {
   "politician_id": "9a1ca568-ed6f-4b05-9dce-568aec193ad2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "597e3a640d23b2b529061a703db6a3d7b4382f30a514cb0f56297e6193953464",
+      "kind": "record",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/5061/NSD/4816531/03C_MINUTES_12-14-22__1_.pdf",
+      "date": "2022-12-14",
+      "date_precision": "day",
+      "instrument_id": "UT-NEBO-IIB-2022",
+      "act": "yea",
+      "motion": "Motion to approve Policy IIB, Library Materials",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Nebo School District board, December 14, 2022, own agenda item. From the minutes: \"Rick Ainge presented the motion to approve Policy IIB – Library Materials. Shauna Warnick seconded the motion. All members present voted in favor.\" The minutes name this member as present. The text of the policy is the version the board adopted that evening, from its own meeting papers. State law HB 374 (2022) already banned \"sensitive materials\", meaning pornographic or indecent material, in schools; Step Two of the review applies that law, and Step One does not rest on it.",
+      "subjects": [
+        "school library books",
+        "library policy",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 84 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T17:14:07.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/63eacee63fe124a22ad4c6218d95af52ebc7a4ec53998802f5c2a3922bb71fa1",
+          "sha256": "63eacee63fe124a22ad4c6218d95af52ebc7a4ec53998802f5c2a3922bb71fa1"
+        }
+      }
+    },
+    {
+      "id": "7308c5e4a7f51bad5c1df39d125665569881e768012c74787ae2daad699a880e",
+      "kind": "record",
+      "url": "https://go.boarddocs.com/ut/nebo/Board.nsf/files/D9WSJS6CF288/$file/03C%20MINUTES%209-11-24%20(1).docx",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "instrument_id": "UT-NEBO-IIB-2024",
+      "act": "yea",
+      "motion": "Motion to approve Policy IIB, Library Materials",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Nebo School District board, September 11, 2024, own agenda item. From the minutes: \"Shannon Acor presented the motion to approve Policy IIB – Library Materials. Shauna Warnick seconded the motion. All members present voted in favor.\" The minutes name this member as present. This vote revised the policy of 2022: it added an online platform where parents see what their child borrows, and moved the review of \"sensitive materials\" into a separate policy. The review on other grounds was already in the policy of 2022 and stayed.",
+      "subjects": [
+        "school library books",
+        "library policy",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 87",
+        "fetched_at": "2027-01-02T18:07:56.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/3a63aac5eeb6fa005a08dd4df3badbe8856959fddb4a2db11ab82f1bcf5c7130",
+          "sha256": "3a63aac5eeb6fa005a08dd4df3badbe8856959fddb4a2db11ab82f1bcf5c7130"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "education-library-books",
@@ -14,9 +77,11 @@
       "places": [
         "search: \"Nebo School Board\" candidate statement Rowley Taylor Wilson Betts Acor Warnick Ainge [votesearch.utah.gov]",
         "search: Daily Herald 2026 Nebo OR Provo school board candidate Q&A Warnick Ainge Acor Betts Boyce Partridge Van Wagenen Hall",
-        "gap: No document with this member's own words found."
+        "gap: No document with this member's own words found.",
+        "a page opened with a person present on 2027-01-02; its words or votes on this topic are filed",
+        "the board's own meeting papers (BoardDocs), read 2027-01-02: the policy on library materials as adopted on December 14, 2022 and as revised on September 11, 2024, and the minutes of both votes"
       ],
-      "found": 0,
+      "found": 2,
       "at": "2026-12-22T20:38:25.705Z",
       "by": "source-collector (school boards)"
     }
