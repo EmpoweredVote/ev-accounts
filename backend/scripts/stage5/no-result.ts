@@ -18,6 +18,7 @@
  *   inactive   won a general election in the last 120 days, but the winner row names a record that is switched off, so no roster
  *              holds the person. Look for their second, active record: give THAT a result, then a reason line under the id printed
  *              here. (J.D. Ford, U.S. House, had none on six topics: the roster's gaps file named the row, nobody read it. 2026-12-30)
+ *              The reason line silences this warning, not the fault: the seat shows no member from the day the term starts.
  * --tracker writes everybody without a result who was searched, for the tracker page ("searched, result not written yet").
  * It WRITES that file, and refuses one that is not such a list. It keeps the people the file already names who still have no result: older searches are not all in the store.
  * --pages writes every address that a reason names, with everyone who waits for it: the start of the list of pages to open with a
@@ -170,7 +171,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const r of open.slice(0, 40)) console.log(`  NO REASON  ${r.politician_id}  ${r.full_name} (${r.state ?? 'US'}, ${r.office ?? ''}) ${r.group}`);
   if (open.length > 40) console.log(`  and ${open.length - 40} more: --out <tsv> writes them all`);
   const off = inactiveWinners(winners, have, reasons);
-  for (const w of off) console.log(`  WINNER ON AN INACTIVE RECORD  ${w.politician_id}  ${w.full_name} (${w.position_name}): look for the active record of the same person`);
+  for (const w of off) console.log(`  WINNER ON AN INACTIVE RECORD  ${w.politician_id}  ${w.full_name} (${w.position_name}): look for the active record of the same person. The app hides this one, so the seat stays empty when the term starts: get the records merged`);
   console.log(open.length || off.length ? 'NOT DONE: give each of them a result or a reason' : 'OK: everybody without a result is leaving or has a reason');
   process.exit(open.length || off.length ? 1 : 0);
 }
