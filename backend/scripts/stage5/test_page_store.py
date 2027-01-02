@@ -301,6 +301,25 @@ class T(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr); self.assertEqual(open(out, 'rb').read(), whole)
         self.assertEqual(self.run_('original', '--url', self.u + '/zz', '--out', out + '2').returncode, 1)
 
+    def test_tidy_takes_the_originals_of_finished_searches(self):
+        """A topic's search keeps page originals of its own (<unit>/html/orig-<hash>.html): 4.2 GB stood there on 2027-01-01, 99% of it in the store."""
+        store = ps.FolderStore(self.store); old = time.time() - 30 * 3600
+        def unit(name, n, stored=True, when=old, file=None):
+            d = os.path.join(self.d, 's3-prep-lamps', 'stage5', 'search', name); os.makedirs(os.path.join(d, 'html'), exist_ok=True)
+            p = os.path.join(d, 'html', file or 'orig-%024x.html' % n); b = f'<html><p>lamp {n}</p></html>'.encode(); open(p, 'wb').write(b)
+            if stored: s = ps.sha(b); store.put({s: ('html', b)}); store._t('files', {**store._t('files'), s: dict(sha256=s, byte_size=len(b), file_type='html', body_text='')})
+            os.utime(p, (when, when)); return p
+        goes = unit('quiet', 1); missing = unit('quiet', 2, stored=False); other = unit('quiet', 3, file='notes.html')
+        busy = unit('busy', 4); note = os.path.join(os.path.dirname(os.path.dirname(busy)), 'results.json'); open(note, 'w').write('{}')   # somebody works in this unit now
+        young = unit('young', 5, when=time.time() - 3600); link = os.path.join(os.path.dirname(goes), 'orig-%024x.html' % 9); os.symlink(other, link); os.utime(link, (old, old), follow_symlinks=False)
+        r = self.run_('tidy', '--hours', '3', '--go'); self.assertIn('not read back yet', r.stdout, r.stderr); self.assertTrue(os.path.exists(goes))
+        self.assertEqual(self.run_('verify').returncode, 0)
+        r = self.run_('tidy', '--hours', '3'); self.assertIn('would delete 1 originals', r.stdout, r.stderr); self.assertTrue(os.path.exists(goes))
+        r = self.run_('tidy', '--hours', '3', '--go'); self.assertIn('deleted 1 originals', r.stdout, r.stderr); self.assertFalse(os.path.exists(goes))
+        for p in (missing, other, busy, note, young): self.assertTrue(os.path.exists(p), p)
+        self.assertTrue(os.path.islink(link)); self.assertIn('a search worked here in the last 24 hours', r.stdout); self.assertIn('not in the store', r.stdout)
+        os.utime(note, (old, old)); self.assertIn('deleted 1 originals', self.run_('tidy', '--hours', '3', '--go').stdout); self.assertFalse(os.path.exists(busy))
+
     def test_clean_reads_back_then_deletes_in_one_go(self):
         """What the topic runner starts before each step: `verify` and `tidy` together, one at a time on this Mac."""
         import fcntl
