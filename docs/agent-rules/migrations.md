@@ -216,3 +216,28 @@ Moved verbatim from `backend/migrations/CLAUDE.md` § "Migrations" on 2026-12-01
     RLS.
   - 🔴 **Never fix a 42501 with a bulk `grant ... on all tables in schema ...`.** That also exposes
     every table in the schema whose RLS is off. Grant the one object, to the one role.
+
+## Merging two records of one person
+
+Written after CA_0872 to CA_0875 (2027-01-01 and 2027-01-02). `CA_0875` is the model with answers, `CA_0873` the one without.
+
+1. **Read everything both records hold before you choose.** Scan every column that can hold a politician id, not a list from memory: votes and
+   cosponsors have no foreign key to `politicians`, so a delete succeeds and leaves them orphaned.
+2. 🔴 **The record with answers in a closed season stays**, also when it is the one that is switched off. A merge never edits a closed season and
+   never sets `allow_closed_season_write`. The first plan for CA_0875 had this the wrong way round, and only the scan showed it.
+3. **Prove that it is one person**, from a page or filing that ties both offices together. An equal name is not proof.
+4. 🔴 **Check where each name and committee link came from before you keep it.** A discovery sweep had made a record from the campaign committee of
+   another politician with the same surname. CA_0874 kept that person's first name as an alternate name; CA_0875 had to take it out.
+   A wrong committee link becomes `research_status = 'disputed'` with a note, and is not moved as if it were right.
+5. **Order, because the foreign keys are not deferrable.** `politician_context_evidence` hangs on `politician_context`, and `own_words_passages` on
+   `topic_research_outcomes`, both with ON DELETE CASCADE. Copy the parent rows to the surviving id, repoint the children, then delete the old
+   parents. Deleting first silently deletes the evidence.
+6. **Assert in the migration:** the exact row count of every table before; zero rows of the retired id after; and the same md5 of answers,
+   contexts and outcomes before and after, so the content is shown to be unchanged.
+7. **In the same PR:** move `backend/data/source-store/findings/<retired id>.json` and replace the id in `instruments/`; remove the pair from
+   `duplicate-people-baseline.json` **by hand** (`--update-baseline` rewrites the file and dropped 15 notes of other sessions); swap the id in
+   `stance-source-baseline.json`. Leave old migrations and proposals as they are.
+8. **After applying:** run `check:stance-sources` and `stage5/closing-check-all.ts`, read the person back from the API, and see that the old id gives 404.
+   Then take the "second record" lines out of the topics' `no-result-reasons.tsv`.
+
+When the merge cannot be ready before a term starts, switch on the record with the seat first (`CA_0874`) and note the pair in the baseline.

@@ -1555,6 +1555,10 @@ roster said 913, and ten who stay in office were on no list. Judged, nine of the
 **before** the working files go to private storage: the lists it needs had to be brought back.
 It also names a winner whose record is switched off: find the same person's active record and give that one the result
 (healthcare, 2026-12-30: a member-elect of Congress had no result on six topics).
+🔴 **A reason line for that second record hides a fault that voters see: the seat has no member once the term starts.** The app leaves out a
+record that is switched off. That member-elect's House term hung on one until the day before it began, while the finished topics said "same person,
+switched off" (2027-01-02, CA_0874). So also get the two records merged before the term starts, or at least the one with the seat switched on.
+Ask for approval first: it changes live records. How to merge: `docs/agent-rules/migrations.md`, "Merging two records of one person".
 🔴 **A person appointed after the election because the winner gave the seat up stays in office and needs a result.** Until
 2026-12-31 the check called them "leaving": three state legislators (two in Nevada, one in Washington) were hidden, or had a
 reason line that said somebody else won the seat. The check now names them and does not accept such a line for them.
@@ -1992,6 +1996,9 @@ cannot confirm (`below-threshold`), in this order:
 - **Page empty to our fetcher:** check the site's robots file, then open the page in Playwright, one page at a time.
   A page of about 60 characters that is only a title is drawn by a script: it is not empty, and "nothing on topic" would be false. When robots
   allow it, its words also stand in the script file the page loads (`/assets/index-….js`); this is not for a page that refuses us.
+- 🔴 **A page that shows only pictures can hold its words in its own data.** A voter guide made in Canva had no readable text, and we told the
+  runner so; every answer stood in a data block inside the saved `.html`. Search the `.html` for a candidate's name before you call a page
+  unreadable or ask a person to read it aloud (2027-01-02: six council members settled from one guide).
 - **A 200 is not the page.** Look at the title and the final address: an old link can land on the paper's front page, and a
   "not found" page or an expired site can answer normally.
 - 🔴 **Read everything the page says about the person, not only the quote.** On 2026-12-26 the page of a confirmed quote also
@@ -2137,8 +2144,11 @@ cannot confirm (`below-threshold`), in this order:
      window, and do not open its other pages there. Put its addresses on a separate list for the person's normal browser. (healthcare, 2026-12-31:
      four sites sent the check round and round; the other sites did not have to wait for them.)
      `scripts/stage5/save-from-own-browser.sh <out dir> <url>` does one such page in the person's own Vivaldi (macOS): it opens the address, saves
-     it with the browser's own save command and closes only that tab. Only with the person present and their yes for those pages, one page at a
-     time; exit 3 is a human check or a block: stop there. It also serves archive.org copies of sites that no longer exist, which our tool
+     it with the browser's own save command and closes only that tab. Only with the person present and their yes for those pages; exit 3 is a
+     human check or a block: stop there. With a long list, open up to six pages at once, **each from a different site**, and never two of one
+     site (69 pages done this way on 2027-01-02). A PDF is kept as the PDF with its text. An article address that lands on the site's front page
+     is refused: four aol.com addresses were counted as saved articles and held only the front page. Do not try aol.com again; look for the
+     paper that wrote the story. It also serves archive.org copies of sites that no longer exist, which our tool
      refuses because there is no robots file left to read.
      **When archive.org answers "suspected bot traffic" (429, also on its robots file), stop asking by script** and, with the person present
      and their yes, open the page this way (2027-01-01). No person present: list the page as waiting. Run the script itself or with `zsh`, never `bash`.
