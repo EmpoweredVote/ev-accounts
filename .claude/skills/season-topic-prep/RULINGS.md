@@ -1022,6 +1022,16 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   thought we could open ivoterguide, we just have to make sure the data is their own words, not just the site's rating on
   a topic".
 - **Scope:** every topic.
+### Words said at an event are cited from the recording, not from the news story
+- **Ruling:** look for the original recording or the official transcript, and cite that. How: STAGE5.md, "Find the original".
+- **No original found:** the news story stays as the source, with a label, when it quotes the person directly. A reporter's
+  own words about the person still never count.
+- **Order of work:** new research first. Then the items that the Season 3 draft cites. Past seasons are never changed.
+- **What On the Record publishes:** full debates, forums, council meetings and press conferences, and as a rule no news interviews.
+  Other recordings are processed for evidence only.
+- **Date and source:** 2027-01-02, Chris Andrews. Measured the same day: 31 of 200 own-words items from sites that are not
+  plainly official, party, campaign or questionnaire sites were said at an event; of 20 of those, 8 were found with the words in the captions.
+- **Scope:** every topic.
 ## Local rulings
 
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
