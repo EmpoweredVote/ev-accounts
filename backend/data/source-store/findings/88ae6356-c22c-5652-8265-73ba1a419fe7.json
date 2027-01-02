@@ -1,6 +1,49 @@
 {
   "politician_id": "88ae6356-c22c-5652-8265-73ba1a419fe7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f6e17cb0161ec926ec32059073702f81afe77ad20c6d10521106eb039cd4a060",
+      "kind": "own-words",
+      "url": "https://www.muncieresists.org/scotthahn2026",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "I fully support voter access. This ensures that all eligible citizens have a fair and meaningful opportunity to participate in the political process. When barriers such as limited polling locations and long wait times prevent people from casting their ballots, the representative nature of government is weakened.",
+      "note": "Own written answer to a candidate survey of a local group in Delaware County, 2026, for county coroner. The question was what the candidate does to support voter access and named voter ID and the SAVE Act as examples. The answer names neither voter ID nor proof of citizenship.",
+      "subjects": [
+        "voting access",
+        "polling places"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 62: search for own words and acts",
+        "fetched_at": "2027-01-02T07:55:10.163Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "387a902f0c20bc157b261b2aaef9982f554b434586aaa7757d57e15abeccd7d7",
+      "kind": "own-words",
+      "url": "https://www.muncieresists.org/scotthahn2026",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "I support clean energy. I've installed solar panels on my residence that produce over 90% of my own power. To date these panels have saved over 254,242 lbs of CO2 emissions or the equivalent of planting over 1900 trees.",
+      "note": "Own written answer to a candidate survey of a local group in Delaware County, 2026, for county coroner. The question was on the power grid, sources of energy and a clean energy economy. Oil, gas and coal are not named.",
+      "subjects": [
+        "renewable energy",
+        "solar energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 62: search for own words and acts",
+        "fetched_at": "2027-01-02T07:55:10.163Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +74,313 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.162Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.162Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "own words on telling the consulate when a citizen of another country dies; asylum and enforcement are not named; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.162Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 1,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://bluevoterguide.org/district/IN/Delaware_County/41412/531",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://www.wishtv.com/?p=166729",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 1,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://www.wishtv.com/?p=166729",
+        "closed to our tools: https://www.aol.com/delaware-county-coroner-seeks-help-233955111.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "own words that the coroner has an indirect part in health care; health insurance is not named; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.163Z",
+      "by": "late additions, step 62: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Scott Hahn Delaware County Indiana coroner same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Scott Hahn Delaware County Indiana coroner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "10 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "own words on treating LGBTQ people with the same dignity; marriage is not named; not filed",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.cardinalmediabsu.com/article/polls-close-in-delaware-county-results-expected-soon-20260505",
+        "closed to our tools: https://cardinalmediabsu.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/whos-ballot-delaware-county-races-174932804.html",
+        "closed to our tools: https://www.ballstatedailynews.com/article/decision-2026-who-controls-muncies-future-20261102",
+        "closed to our tools: https://www.yahoo.com/news/politics/articles/delaware-county-democrats-turn-corner-032334931.html"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:55:10.164Z",
+      "by": "late additions, step 62: search for own words and acts"
     }
   ]
 }
