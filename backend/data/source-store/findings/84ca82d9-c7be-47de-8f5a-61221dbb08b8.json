@@ -1,6 +1,27 @@
 {
   "politician_id": "84ca82d9-c7be-47de-8f5a-61221dbb08b8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7748a573e92c215277c20aded3821b48360bbd23e484c99d9af75b8db6c26702",
+      "kind": "own-words",
+      "url": "https://patch.com/massachusetts/waltham/meet-waltham-council-candidate-robert-logan",
+      "date": "2023-10-29",
+      "date_precision": "day",
+      "passage": "my campaign is not accepting ANY contributions whatsoever from developers OR the attorneys who represent them",
+      "note": "Own words about campaign money (step 70). A written answer to a news site's questions to candidates. Just before these words: \"g my own campaign, as an individual candidate, and if elected will owe my allegiance only to the voters of Ward 9. I do not represent any special interests, and never did! And to underscore that fact\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

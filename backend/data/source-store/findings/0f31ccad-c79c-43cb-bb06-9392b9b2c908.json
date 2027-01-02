@@ -527,6 +527,55 @@
         "fetched_at": "2027-01-01T18:14:29.867Z",
         "method": "api"
       }
+    },
+    {
+      "id": "070be608efdd611d56f78b1addd4abb4c211eb9f7691795785d9ea343dad1777",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12762/Overview",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "passage": "Assembly Final Passage ( 1st Reprint ) Apr 22, 2025 Yeas: 42, Nays: 0",
+      "act": "yea",
+      "motion": "AB 497: rules for political committees and for campaign gifts that were not spent",
+      "instrument_id": "NV-AB-497-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "All 42 members of the Nevada Assembly voted yes, as the official page says. Selena Torres-Fossett was one of them; the state's vote data names every member.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
+    },
+    {
+      "id": "365d17886849a055b37d8f968adecbd8e554190f20b9d08e228afd1d1ece6803",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/83rd2025/Bills/AB/AB497_EN.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "revising provisions relating to the disposal of unspent campaign contributions",
+      "act": "other",
+      "motion": "AB 497: rules for political committees and for campaign gifts that were not spent",
+      "instrument_id": "NV-AB-497-2025",
+      "note": "The official text of the law. It also says which groups count as a committee for political action and how such committees may use their money.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [

@@ -317,6 +317,32 @@
         "fetched_at": "2027-01-01T19:33:22Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ad7dca69a94f6accdbacda6f39b02c8b7153684a4f17328cadf311b5d8ee7ff",
+      "kind": "record",
+      "url": "https://lims.dccouncil.gov/Legislation/B22-0107",
+      "date": "2018-12-04",
+      "date_precision": "day",
+      "passage": "Action Date Dec 04, 2018 Action Type Final Reading Vote Type Voice Vote Vote Result Approved Vote Detail Brianne K. Nadeau Yes Elissa Silverman Yes Anita Bonds Yes Vincent C. Gray Yes Trayon White, Sr. Yes David Grosso Yes Phil Mendelson Yes Mary M. Cheh Yes Kenyan R. McDuffie Absent Robert C. White, Jr. Yes",
+      "act": "yea",
+      "motion": "B22-0107 (Law 22-250): Campaign Finance Reform Amendment Act of 2017",
+      "instrument_id": "DC-B22-0107-2017",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The voting window of the official page: 12 yes, 1 absent. White also voted yes on the first reading and on both changes to the bill. The law bars businesses that seek or hold city contracts of $250,000 or more from giving to the officials who oversee the contract, and to candidates for those offices, from the first talks until a set time after the contract.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 70",
+        "fetched_at": "2027-01-02T05:11:45Z",
+        "method": "hand-saved"
+      }
     }
   ],
   "searches": [
