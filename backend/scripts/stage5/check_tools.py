@@ -11889,6 +11889,50 @@ def auto_yes_lets_a_campaign_finance_own_words_batch_through_and_keeps_review_on
 
 
 @check
+def auto_yes_lets_a_campaign_finance_committee_motion_explain_a_record_and_place_nobody(t):
+    """Chris Andrews, 2027-01-01: a motion in official minutes may explain an official's record on campaign finance. It never
+    places anybody, it reaches no other topic, and no other act passes as a motion."""
+    n = 0; RULE = 'process.campaign-finance-committee-motion'
+    M = {'kind': 'record', 'act': 'other', 'url': 'https://legislature.idaho.gov/x-Minutes.pdf', 'passage': 'Rep. A made a substitute motion to return RS 1 to sponsor.', 'motion': 'State Affairs: substitute motion to return RS 1'}
+    def go(want, word, b=None, seat=False, outcome='doesnt-fit', cited=None, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d); B, env = ay_batch(d); S = f'{d}/s3-prep-tp/stage5'
+        rows = list(csv.DictReader(open(f'{B}/research.csv'))); assert any(r['value'] not in ('', '0') for r in rows), 'the fixture places somebody'
+        if not seat:
+            with open(f'{B}/research.csv', 'w', newline='') as h:
+                w = csv.DictWriter(h, rows[0].keys()); w.writeheader(); w.writerows({**r, 'value': '0'} for r in rows)
+        for pid, ids in {'a': ['f1'], 'b': ['f2'], 'c': ['f3'], **(cited or {})}.items():
+            json.dump({'politician_id': pid, 'topic_key': 'campaign-finance', 'outcome': outcome if pid == 'b' else 'doesnt-fit', 'value': None, 'finding_ids': ids, 'reasoning': AY_SAYS.get(pid, '')}, open(f'{S}/codes/{pid}.json', 'w'))
+        os.makedirs(f'{d}/findings')
+        for pid, f in {'a': {'id': 'f1', **M}, 'b': {'id': 'f2', **M, **(b or {})}, 'c': {'id': 'f3', **M}}.items(): json.dump({'findings': [f]}, open(f'{d}/findings/{pid}.json', 'w'))
+        k = {'topic': 'campaign-finance', 'batch': 'ho-id', 'roll_calls_compared': 0, 'member_votes_compared': 0, 'motions_compared': 3, 'motion_names_not_found': [],
+             'uncompared_ruling': RULE, 'not_compared': 'no vote is cited', **k}
+        B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env={**env, 'STAGE5_FINDINGS_DIR': f'{d}/findings'})
+        assert word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write'); assert ('desk-check' in [c['name'] for c in log['conditions'] if not c['held']]) == bool(want), log['conditions']
+        return log
+    log = go(0, f'lifted for this batch by {RULE}')
+    for end in (f'rulings/{RULE}.md', 'codes/a.json', 'findings/b.json'):
+        assert any(f.endswith(end) and s != 'absent' for f, s in log['files'].items()), f'an edit of {end} makes the log stale'
+    go(1, 'never places anybody', seat=True)
+    go(1, 'covers doesnt-fit only', outcome='seated')
+    go(1, 'covers campaign-finance only', topic='healthcare')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, "cites 'yea'", b={'act': 'yea'})
+    go(1, "cites 'sponsor'", b={'act': 'sponsor'})
+    go(1, "cites 'own-words'", b={'kind': 'own-words', 'act': None})
+    go(1, 'is not a motion', b={'passage': 'Rep. B asked a question.'})
+    go(1, 'not from a government site', b={'url': 'https://www.idahopress.com/a.gov/story'})
+    go(1, 'is not in the source store', cited={'b': ['f9']})
+    go(1, 'cites no act', cited={'b': []})
+    go(1, 'but 2 motion(s) were compared', motions_compared=2)
+    go(1, 'hold those people', motion_names_not_found=['B'])
+    go(1, 'must be a list', motion_names_not_found=None)
+    go(1, 'rests on motions alone', cosponsorships_compared=1)
+    go(1, 'has votes', roll_calls_compared=1, member_votes_compared=1)
+    go(1, 'differences is 1', differences=1)
+
+
+@check
 def auto_yes_lets_a_school_vouchers_batch_of_own_words_and_sponsored_resolutions_through(t):
     """2026-12-31: a school-vouchers batch may rest on own words, signed papers or council resolutions a person sponsored, which are
     the sponsor's own statement (local.lr5). A sponsored bill, a resolution filed without its words and a vote are refused."""

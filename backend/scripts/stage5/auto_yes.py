@@ -49,6 +49,9 @@ batch-write
                       approve-skip.txt, here and at the approval (own_words_problem).
                       process.campaign-finance-own-words does the same for campaign finance, where approve-skip.txt is
                       needed only while the topic's own-words hold stands (it is retired).
+                      process.campaign-finance-committee-motion lifts the minimums for a campaign-finance batch in which
+                      nobody has a position and everybody rests on a motion they made, as official minutes on a government
+                      site name them (motion_problem).
                       process.school-vouchers-own-words does the same for school vouchers, and also covers a council
                       resolution the person sponsored, when the source store holds its words (local.lr5).
                       process.same-sex-marriage-one-roll-call lifts the second roll call for every batch of that topic
@@ -149,6 +152,8 @@ OWN_WORDS_SSM = 'process.same-sex-marriage-own-words'
 OWN_WORDS_SSM_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{OWN_WORDS_SSM}.md')
 OWN_WORDS_CF = 'process.campaign-finance-own-words'
 OWN_WORDS_CF_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{OWN_WORDS_CF}.md')
+MOTION_CF = 'process.campaign-finance-committee-motion'
+MOTION_CF_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{MOTION_CF}.md')
 OWN_WORDS_SV = 'process.school-vouchers-own-words'
 OWN_WORDS_SV_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{OWN_WORDS_SV}.md')
 ONE_CALL = 'process.same-sex-marriage-one-roll-call'
@@ -389,6 +394,36 @@ def one_call_problem(b, d):
     return '' if cited == votes else f'the results cite {cited} act(s), but {votes} vote(s) were compared: every cited act must be compared'
 
 
+def motion_problem(b, d):
+    """'' when nobody in the batch has a position, and every act their results cite is a motion the person made, taken from
+    official minutes on a government site and compared; else what is wrong. Campaign finance (2027-01-01): a motion explains
+    a record and never places anybody. What each cited act is comes from the source store, not from the batch."""
+    c = json.loads(read(b, 'recipe.json'))
+    if c.get('topic') != 'campaign-finance': return f'{MOTION_CF} covers campaign-finance only, not {c.get("topic")}'
+    if d['roll_calls_compared'] or d['member_votes_compared']: return f'{MOTION_CF} covers a batch without votes only: this one has votes'
+    if d.get('cosponsorships_compared') or d.get('cosponsor_names_not_found'): return f'{MOTION_CF} covers a batch that rests on motions alone'
+    miss, n, cited = d.get('motion_names_not_found'), d.get('motions_compared'), 0
+    if not isinstance(miss, list): return 'desk-check.json: `motion_names_not_found` must be a list (empty when the minutes name every mover)'
+    if miss: return f'{len(miss)} motion(s) not found under the person\'s name in the minutes, hold those people: ' + '; '.join(str(x)[:80] for x in miss[:3])
+    if type(n) is not int or n < 1: return 'desk-check.json: motions_compared must be the true count, 1 or more'
+    placed = [r['full_name'] for r in placed_rows(b)]
+    if placed: return f'{MOTION_CF} never places anybody, but research.csv places ' + '; '.join(placed[:6])
+    for pid in read(b, 'pids-write.txt').split():
+        k = json.loads(read(c['codes'], f'{pid}.json')); ids = k.get('finding_ids') or []
+        if k.get('outcome') != 'doesnt-fit': return f'{pid} has the outcome {k.get("outcome")!r}: {MOTION_CF} covers doesnt-fit only'
+        if not ids: return f'{pid} cites no act'
+        p = watch(os.path.join(findings_dir(), f'{pid}.json'))
+        have = {f['id']: f for f in json.load(open(p, encoding='utf-8'))['findings']} if os.path.exists(p) else {}
+        for i in ids:
+            f = have.get(i)
+            if f is None: return f'{pid}: cited act {i[:12]} is not in the source store'
+            if f.get('kind') != 'record' or f.get('act') != 'other' or not re.search(r'\bmotion\b', f.get('motion') or '', re.I) or not re.search(r'\b(motion|moved)\b', f.get('passage') or '', re.I):
+                return f'{pid} cites {f.get("act") or f.get("kind")!r} that is not a motion: this ruling covers motions only'
+            if not re.match(r'https?://([\w-]+\.)+gov/', f.get('url') or ''): return f'{pid}: the motion is not from a government site (.gov): {(f.get("url") or "")[:80]}'
+        cited += len(ids)
+    return '' if cited == n else f'the results cite {cited} act(s), but {n} motion(s) were compared: every cited act must be compared'
+
+
 def placed_rows(b):
     import csv, io
     return [r for r in csv.DictReader(io.StringIO(read(b, 'research.csv'))) if (r.get('value') or '').strip() not in ('', '0')]
@@ -406,16 +441,16 @@ def uncompared_allowed(b, d):
     desk-check.json says."""
     rid = d.get('uncompared_ruling')
     path = {UNCOMPARED: UNCOMPARED_RULING, SIGNATURES: SIGNATURES_RULING, SIGNATURES_SV: SIGNATURES_SV_RULING, SPONSOR_LISTS: SPONSOR_LISTS_RULING,
-            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING, OWN_WORDS_CF: OWN_WORDS_CF_RULING, OWN_WORDS_SV: OWN_WORDS_SV_RULING, ONE_CALL: ONE_CALL_RULING, SIGNATURES_CF: SIGNATURES_CF_RULING, ONE_CALL_CF: ONE_CALL_CF_RULING}.get(rid) if isinstance(rid, str) else None
-    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SIGNATURES_SV!r}, {SPONSOR_LISTS!r}, {OWN_WORDS_SSM!r}, {OWN_WORDS_CF!r}, {OWN_WORDS_SV!r}, {ONE_CALL!r}, {SIGNATURES_CF!r} or {ONE_CALL_CF!r}'
+            OWN_WORDS_SSM: OWN_WORDS_SSM_RULING, OWN_WORDS_CF: OWN_WORDS_CF_RULING, MOTION_CF: MOTION_CF_RULING, OWN_WORDS_SV: OWN_WORDS_SV_RULING, ONE_CALL: ONE_CALL_RULING, SIGNATURES_CF: SIGNATURES_CF_RULING, ONE_CALL_CF: ONE_CALL_CF_RULING}.get(rid) if isinstance(rid, str) else None
+    if path is None: return False, f'desk-check.json: uncompared_ruling is {rid!r}, not {UNCOMPARED!r}, {SIGNATURES!r}, {SIGNATURES_SV!r}, {SPONSOR_LISTS!r}, {OWN_WORDS_SSM!r}, {OWN_WORDS_CF!r}, {MOTION_CF!r}, {OWN_WORDS_SV!r}, {ONE_CALL!r}, {SIGNATURES_CF!r} or {ONE_CALL_CF!r}'
     p = watch(path)
     if not os.path.exists(p): return False, f'{rid} is missing'
     t = open(p, encoding='utf-8').read()
     fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
     if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{rid} is not active'
     name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
-    # these seven cover every batch of their topic that meets own_words_problem, signatures_problem or one_call_problem; the others name each batch
-    if rid not in (OWN_WORDS_SSM, OWN_WORDS_CF, OWN_WORDS_SV, SIGNATURES_SV, ONE_CALL, SIGNATURES_CF, ONE_CALL_CF) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
+    # these eight cover every batch of their topic that meets own_words_problem, motion_problem, signatures_problem or one_call_problem; the others name each batch
+    if rid not in (OWN_WORDS_SSM, OWN_WORDS_CF, MOTION_CF, OWN_WORDS_SV, SIGNATURES_SV, ONE_CALL, SIGNATURES_CF, ONE_CALL_CF) and f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{rid} does not list the batch {name}'
     if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
     for k in ('roll_calls_compared', 'member_votes_compared'):
         if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
@@ -424,6 +459,9 @@ def uncompared_allowed(b, d):
         if bad: return False, bad
     if rid in (OWN_WORDS_SSM, OWN_WORDS_CF, OWN_WORDS_SV):
         bad = own_words_problem(b, d, rid)
+        if bad: return False, bad
+    if rid == MOTION_CF:
+        bad = motion_problem(b, d)
         if bad: return False, bad
     if rid == ONE_CALL:
         bad = one_call_problem(b, d)
