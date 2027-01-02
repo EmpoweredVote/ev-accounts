@@ -42,6 +42,31 @@
         "fetched_at": "2027-01-01T21:52:37.460Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9cf35ba7324afe1ad9fc69be1160a867913002b9573ca8eb6e81c05da4ebc9d5",
+      "kind": "own-words",
+      "url": "https://www.wunc.org/politics/2026-03-13/accountant-patricia-smith-nc-house-democrat-shelly-willingham-primary",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "passage": "Martin County is operating without a hospital , and I think that has been put on the back burner. We're losing lives, having to travel far distances just to get Medicare and healthcare.”",
+      "note": "Words in a radio interview, as the winner of the Democratic primary for a North Carolina House seat, on why this person ran. It is about a county without a hospital. Help with health insurance is not named. Page opened with a person present.",
+      "subjects": [
+        "hospitals",
+        "access to health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/e0642c1fedd909753948462646905001b6b590dcff3a2303c18abf806107e3fc",
+          "sha256": "e0642c1fedd909753948462646905001b6b590dcff3a2303c18abf806107e3fc"
+        }
+      }
     }
   ],
   "searches": [
@@ -250,13 +275,12 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "namesakes left out: other people named Patricia or Patty Smith",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://ballotpedia.org/North_Carolina_House_of_Representatives_District_23",
         "closed to our tools: https://ballotpedia.org/Patricia_Smith_(North_Carolina)",
-        "closed to our tools: https://www.wunc.org/politics/2026-03-13/accountant-patricia-smith-nc-house-democrat-shelly-willingham-primary",
-        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-23/"
+        "closed to our tools: https://ncnewsline.com/voter-guides/contests/n-c-house-district-23/",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T21:52:37.461Z",
       "by": "late additions, step 48 (Haiku web search; saved pages; council data)"
     },

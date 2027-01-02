@@ -21,6 +21,30 @@
         "fetched_at": "2027-01-01T18:43:33.706Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "81b67c38e02012c5f2bbc0be8870bd1c3ffca24658b91f8d7d8dc8d3ee2d160a",
+      "kind": "own-words",
+      "url": "https://krdo.com/2026-state-representative-races/2026/06/08/michelle-tweed/",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "passage": "My top priorities are strengthening public safety, supporting veterans and military families, expanding workforce and career opportunities, improving access to healthcare, protecting Colorado's natural resources, and ensuring government remains accountable to the people.",
+      "note": "Written answer to a television station's question on top priorities, as a candidate for the Colorado House. Health insurance is not named. Page opened with a person present.",
+      "subjects": [
+        "access to health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d76629098f180b9df47695f5c044e9672dc217b2d32d725b2bf0834cab03dcf4",
+          "sha256": "d76629098f180b9df47695f5c044e9672dc217b2d32d725b2bf0834cab03dcf4"
+        }
+      }
     }
   ],
   "searches": [
@@ -258,10 +282,9 @@
         "local-record documents: this place is not covered",
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://krdo.com/2026-state-representative-races/2026/06/08/michelle-tweed/"
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T18:43:33.706Z",
       "by": "late additions step 44"
     },

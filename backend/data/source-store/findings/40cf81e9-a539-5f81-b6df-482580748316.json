@@ -1,6 +1,58 @@
 {
   "politician_id": "40cf81e9-a539-5f81-b6df-482580748316",
-  "findings": [],
+  "findings": [
+    {
+      "id": "558ad2098a0c70068dc3f41f191650cef9595f55208a13a57250332f028103e9",
+      "kind": "own-words",
+      "url": "https://www.magalilimeta.com/#intro",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "With significant federal and state cuts to health care, education, food assistance, public safety, and emergency preparedness imminent, the Marin County Board of Supervisors has a profound responsibility to do everything in our power to protect and support Marin County residents.",
+      "note": "Own campaign site, as a candidate for the county board. It is about cuts to health care in general. Health insurance is not named. The page has no date and was read on 2027-01-01. Page opened with a person present.",
+      "subjects": [
+        "cuts to health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/cc27f353f1d8cff014bc7326708a2a047eeb3b7963963cb9af33def7db547859",
+          "sha256": "cc27f353f1d8cff014bc7326708a2a047eeb3b7963963cb9af33def7db547859"
+        }
+      }
+    },
+    {
+      "id": "f5f090bc404796f633dce369b64a68857ac64c58edb3500d451e04f5a72bbabc",
+      "kind": "own-words",
+      "url": "https://patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "We need to continue expanding a housing first approach, paired with supportive services. That means increasing the supply of permanent supportive housing, interim housing, and shelter options so people can move off the streets and into stable environments.",
+      "note": "Written answer to a news site's question on what the county board should do about homelessness, as a candidate for that board. Housing first means giving people a lasting home first, without conditions such as treatment. Page opened with a person present.",
+      "subjects": [
+        "homelessness",
+        "housing first",
+        "supportive housing",
+        "shelter"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/79bfece80107661e213345eecc3f4eeed9362110ef6e489811292752c99351b3",
+          "sha256": "79bfece80107661e213345eecc3f4eeed9362110ef6e489811292752c99351b3"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -269,18 +321,14 @@
         "local-record documents: this place is not covered",
         "gap: Novato school board, since 2022: its minutes were not read by name",
         "takes office in January 2027, so there are no votes in this office yet",
-        "real lead: an own campaign website is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://localnewsmatters.org/2026/06/02/novato-school-board-president-limeta-leads-five-candidate-marin-county-supervisor-field/",
         "closed to our tools: https://localnewsmatters.org/?p=152934",
-        "closed to our tools: https://new.patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
-        "closed to our tools: https://patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
         "closed to our tools: https://patch.com/california/novato/novato-election-guide-2026-what-you-need-know",
         "closed to our tools: https://theballotbook.com/jurisdictions/294/candidates",
-        "closed to our tools: https://www.magalilimeta.com",
-        "closed to our tools: https://magaliformarin.com"
+        "closed to our tools: https://magaliformarin.com",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T01:56:52.972Z",
       "by": "late additions, step 50: search for own words and acts"
     },
@@ -330,19 +378,14 @@
         "local-record documents: this place is not covered",
         "gap: Novato school board, since 2022: its minutes were not read by name",
         "takes office in January 2027, so there are no votes in this office yet",
-        "real lead: an own campaign website is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://localnewsmatters.org/2026/06/02/novato-school-board-president-limeta-leads-five-candidate-marin-county-supervisor-field/",
-        "closed to our tools: https://localnewsmatters.org/2026/05/05/marin-district-5-supervisor-debate-candidates/",
         "closed to our tools: https://localnewsmatters.org/?p=183864",
-        "closed to our tools: https://new.patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
-        "closed to our tools: https://patch.com/california/novato/meet-magali-limeta-candidate-marin-county-board-supervisors",
         "closed to our tools: https://patch.com/california/novato/novato-election-guide-2026-what-you-need-know",
         "closed to our tools: https://theballotbook.com/jurisdictions/294/candidates",
-        "closed to our tools: https://www.magalilimeta.com",
-        "closed to our tools: https://magaliformarin.com"
+        "closed to our tools: https://magaliformarin.com",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T01:56:52.973Z",
       "by": "late additions, step 50: search for own words and acts"
     },
