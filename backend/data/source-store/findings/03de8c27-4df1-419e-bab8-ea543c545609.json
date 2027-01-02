@@ -1,6 +1,49 @@
 {
   "politician_id": "03de8c27-4df1-419e-bab8-ea543c545609",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3c7e206479451722868f59ad1b81d43f3180ec70b698738255b5b6c28bfcbc64",
+      "kind": "own-words",
+      "url": "https://atkin4sheriff.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect individual liberties —speech, privacy, due process, and the right to bear arms—without compromise.",
+      "note": "Own campaign website.",
+      "subjects": [
+        "right to bear arms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.434Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0328837b3234692cf03984bccd6bacb8a6f759297689705a72e5804e45bc82d4",
+      "kind": "own-words",
+      "url": "https://www.standard.net/news/2026/jun/06/jon-atkin-focusing-on-current-future-challenges-in-bid-for-davis-county-sheriff/",
+      "date": "2026-06-06",
+      "date_precision": "day",
+      "passage": "And I think that it’s an easy one to be able to address if you’re here illegally and you’re committing crimes, especially arrestable offenses, and we catch you and we can charge you for it. At that point, that’s where the relationship handoff is with ICE.",
+      "note": "Words to a newspaper on the agreement with ICE for the jail (the \"Jail Enforcement Model\"). Asylum at the border is not named.",
+      "subjects": [
+        "immigration enforcement",
+        "287(g) agreement",
+        "county jail"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 56: search for own words and acts",
+        "fetched_at": "2027-01-02T05:26:30.434Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +74,260 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.434Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 1,
+      "at": "2027-01-02T05:26:30.434Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 1,
+      "at": "2027-01-02T05:26:30.434Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://davisgop.org/2026-sheriff-candidates/",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156",
+        "closed to our tools: https://goodparty.org/candidate/john-atkin/davis-county-sheriff"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.434Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://davisgop.org/2026-sheriff-candidates/",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156",
+        "closed to our tools: https://goodparty.org/candidate/john-atkin/davis-county-sheriff"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://davisgop.org/2026-sheriff-candidates/",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156",
+        "closed to our tools: https://goodparty.org/candidate/john-atkin/davis-county-sheriff"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://davisgop.org/2026-sheriff-candidates/",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156",
+        "closed to our tools: https://goodparty.org/candidate/john-atkin/davis-county-sheriff"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Jon Atkin Davis County Utah sheriff same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Jon Atkin Davis County Utah sheriff candidate 2026 campaign website questionnaire",
+        "1 more follow-up search on this person, an earlier office or a bill, answered",
+        "17 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://davisgop.org/2026-sheriff-candidates/",
+        "closed to our tools: https://x.com/mschultz_12/status/2062565073055621156"
+      ],
+      "found": 0,
+      "at": "2027-01-02T05:26:30.435Z",
+      "by": "late additions, step 56: search for own words and acts"
     }
   ]
 }
