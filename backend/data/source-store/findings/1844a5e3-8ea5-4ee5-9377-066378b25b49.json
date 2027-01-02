@@ -91,7 +91,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 15 search",
         "fetched_at": "2026-12-28T05:09:39.734Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0",
+          "sha256": "8744116fc0e123c189e72ca3c60cc876aafed85bd4522279050f477092fb64e0"
+        }
       }
     },
     {
@@ -111,7 +115,61 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 24, page opened with Chris Andrews",
         "fetched_at": "2026-12-28T18:35:00.000Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e",
+          "sha256": "fb88e7aaa8fb4ffb78b1d976375ecd2d39f50d5595537a16df79f2681369160e"
+        }
+      }
+    },
+    {
+      "id": "2268f59d49aa1d3a0d04378a854e23625a3d305c2cb1a3f0b901f766ef3d072a",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2026/01/24/advocating-for-school-choice-attorney-general-speaks-at-utah-fits-all-rally/",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "“The program was enacted by the Utah Legislature and provides up to $8,000 per year to eligible students for approved educational programs or services outside the public school system,” wrote Brown on his X account. “Our brief explains that the Utah Constitution permits the Legislature to both maintain a system of public education and to create additional educational options through statute.” My office is defending the Utah Fits All Scholarship Program before the Utah Supreme Court.",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62, second part",
+        "fetched_at": "2027-01-02T19:35:36Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/18b966d0aabb40472181331c65708fe2df08c3f8131686e09081e2bde5f25a79",
+          "sha256": "18b966d0aabb40472181331c65708fe2df08c3f8131686e09081e2bde5f25a79"
+        }
+      }
+    },
+    {
+      "id": "f7dab3e02f8da0ef826a412652417ca754c2cd1a4eefefaefdd777a571e31311",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/26/26-680/438723/20261228131303476_Crosspoint%20States%20Amicus.pdf",
+      "date": "2026-12-28",
+      "date_precision": "day",
+      "passage": "including religious schools in such programs serves students and families, religious and nonreligious alike",
+      "act": "signed",
+      "motion": "Brief of 16 states in Crosspoint Church v. Makin, No. 26-680",
+      "note": "Signed: brief of 16 states at the U.S. Supreme Court in Crosspoint Church v. Makin, No. 26-680, 2026-12-28.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62, second part",
+        "fetched_at": "2027-01-02T19:35:36Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38",
+          "sha256": "82cbf5187b0cd17ad1866a34fdea10e80eaa5b1d9237c6a1ed13196c63c09c38"
+        }
       }
     }
   ],
