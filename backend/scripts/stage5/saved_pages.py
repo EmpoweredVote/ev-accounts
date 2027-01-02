@@ -240,8 +240,8 @@ def network_was_down(F, silent):
     return back * 4 >= len(some)   # one or two that come back are slow sites, not a drop
 
 
-def save(root, research, a):
-    """Fetch, keep, send. One line a page: SAVED, or why not."""
+def save(root, research, a, fetcher=None):
+    """Fetch, keep, send. One line a page: SAVED, or why not. `fetcher`: for a command that has read the page already (council/ask.py)."""
     want = [(u, a.people or '') for u in a.url or []]
     if a.urls:
         with open(a.urls, encoding='utf-8') as f: want += [((x := l.rstrip('\n').split('\t'))[0].strip(), x[1] if len(x) > 1 else a.people or '') for l in f if l.strip()]
@@ -254,7 +254,7 @@ def save(root, research, a):
     today = datetime.date.today().isoformat()
     d = os.path.realpath(a.dir or os.path.join(research, 'saved-pages', a.topic))
     if not d.startswith(os.path.realpath(research) + os.sep): sys.exit(f'--dir must be inside the research folder: {d}')
-    os.makedirs(d, exist_ok=True); F = ps.Fetcher(); out, hand = [], []; dead = []
+    os.makedirs(d, exist_ok=True); F = fetcher or ps.Fetcher(); out, hand = [], []; dead = []
 
     def one(x):
         u, p = x; robots, code, body, final = F.page(ps.clean_address(u))

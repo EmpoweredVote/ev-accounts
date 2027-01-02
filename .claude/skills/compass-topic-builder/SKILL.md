@@ -151,7 +151,7 @@ await pool.end();
 ### 2a. Research the jurisdiction
 
 Look in what we hold first: minutes and packets of a council, county or school board with
-`npm run local-record:documents --prefix backend -- --scopes`, bill texts with `npm run bill-text --prefix backend -- get <bill>`.
+`npm run council --prefix backend -- "<Place, ST>" --words "<phrase>"` (it also reads the record system of the place), bill texts with `npm run bill-text --prefix backend -- get <bill>`.
 
 Then use **WebSearch** to research policy issues in the jurisdiction. Run these searches:
 

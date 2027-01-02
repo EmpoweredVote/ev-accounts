@@ -51,6 +51,8 @@ Check **every** place on this list, and name each in `places` (with `nothing on 
    **For a local or school-board official, next the documents we hold:** `npm run local-record:documents --prefix {{WORKTREE}}/backend -- --scopes`
    lists the places; for theirs, add `--scope <scope> --search "<phrase>"` with subject words and with their surname. It prints the
    passage and the official address to cite. A packet is written before the meeting: it proves no vote. Not shown there is a gap, not a "no".
+   **Then the place's own record system:** `npm run council --prefix {{WORKTREE}}/backend -- "<Place, ST>" --words "<phrase>" --topic <key> --person <uuid>`. It prints
+   files, sponsors, movers and votes by name, with the page to cite. Carry its last line into your notes: only `NO MATCH` means searched and not there.
 2. **Their official site** (and campaign site): search the site for the subject words ({{SEARCH_WORDS}}),
    not only page 1 of the news list.
 3. **Their record, in every office they held:** for a legislator or a former one, that legislature's own bill pages for sponsorships and co-sponsorships on the

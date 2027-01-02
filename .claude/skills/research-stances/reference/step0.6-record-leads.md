@@ -7,7 +7,7 @@
 
 🔴 **Local and school officials (2026-12-26):** do this step, and look in the minutes, memoranda and packets we already
 hold, before any web search. The commands and their traps are in
-`../../season-topic-prep/SOURCE-STORE.md` § "Local votes and documents". Note in the run which places we hold.
+`../../season-topic-prep/SOURCE-STORE.md` § "Local votes and documents" and the next section, `npm run council`. Note in the run which places we hold.
 
 Once `essentials.bill_subject_tags` exists (design §9b of `docs/superpowers/specs/2026-11-29-record-topic-tags-design.md`),
 list the person's voted and sponsored items that carry a subject the topic points at:
