@@ -1475,6 +1475,9 @@ names a placed person with no stored quote. Run it again after any repair that r
 `WORDS NOT STORED` (not a fault, exit code unchanged) names a person placed on their own words whose stored quotes hold none of the words the
 explanation quotes: the page prints the name far from the words, so the run stored the header or footer that ties the page to them (19 of 53
 people on education-library-books, 2026-12-27). Replace those rows with the exact words from the cited page, in one transaction on the draft season.
+Do it with `draft-quotes.ts --topic <key> --dir <dir>` (README), not with a script of your own or an older topic's copy: it rehearses, writes an undo
+file, keeps every cited page a quote, and stops when its before-and-after comparison is empty. A copied script had compared nothing and passed (healthcare,
+2027-01-01). It also compares addresses without "www." and the last slash: compared letter by letter, two cited pages had looked uncited.
 🔴 The cause is the verifier's name rule: a passage with no name within 500 characters gets `name_not_present`, and the approval leaves it out, together
 with its address when no other passage of that page passes (290 people in eight topics, 2026-12-28). Do not loosen the rule: it keeps out another person's words.
 The approval prints the same `WORDS NOT STORED` line with the page and the reason. Read that line after each write and store the words then. If the address was
@@ -1867,6 +1870,7 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    Have the script refuse to start a pack that would pass the token stop, and plan who is read in which run: after four runs only 3 of
    79 waiting own-words seats were new to the readers.
    Count one token per 2.5 characters of a pack in the estimate, not one per 4.
+   Add about 50,000 tokens for each agent before it reads a line: four readers of two people used 212,000 against a stop of 120,000 (healthcare, 2027-01-01).
    A re-read of whole records (not the blind check itself) can print each bill as its agreed reading instead of its text, which
    cuts the pack to a third. Then print the bill's title too, and any place it names: "closes a named offshore area" hid that the
    area was off the person's own state (fossil-fuels step 37). Plant two or three invented people with known answers.
