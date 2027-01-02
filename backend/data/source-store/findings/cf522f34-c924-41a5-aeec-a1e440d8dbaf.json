@@ -1,6 +1,27 @@
 {
   "politician_id": "cf522f34-c924-41a5-aeec-a1e440d8dbaf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dbee1e4f6a738503ba49d579e48fc1abcb2c5e62637da8145d1138de6f910e8e",
+      "kind": "own-words",
+      "url": "https://newschannel9.com/news/nation-world/this-is-for-kids-father-cut-off-from-reading-sexually-explicit-library-book-to-alaskan-school-board-jay-mcdonald-anchorage-alaska",
+      "date": "2023-02-17",
+      "date_precision": "day",
+      "passage": "We have a procedure and a process and a team ready to assist you",
+      "note": "Said at an Anchorage school board meeting, as the board's vice president, to a father who was reading aloud from a library book. The page says Jacobs asked the father \"to cease his reading and defer all book-related concerns to the ASD superintendent\".",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "education-library-books Stage 5 step 39, page opened with Chris Andrews",
+        "fetched_at": "2027-01-02T12:00:00.000Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "education-library-books",

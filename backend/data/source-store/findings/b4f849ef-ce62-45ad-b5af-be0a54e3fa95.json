@@ -312,6 +312,31 @@
         "fetched_at": "2026-12-30T20:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5b3fb13272211c6de374c259d5c7550133799dcfe8a9e2353c703f9b4ad03841",
+      "kind": "record",
+      "url": "http://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2F&file=372.pdf&ddBienniumSession=2023%2F2023R",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "AR-SB-81-2023",
+      "act": "signed",
+      "motion": "signed into law as governor, Act 372",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Printed at the end of the act: \"APPROVED: 3/30/23\". A news story of 2023-08-01 says that Gov. Sarah Huckabee Sanders signed it: https://www.au.org/the-latest/articles/ark-book-ban-law/",
+      "subjects": [
+        "challenges to library books, with criminal law on harmful items and library records"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site, through the shared bill text store; votes and sponsors from the Open States copy on disk (education-library-books step 25)",
+        "fetched_at": "2026-12-28T22:30:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
