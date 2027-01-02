@@ -101,6 +101,7 @@ Python as `python3 -I scripts/stage5/<tool>.py`. `<batch>` is the batch folder, 
 | 14 | `readback.ts --topic <key> <ids file> [--batch-id <id>]` | outcomes, passages and review rows the draft season now holds |
 | 15 | `approve-batch.ts <editor uuid> <batch,...> [--skip "Name"]… [--unverifiable-blank "Name"]…` | 🛑 approves pending review rows, on the runner's separate "approve"; `--unverifiable-blank` approves a queued blank whose old sources cannot be verified with no source, its reason on the review row (ruling 2026-10-31) — never write such a blank by hand |
 | 15 | `close-answered-reviews.ts --topic <key> --stage5 <abs dir> [--apply --editor-id <uuid> --step "<topic step N, date>"]` | closes pending review rows of the draft season that a newer approved answer (or a written explanation) has replaced; prints every row and what it fails; a dry run rolls back. Never changes an answer |
+| 16 | `draft-quotes.ts --topic <key> --dir <abs dir> [--apply \| --undo]` | adds, takes out or replaces stored quotes of the draft season from `<dir>/rows.json` (format in the header); rehearses without `--apply`, writes `undo.json`, and never changes a position |
 
 ## Record pass by script (round three, 2026-11-13)
 
