@@ -37,7 +37,7 @@ describe('barred sites', () => {
   it.each([
     ['scripts/verify-stance-research.ts', /createPageFetcher\(refusingBarred\(/, /createPageFetcher\(fetchSession\.fetch\)/],
     ['scripts/verify-stance-research.ts', /createHeadingCheck\(refusingBarred\(/, /createHeadingCheck\(async/],
-    ['scripts/topic-stage5-write.ts', /refusePassagesNotOnPage\(planned, refusingBarred\(fetchPage, robotsBarsClaude\)\)/, /refusePassagesNotOnPage\(planned, fetchPage\)/],
+    ['scripts/topic-stage5-write.ts', /refusePassagesNotOnPage\(planned, refusingBarred\(fetchPage, robotsBarsClaude\), browserPages\)/, /refusePassagesNotOnPage\(planned, fetchPage\)/],
     ['scripts/stage5/fallback-fetch.ts', /refusingBarred<any>\(/, /await s\.fetch\(/],
     ['scripts/stage5/build_evidence.py', /if is_barred\(url\): return None/, /^$/],
   ])('%s asks the guard first', (file, wanted, bare) => {

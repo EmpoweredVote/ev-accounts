@@ -1924,6 +1924,10 @@ cannot confirm (`below-threshold`), in this order:
 
 - **Find out why.** The quote may be missing, or it may be there with the name too far away. The name must stand within
   500 characters of the start of the passage, and a common surname needs the full name.
+- **The page loads empty because a script draws its words** (a campaign site, 2027-01-02), and the site allows tools: open it in the
+  browser, save its text below `Address:` and `Opened:` lines, and list it in `<batch>/browser-pages.json` (the manifest of
+  `scripts/lib/handOpenedPages.ts`). `write-batch.sh` hands it to the writer, which then looks for the words in that copy. It never
+  overrules a page that loads with text.
 - **Name too far away:** cite a longer unbroken passage from the same page that holds the full name. Mark the person's own
   site `own-site` in `<batch>/sources.json`. Use the address the page redirects to.
 - **The refusal may be of our own name.** A site can reset every request that carries our crawler name and answer a plain one
