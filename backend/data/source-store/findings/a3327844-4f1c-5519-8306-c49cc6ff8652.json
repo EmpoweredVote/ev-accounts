@@ -1,6 +1,27 @@
 {
   "politician_id": "a3327844-4f1c-5519-8306-c49cc6ff8652",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8faaa0e01376b136f2e8a4e2dd983371fd0938c6edd31e630f910236243b88b7",
+      "kind": "own-words",
+      "url": "https://www.delawarecountydems.com/team-4",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "Farmers, small businessmen, the homeless, people struggling with mental health and addiction, and others who feel like they’ve been 'forgotten', need an advocate.",
+      "note": "Quoted on the county party's page of candidates, for county commissioner in 2026. No measure on homelessness is named.",
+      "subjects": [
+        "homelessness"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 60: search for own words and acts",
+        "fetched_at": "2027-01-02T07:19:45.399Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -31,6 +52,295 @@
       "found": 0,
       "at": "2027-01-01T18:13:04Z",
       "by": "campaign-finance Stage 5 steps 61 to 64 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion",
+        "reproductive rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner abortion pro-life pro-choice",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.398Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "Second Amendment"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner gun control Second Amendment",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.398Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "immigration",
+        "immigration enforcement"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner immigration border asylum",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.398Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "election integrity",
+        "mail ballots"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner voter ID election integrity",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://bluevoterguide.org/district/IN/Delaware_County/41412/531",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.398Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "2020 presidential election result"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner 2020 presidential election Trump Biden stolen",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "season": 3,
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner ranked choice voting",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://bluevoterguide.org/district/IN/Delaware_County/41412/531",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal production",
+        "drilling",
+        "energy"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner oil gas drilling fossil fuels",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "homelessness-response",
+      "season": 3,
+      "subjects": [
+        "homelessness",
+        "shelters",
+        "camping",
+        "supportive housing"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner homelessness shelter housing",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 1,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "library books",
+        "school library content"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner school library book bans",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "healthcare",
+      "season": 3,
+      "subjects": [
+        "health insurance",
+        "Medicaid",
+        "Affordable Care Act"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner health care Medicaid insurance Affordable Care Act",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "season": 3,
+      "subjects": [
+        "same-sex marriage",
+        "LGBTQ rights"
+      ],
+      "places": [
+        "web search for this topic, answered: Ken Mace Delaware County Indiana commissioner same-sex marriage LGBTQ",
+        "search for a campaign site, interviews and questionnaires, answered: Ken Mace Delaware County Indiana commissioner Muncie candidate 2026 campaign website questionnaire",
+        "2 more follow-up searches on this person, an earlier office or a bill, answered",
+        "11 saved pages that name the person or came up in the search, from this and earlier topics, all searched for the words of the topic",
+        "local-record documents: this place is not covered",
+        "no earlier vote in a legislature, council or board found on file",
+        "takes office in January 2027, so there are no votes in this office yet",
+        "questions and answers of a United Way voter guide of 2026 read",
+        "no own words on this topic found on a page our tools may read",
+        "closed to our tools: https://www.iheart.com/podcast/338-wmun-107276227/episode/meet-the-candidate-ken-mace-d-346086557/",
+        "closed to our tools: https://www.ballstatedailynews.com/article/delaware-county-local-election-results-20261104",
+        "closed to our tools: https://www.aol.com/articles/democrat-ken-mace-campaign-delaware-220202141.html",
+        "closed to our tools: https://cardinalmediabsu.com/article/decision-2026-who-controls-muncies-future-20261102"
+      ],
+      "found": 0,
+      "at": "2027-01-02T07:19:45.399Z",
+      "by": "late additions, step 60: search for own words and acts"
     }
   ]
 }
