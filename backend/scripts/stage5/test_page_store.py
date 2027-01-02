@@ -530,6 +530,17 @@ class T(unittest.TestCase):
         form = 'Supervisor Lamp, District 9. ' * 40 + ('\n' + ' ' * 60) * 40 + 'captcha'
         self.assertGreater(len(form), 3000); self.assertEqual(ps.state_of('200', form), 'text')   # so does a short one with a captcha in its form
 
+    def test_a_menu_entry_or_a_sentence_is_not_an_error_page(self):
+        """chrisforhamiltoncounty.com, 2027-01-02: a Webflow template lists its own "404 Not Found" page in the menu of every page, and three
+        posts were marked gone. nrcc.org tells in a sentence that a page "leads to a Page not found error". Of 157 saved pages with the words, these 4 were real."""
+        post = '\nThe lamps on Main Street should be lit. ' * 60
+        menu = 'Stable Lamps - A Member\nHome\nUtility pages\nStyleguide\nPassword Protected\n404 Not Found\nLicenses\nChangelog' + post
+        self.assertLess(len(menu), 6000); self.assertEqual(ps.state_of('200', menu), 'text')
+        said = 'News\nThe lamp page of the member has been taken down, which now leads to a "Page not found" error for anyone who tries to open it, the lamp club said on Monday in a letter to its friends.' + post
+        self.assertEqual(ps.state_of('200', said), 'text')
+        for top in ('404 Not Found | Lamp Club', 'Lamp Club - Page Not Found', 'Home\nContact\nPage Not Found\nThere is nothing to see here', 'Home\n404 Not Found\nSorry'):
+            self.assertEqual(ps.state_of('200', top + post), 'gone', top)               # a real error page that answers 200 stays gone
+
     def test_a_backslash_in_an_address_does_not_grow(self):
         """2026-12-28: the writer escaped what the reader does not unescape, so each save doubled the backslashes of one address: 10 of them became 5.4 GB."""
         f, L = self.file('s3-prep-lamps/pages/g.txt', 'good words ' * 60), os.path.join(self.d, 'person-pages/hand-pages.tsv')

@@ -115,6 +115,13 @@ WALL = re.compile(r'just a moment|are you a robot|captcha|access denied|enable j
 SHORT = 400   # a page with less text than this was not read: 21 characters ("refused") stood as a saved page until 2026-12-27
 
 
+def says_gone(top):
+    """An error page that answers 200 says so in its title or on a line of its own. Not: the entry "404 Not Found" that a Webflow template puts
+    in the menu of every page, beside "Password Protected" or "Licenses"; not the words inside a long sentence."""
+    top = re.sub(r'(?i)(password protected\s*\n)\s*404 not found\s*(?=\n)|^\s*404 not found\s*\n(?=\s*licenses\s*\n)', r'\1', top, flags=re.M)
+    return any(len(l) <= 150 and re.search(r'page not found|404 not found|error 404', l, re.I) for l in (re.sub(r'\s+', ' ', x).strip() for x in top.split('\n')))
+
+
 def state_of(code, t):
     """text, thin, empty, refused or gone: the same marks as page_scan/build.py."""
     n, shut = len(t.strip()), code in ('401', '403', '429', '451', '202', '503')
@@ -122,7 +129,7 @@ def state_of(code, t):
     if len(re.sub(r'\W+', '', t)) < 40: return 'refused' if shut else 'gone' if code in ('404', '410') else 'empty'
     if code in ('404', '410'): return 'gone'
     if (shut and words < 3000) or (n < 3000 and WALL.search(t)): return 'refused'   # `words` here would shut real short pages with a captcha in a form
-    if (code and code != '200' and words < 3000) or (n < 6000 and re.search(r'page not found|404 not found|error 404', t[:1500], re.I)): return 'gone'
+    if (code and code != '200' and words < 3000) or (n < 6000 and says_gone(t[:1500])): return 'gone'
     return 'thin' if n < SHORT else 'text'
 
 

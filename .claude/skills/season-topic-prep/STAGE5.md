@@ -802,8 +802,13 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   A video is not a reason to hold a person: read its captions first (`yt-dlp --skip-download --write-auto-subs`, or the
   caption track of the page's own player). Whole captions read and nothing on the topic: mark the row `nothing` and say so in
   the search record. Captions that touch the topic have gaps and name no speaker: run On the Record on the sound (section 9).
+  The video site may refuse the sound: do not work around it. Most podcasts publish the same episode as a file in their own feed
+  (the `enclosure` address; robots.txt first). With two guests, never guess from the words who speaks: in late additions step 64
+  the answer on voter ID looked like our person's, and the voices showed that it was the other candidate's.
   On a one-page site, store the address of the section or a link that opens at the words
   (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
+  **Import once.** A second `topic-stage5-find.ts import` of the same folder writes every search record again (the findings stay
+  single). To change a note before the commit, put the people's files back with git first, then import again, and count the searches.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
   store with its reason; a merge never brings it back, except from a page a person saved. Then judge everybody whose
   result cited it again, and take its passages out of the draft: `check-explained.ts` names every row that still quotes one.
