@@ -1702,6 +1702,28 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c9d4619ea5cbe05dec031b137a15d13b7d4f12226966818820fb8884939c6abd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/4563",
+      "date": "2023-07-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4563-2023",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 4563 (2023): ACE Act",
+      "subjects": [
+        "to change many election rules, such as ID for voting by mail and the upkeep of voter lists; two parts would let people give as much to a sta"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 76 (sponsor lists from the datasets on disk), by member id",
+        "fetched_at": "2027-01-02T18:06:21Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
