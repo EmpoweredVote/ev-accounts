@@ -59,7 +59,7 @@ refused site or a data service that ends in 2023 was sometimes read as "nothing 
 - `backend/scripts/council/ask.py`: the only way a reader reaches the web: the polite fetcher, plus a local copy of data-service
   answers (searches 7 days, other answers 90 days) so that the next topic does not ask again.
 - `backend/scripts/council/<system>.py`: one reader each, with one function, `search(system, query, ask)`. It returns the records in one
-  shared shape, the first and last date the system covers, and what the search did not read (Legistar: titles only).
+  shared shape (`minutes.py` opens the files for systems that only list meetings), the first and last date the system covers, and what the search did not read (Legistar: titles only).
 - `backend/scripts/council/council.py`: the command. Own store, then each system, then the outcome; saves the public pages
   through `npm run page`.
 

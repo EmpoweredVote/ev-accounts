@@ -67,4 +67,4 @@
 
 ### Tasks 5 to 8: CivicPlus, OnBase, eSCRIBE, BoardDocs
 
-One pull request each: save samples from two places, write the reader against the Task 2 interfaces, set `reader` in `systems.py`, try two places live.
+Done in one pull request, because all four only list meetings and share `minutes.py`. Was planned as one each: save samples from two places, write the reader against the Task 2 interfaces, set `reader` in `systems.py`, try two places live.

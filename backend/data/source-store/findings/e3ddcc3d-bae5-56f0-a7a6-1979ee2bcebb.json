@@ -1,6 +1,31 @@
 {
   "politician_id": "e3ddcc3d-bae5-56f0-a7a6-1979ee2bcebb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "498a3c677b76bd377ff8c286a913ca4998eb01bf3140892b67cabdbea5289ab1",
+      "kind": "own-words",
+      "url": "https://idahocapitalsun.com/voter-guides/contests/2026-general-state-house-district-26b/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I support repealing this law which favors wealthy families and gives away taxpayer money with no accountability for how it is used. Private schools are an important part of the range of educational choices, but they should not be subsidized by tax dollars. My wife and I sent our child to private school, but we would not have expected or supported a tax-funded subsidy to pay for that.",
+      "note": "own words on public money for private school (step 57)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 57",
+        "fetched_at": "2027-01-02T03:33:37Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/c4f68f5d54d63279a57b48732f44d24526ada9fe0b69325391c2784a560fcbd7",
+          "sha256": "c4f68f5d54d63279a57b48732f44d24526ada9fe0b69325391c2784a560fcbd7"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -253,3 +253,6 @@ each was first learned.
   is not enforced — unenforced it cost 156 frames. **A badge is portrait-shaped: look at the image
   before accepting it as a headshot.** **A bare CDN URL is not the original** — both the resize and
   the quality loss can be hiding in the query string.
+- 🔴 **A stand-in for an outside program cannot show that you call it wrongly.** `npm run council` called `pdfimages` with one argument too many; the
+  program printed its help and failed, the code read that as "no pictures", and every scanned page passed as an empty one. The test used a made-up
+  answer and was green (2027-01-01). ▶ Run the real program once in a test, check its exit code, and let a failure count as "not read".
