@@ -443,6 +443,56 @@
         "fetched_at": "2027-01-01T21:59:10Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a6961635afaf18fedadda9e91432380ee04fc88b7fc1680950b3b9eb01b65aaa",
+      "kind": "own-words",
+      "url": "https://gvwire.com/2021/04/21/homeland-security-in-talks-to-use-fresno-convention-center-for-migrant-children",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "passage": "“There’s a humanitarian crisis on the border. If we can be of assistance, we’re happy to be of assistance,” said Esparza.",
+      "note": "Words as a Fresno City Council member, as quoted on a news site, when offering the city's convention center to house migrant children who arrive at the southern border. It does not say how asylum requests should be decided. Page opened with a person present.",
+      "subjects": [
+        "migrant children",
+        "shelter for migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/07c03bfd7972636137d52f3be9b1387c0c54fc2869f3b506e723db3f201853b0",
+          "sha256": "07c03bfd7972636137d52f3be9b1387c0c54fc2869f3b506e723db3f201853b0"
+        }
+      }
+    },
+    {
+      "id": "cecb9aa28b9bc8caec60fdec1639c32e0abd143b10ab9b38bb66d4b047c955b0",
+      "kind": "own-words",
+      "url": "https://abc30.com/fresno-migrants-frenso-us/10534504",
+      "date": "2021-04-22",
+      "date_precision": "day",
+      "passage": "\"The City of Fresno is happy to be of service while the Department of Homeland Security works toward a more sustainable, long-term strategy around the wave of children seeking refuge in the United States,\" Esparza said in the letter.",
+      "note": "Words of a letter to the federal homeland security secretary, signed as vice president of the Fresno City Council, as quoted in a news report. The letter offers the city's convention center for migrant children. It does not say how asylum requests should be decided. Page opened with a person present.",
+      "subjects": [
+        "migrant children",
+        "shelter for migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/c6d0f04d2bd5ea64379602b67ea68956595132022486516e9a3558640f3beecc",
+          "sha256": "c6d0f04d2bd5ea64379602b67ea68956595132022486516e9a3558640f3beecc"
+        }
+      }
     }
   ],
   "searches": [
@@ -525,20 +575,17 @@
         "Fresno City Council, January 2019 to January 2027: votes by name read from the city's public data service for files with the words of the topic",
         "gap: files whose title does not have the words of the topic were not read",
         "school board service before 2019: no votes read",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://kmph.com/news/local/fresno-council-weighs-limiting-ice-use-of-city-property-for-immigration-enforcement",
         "closed to our tools: https://kmph.com/news/local/fresno-city-council-votes-5-1-to-revive-immigration-legal-defense-fund",
         "closed to our tools: https://abc30.com/post/fresno-city-council-votes-restrict-ice-property/20037164/",
-        "closed to our tools: https://abc30.com/fresno-migrants-frenso-us/10534504",
         "closed to our tools: https://vig.cdn.sos.ca.gov/2026/general/pdf/candidate-statements.pdf",
         "closed to our tools: https://www.aol.com/news/fresno-city-council-elects-nelson-232854051.html",
         "closed to our tools: https://voterguide.sos.ca.gov/candidates/boe-candidate-statements.htm",
-        "closed to our tools: https://gvwire.com/2021/04/21/homeland-security-in-talks-to-use-fresno-convention-center-for-migrant-children",
-        "closed to our tools: https://news.yahoo.com/fresno-leaders-treat-asylum-seekers-133000615.html",
         "closed to our tools: https://abc30.com/post/fresno-city-council-passes-ordinance-blocking-sidewalks-camping-ban/13363297/",
-        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/"
+        "closed to our tools: https://gvwire.com/2024/07/29/fresno-approves-anti-camping-law-despite-raucous-protests/",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 4,
+      "found": 6,
       "at": "2027-01-01T18:43:33.699Z",
       "by": "late additions step 44"
     },
