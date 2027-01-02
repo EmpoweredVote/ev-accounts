@@ -1,6 +1,28 @@
 {
   "politician_id": "00edf7b6-b612-4296-a14e-6b1d0d7de772",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f49fdc098b48b88fe30f907095c969a49d33d8540bc24edfc0467d3e6134dc43",
+      "kind": "own-words",
+      "url": "https://www.lukeforcountycouncil.com/platform/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will invest in programs to conserve water, protect the Great Salt Lake, promote renewable energy, and restore our air quality. I support the Utah Renewable Communities Program and oppose projects, like data centers and the Little Cottonwood Gondola, that sell out our environment to boost corporate profits.",
+      "note": "Own campaign website, under the heading \"Preserving Our Environment\". Oil, gas and coal are not named. The program lets towns and counties get renewable electricity from the power company.",
+      "subjects": [
+        "renewable energy",
+        "clean air"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 57 (pages of the own campaign site)",
+        "fetched_at": "2027-01-02T05:36:50.000Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -216,16 +238,15 @@
         "local-record documents: this place is not covered",
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
-        "own site names clean air and data centers, not energy; not filed",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://www.sltrib.com/news/politics/2026/10/12/mike-bird-faces-luke-maynes-2026/",
         "closed to our tools: https://bluevoterguide.org/district/UT/Salt_Lake_County/49016/",
         "closed to our tools: https://www.sway.co/candidate/luke-maynes-e6789839-5542-4eb6-9297-c40fd115f256",
         "closed to our tools: https://www.sway.co/race/salt-lake-county-council-district-3-df9b620e-ff8b-4949-adb9-b7a3f6233379",
         "closed to our tools: https://lukeforcountycouncil.com/issues",
-        "closed to our tools: https://lukeforcountycouncil.com/priorities"
+        "closed to our tools: https://lukeforcountycouncil.com/priorities",
+        "a further page of the own campaign site, opened in step 57: https://www.lukeforcountycouncil.com/platform/"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T05:26:30.438Z",
       "by": "late additions, step 56: search for own words and acts"
     },
