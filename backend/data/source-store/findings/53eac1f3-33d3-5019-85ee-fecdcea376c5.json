@@ -1,6 +1,27 @@
 {
   "politician_id": "53eac1f3-33d3-5019-85ee-fecdcea376c5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0e5666eb2f2b33e165199dd5891da59936ca9375bc31bbc89f0a0ba8f60c64c5",
+      "kind": "own-words",
+      "url": "https://www.civilbeat.org/2026/07/candidate-qa-state-house-district-14-paele-kiakona/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will support public financing of elections and stronger ethics rules",
+      "note": "Own words about campaign money (step 69). The candidate's own answer to a news site's questions, as a candidate for the Hawaii House. Public financing of elections is public money for candidates. Just before these words: \"orward to rebuild public confidence in state government? Moments like that shake our people's faith in government, and I understand why. Rebuilding trust starts with humility and real accountability.\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 69",
+        "fetched_at": "2027-01-02T03:54:57Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
