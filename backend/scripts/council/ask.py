@@ -37,7 +37,7 @@ class Ask:
     def kept(self, url, days, read, data=None, get=None, settled=''):
         """`get`: another way to reach the page than our fetcher, () -> (final address, bytes).
         `settled`: the day of the meeting. A file read within 90 days of it may still change (votes are added, minutes corrected), so it is kept 7 days."""
-        p = self.folder and os.path.join(self.folder, hashlib.sha256((url + (json.dumps({**data, 'calendarEndDate': ''}) if data else '') + (' text, pictures marked' if settled else '')).encode()).hexdigest()[:24] + '.json')
+        p = self.folder and os.path.join(self.folder, hashlib.sha256((url + (json.dumps({**data, 'calendarEndDate': ''}) if data else '') + (' text, each picture marked' if settled else '')).encode()).hexdigest()[:24] + '.json')
         if settled and p and os.path.exists(p) and os.path.getmtime(p) < time.mktime(time.strptime(settled, '%Y-%m-%d')) + 90 * 86400: days = min(days, SEARCH)
         if p and os.path.exists(p) and time.time() - os.path.getmtime(p) < days * 86400:
             with open(p, encoding='utf-8') as f: return json.load(f)['answer']
@@ -81,8 +81,9 @@ def pictures(body, text):
     """Marks each page that is only a picture: one scanned page in a typed file can hold the vote. A truly empty page is not marked."""
     P = text.split('\f'); thin = {n + 1 for n, x in enumerate(P[:-1]) if len(''.join(x.split())) < 50}
     if not thin: return text
-    try: said = subprocess.run(['pdfimages', '-list', '-', '-'], input=body, capture_output=True, timeout=60).stdout.decode('utf-8', 'replace')
-    except (OSError, subprocess.TimeoutExpired): said = ''.join(f'{n} 0 image 999 999\n' for n in thin)   # not known: say so rather than not
+    try: r = subprocess.run(['pdfimages', '-list', '-'], input=body, capture_output=True, timeout=60); said = r.stdout.decode('utf-8', 'replace') if not r.returncode else None
+    except (OSError, subprocess.TimeoutExpired): said = None
+    if said is None: said = ''.join(f'{n} 0 image 999 999\n' for n in thin)   # the program failed: then each page without text counts as a picture
     with_picture = {int(m[1]) for m in re.finditer(r'(?m)^ *(\d+) +\d+ +\w+ +(\d+) +(\d+)', said) if int(m[2]) * int(m[3]) > 250000}   # larger than a logo
     return '\f'.join(x + (MARK if n + 1 in thin & with_picture else '') for n, x in enumerate(P))
 

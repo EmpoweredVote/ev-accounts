@@ -375,9 +375,20 @@ class CivicPlus(MadeUpPdf):
 
     def test_a_scanned_page_in_a_typed_file(self):
         """Westbrook attaches scans to its minutes: the file was counted as read."""
-        listing = lambda *a, **k: mock.Mock(stdout=b'page num type width height\n----\n   2     0 image    1700  2200 gray\n   4     1 image     200   100 gray\n')
+        listing = lambda *a, **k: mock.Mock(returncode=0, stdout=b'page num type width height\n----\n   2     0 image    1700  2200 gray\n   4     1 image     200   100 gray\n')
         with mock.patch.object(A.subprocess, 'run', listing): t = A.pictures(b'', 'typed ' * 20 + '\f \f \f \f'); self.assertEqual([A.MARK in p for p in t.split('\f')], [False, True, False, False, False])
         a = self.look(self.web({'9': 'typed words ' * 40 + A.MARK}), 'rent', start='2024-01-01', end='2024-02-29'); self.assertIn('1 files were read only in part', a.unread[0])
+
+    @unittest.skipUnless(shutil.which('pdfimages'), 'needs poppler')
+    def test_the_picture_check_with_the_real_program(self):
+        """The call was wrong, the program answered with its help text, and every scanned page passed as empty. Only a live try showed it."""
+        objects = [b'<</Type/Catalog/Pages 2 0 R>>', b'<</Type/Pages/Kids[3 0 R 6 0 R]/Count 2>>', b'<</Type/Page/Parent 2 0 R/MediaBox[0 0 600 800]/Contents 5 0 R/Resources<</XObject<</I 4 0 R>>>>>>',
+                   b'<</Type/XObject/Subtype/Image/Width 800/Height 800/ColorSpace/DeviceGray/BitsPerComponent 1/Length 80000>>stream\n' + b'\xaa' * 80000 + b'\nendstream', b'<</Length 27>>stream\nq 600 0 0 800 0 0 cm /I Do Q\nendstream', b'<</Type/Page/Parent 2 0 R/MediaBox[0 0 600 800]>>']
+        out, at = b'%PDF-1.4\n', []
+        for n, o in enumerate(objects, 1): at.append(len(out)); out += b'%d 0 obj' % n + o + b'endobj\n'
+        pdf = out + b'xref\n0 7\n0000000000 65535 f \n' + b''.join(b'%010d 00000 n \n' % x for x in at) + b'trailer<</Size 7/Root 1 0 R>>\nstartxref\n%d\n%%%%EOF' % len(out)
+        self.assertEqual([A.MARK in p for p in A.pictures(pdf, ' \f \f').split('\f')], [True, False, False])
+        with mock.patch.object(A.subprocess, 'run', lambda *a, **k: mock.Mock(returncode=99, stdout=b'')): self.assertIn(A.MARK, A.pictures(pdf, ' \f \f'))
 
     def test_young_minutes_are_read_again(self):
         """Votes are entered after the meeting: a copy made in those weeks is good for 7 days only."""
