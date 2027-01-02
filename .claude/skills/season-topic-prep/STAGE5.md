@@ -737,6 +737,10 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   from a candidate in another state. Our text copy shows them like headings. A heading that no sentence under it takes up is no evidence: look at the page's HTML.
 - **Minutes behind a download button:** the address with a token expires in hours. Save the PDF's text under the lasting page address with
   `page save --manifest`, and cite that address.
+- **County zoning minutes can be a list of hundreds of PDFs on `*.datapitstop.us`** (Grant County, Indiana; late additions, 2027-01-02). Searches found
+  2; the county's own list held 153, with a vote and remarks on solar farms by a person who was a board member before the office. Minutes that come back
+  "EMPTY" are scans: read them by machine. "UNREAD (short)" was a notice that no meeting was held, or a scan: look at each.
+- **Local groups ask the candidates too**, also for coroner or assessor, and print the written answers (for example `muncieresists.org`).
 - 🔴 **Write one batch at a time** (school-vouchers, 2027-01-01). Two `desk.py write --auto` runs at once: the second batch was written, and its
   verifier then refused, because the first had changed `waiting.jsonl`. Record the quotation checks before the recipe's last pass; else
   `dry-run-1.txt` counts no passages and the read-back holds the batch.
