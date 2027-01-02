@@ -36,7 +36,7 @@ def find(text, places):
     text = text.strip()
     if re.match(r'(place|county|school|township|body):', text) or '/' in text:
         return [p for p in places if text in (p['id'], p.get('held_as'))], []
-    name, _, st = text.rpartition(',')
+    name, _, st = text.rpartition(',')   # no state, no match: "Columbus" alone would give Georgia's, because Ohio's is not on the list
     if not name: name, st = text, ''
     st = STATES.get(plain(st).replace(' ', '-'), st.strip().upper())
     what, core = kind(name); here = [p for p in places if not st or p['state'] == st]; hits, near = [], []
@@ -44,6 +44,6 @@ def find(text, places):
         w, c = kind(p['name'])
         if p.get('kind') == 'school': w = 'school'
         same = c == core or plain(p['name']) == plain(name)
-        if same and (w == what or plain(p['name']) == plain(name) or (not what and w not in ('county', 'township', 'school'))): hits.append(p)
-        elif re.search(rf'\b{re.escape(core)}\b', plain(p['name'])): near.append(p)
+        if st and same and (w == what or plain(p['name']) == plain(name) or (not what and w not in ('county', 'township', 'school'))): hits.append(p)
+        elif same or re.search(rf'\b{re.escape(core)}\b', plain(p['name'])): near.append(p)
     return hits, near

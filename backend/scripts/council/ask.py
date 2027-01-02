@@ -15,7 +15,8 @@ class Closed(Exception):
 
 
 class Down(Exception):
-    """No usable answer. It says nothing about the records."""
+    """No usable answer. It says nothing about the records. `page`: where to look instead."""
+    def __init__(self, why, page=None): super().__init__(why); self.page = page
 
 
 class Ask:
@@ -45,13 +46,17 @@ class Ask:
 
     def page(self, url, days=RECORD):
         """(final address, text). Kept in memory too, for the command to save without opening the page again."""
-        final, t = self.kept(url, days, lambda final, body: [final, body.decode('utf-8', 'replace')]); self.opened[final] = t
-        return final, t
+        def read(final, body):
+            if (state := ps.state_of('200', ps.page_text(body))) in ('refused', 'gone'): raise Down(f'the page says "{state}"')
+            self.opened[final] = body.decode('utf-8', 'replace'); return [final, self.opened[final]]   # only what was opened today: the store writes the day down
+        return tuple(self.kept(url, days, read))
 
-    def json(self, url, days=RECORD):
-        def read(_, body):
-            try: return json.loads(body)
-            except ValueError: raise Down('the data service answered with something else than data')
+    def json(self, url, days=RECORD, kind=list):
+        def read(_, body):   # an error can come with HTTP 200: it must not be kept as the answer
+            try: r = json.loads(body)
+            except ValueError: r = None
+            if not isinstance(r, kind): raise Down('the data service answered with something else than data')
+            return r
         return self.kept(url, days, read)
 
 

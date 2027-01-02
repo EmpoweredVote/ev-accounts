@@ -2131,8 +2131,8 @@ cannot confirm (`below-threshold`), in this order:
      archive copy can be read, the words are not used; the person's page is one nobody could read, not "nothing found".
      `source-store validate` refuses a new finding on a Vote Smart address and `check:stance-sources` a row that cites one.
      An original can lead to a picture (a placeholder of a closed site): `page save` now says EMPTY, and nothing was read.
-   - **A council file you cannot find by address:** `npm run council` with its number (`--file`) or its words. When it says `CLOSED TO US` and names a
-     search page on `<city>.legistar.com`, use `page_window.cjs search <name> <that page> --words "..." --year "All Years"`:
+   - **A council file you cannot find by address:** `npm run council` with its number (`--file`) or its words. When it says `COULD NOT CHECK` and names a
+     `Legislation.aspx` page, the data service wants a key and the public page is open: `page_window.cjs search <name> <that page> --words "..." --year "All Years" --out <abs dir>`:
      the page's default is this year only, so an old vote looks missing. Not on a site whose robots file bars us.
      A browser name is used on `<city>.legistar.com` and `webapi.legistar.com` only (founder's decision, 2026-12-29; `src/lib/councilSites.ts`).
      `legistar1.com` bars bots: a person opens its papers.

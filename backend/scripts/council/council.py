@@ -10,10 +10,10 @@ You name the place; the command knows the record system. It looks in our own cou
 and saves the public pages it cites through `npm run page`. The last line is always one of:
 
   FOUND                        read the record and its page before you use it. A title is not a position.
-  NO MATCH                     searched, and the whole period is covered. Say what was searched: most systems search titles only.
+  NO MATCH                     searched, and the whole period is covered. It prints the dates. Say what was searched: most systems search titles only.
   RECORDS DO NOT GO THAT FAR   part of the period, or all of it, is not in the system. Never "nothing found".
   CLOSED TO US                 the site bars our tools. The line above names the page; a person may open it. Exit 3.
-  COULD NOT CHECK              the site did not answer, or has no reader yet. Exit 4.
+  COULD NOT CHECK              the site did not answer, or has no reader yet, or files that may match were not read. Exit 4.
   PLACE UNKNOWN                not on the place list, or we do not know where it keeps its records. Exit 2.
 
 A county is only matched with the word County. Places: backend/data/council-places.json; add what you learn there, with how you know."""
@@ -32,29 +32,31 @@ SLACK = 45   # days: councils do not meet every week, so a system that starts or
 
 
 def held(place, q):
-    """Our own documents of this place: (text to print or '', found?). Only the places of cities.json have any."""
+    """Our own documents of this place: (text to print or '', found?, what was not read). Only the places of cities.json have any."""
     with open(os.path.join(BACKEND, 'data', 'local-record', 'cities.json'), encoding='utf-8') as f: ours = {c['scope'] for c in json.load(f)}
     scope = next((s for s in (place['id'], place.get('held_as')) if s in ours), None)
-    if not scope: return '', False
-    said, found = [f'OUR OWN DOCUMENTS of {scope}'], False
+    if not scope: return '', False, ''
+    said, found, bad = [f'OUR OWN DOCUMENTS of {scope}'], False, set()
     for w in q.words or [q.file]:
         cmd = ['npx', 'tsx', 'scripts/local-record/documents.ts', '--scope', scope, '--search', w, *(['--from', q.start] if q.start else []), *(['--to', q.end] if q.end else [])]
         try: r = subprocess.run(cmd, cwd=BACKEND, capture_output=True, text=True, timeout=300)
-        except (OSError, subprocess.TimeoutExpired) as e: said.append(f'  NOT READ: {e}'); continue
-        said.append(r.stdout.rstrip() or '  NOT READ: ' + r.stderr.strip()[-300:])
+        except (OSError, subprocess.TimeoutExpired) as e: said.append(f'  NOT READ: {e}'); bad.add('all'); continue
+        said.append(r.stdout.rstrip() or '  NOT READ: ' + r.stderr.strip()[-300:]); bad |= set(re.findall(r'^(?:NOT|PARTLY) READ (.+?) \(', r.stdout, re.M)) if r.stdout.strip() else {'all'}
         if (m := re.search(r'": in (\d+) of \d+ document', r.stdout)) and int(m[1]): found = True
-    return '\n'.join(said), found
+    return '\n'.join(said), found, 'our own documents were not read' if 'all' in bad else f'{len(bad)} of our own documents were not read, or only in part (scans)' if bad else ''
 
 
-def outcome(results, q, own, today=None):
+def outcome(results, q, own, own_unread='', today=None):
     """(outcome, why). results: [(system, 'ok' | 'closed' | 'down', Answer or reason)]."""
-    ok = [a for _, s, a in results if s == 'ok']; gap = missing(ok, q, today)
+    ok = [a for _, s, a in results if s == 'ok']; gap = missing(ok, q, today); unread = [x for a in ok for x in a.unread] + ([own_unread] if own_unread else [])
+    down, shut = ([f"{s['system']}: {why}" for s, x, why in results if x == state] for state in ('down', 'closed'))
     if own or any(a.items for a in ok):
-        unread = ', '.join(s['system'] for s, x, _ in results if x != 'ok')
-        return 'FOUND', '; '.join(x for x in (f'not covered: {gap}' if gap else '', f'not read: {unread}' if unread else '') if x)
-    for state, name in (('down', 'COULD NOT CHECK'), ('closed', 'CLOSED TO US')):
-        if (L := [f"{s['system']}: {why}" for s, x, why in results if x == state]): return name, '; '.join(L)
-    return ('RECORDS DO NOT GO THAT FAR', f'nothing matches in what is there; not covered: {gap}') if gap else ('NO MATCH', '')
+        others = ', '.join(s['system'] for s, x, _ in results if x != 'ok')
+        return 'FOUND', '; '.join(x for x in ('' if q.file or not gap else f'not covered: {gap}', f'not read: {others}' if others else '', *unread) if x)
+    if down or unread: return 'COULD NOT CHECK', '; '.join(down + unread)
+    if shut: return 'CLOSED TO US', '; '.join(shut)
+    if gap: return 'RECORDS DO NOT GO THAT FAR', f'nothing matches in what is there; not covered: {gap}'
+    return 'NO MATCH', f"the records go from {min(a.first for a in ok if a.first)} to {max(a.last for a in ok if a.last)}"
 
 
 def missing(ok, q, today=None):
@@ -62,11 +64,11 @@ def missing(ok, q, today=None):
     if not ok: return ''
     first, last = min((a.first for a in ok if a.first), default=''), max((a.last for a in ok if a.last), default='')
     if not first or not last: return 'not known: the system does not say which dates it holds'
-    now = today or str(datetime.date.today()); end = min(q.end or now, now); far = lambda a, b: (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days > SLACK
-    if q.file: return ''
+    now = today or str(datetime.date.today()); end = q.end or now; days = lambda a, b: (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
+    if q.start > last or end < first: return f"all of {q.start or 'the time'} to {end} (the records go from {first} to {last})"
     out = []
-    if q.start and far(q.start, first): out.append(f'{q.start} to {min(first, end)} (the records start on {first})')
-    if far(last, end): out.append(f'{max(last, q.start)} to {end} (the records end on {last})')
+    if q.start and days(q.start, first) > SLACK: out.append(f'{q.start} to {first} (the records start on {first})')
+    if days(last, end) > SLACK: out.append(f'{last} to {end} (the records end on {last})')
     return ' and '.join(out)
 
 
@@ -96,10 +98,17 @@ def keep(items, a, ask, research):
     print(f'\nPAGES ({a.topic})\n' + said.getvalue().rstrip())
 
 
+def new_ask(): return A.Ask(os.path.join(home(), 'council', 'answers'))
+
+
+def home(): return os.path.realpath(os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
+
+
 def everywhere(L, argv, a, ask):
     """One search in every place with a reader. A co-sponsor of a council paper is missed by a search person by person (LR5)."""
     L = [p for p in L if any(SYSTEMS[s['system']]['reader'] for s in p['systems'])]; argv = list(sys.argv[1:] if argv is None else argv); lines = []
     if a.out: sys.exit('--out is for one place')
+    ask = ask or new_ask()   # one for all: the pause between two requests, and the stop after five refusals, count for the whole run
     for p in L:
         said = io.StringIO()
         with contextlib.redirect_stdout(said): code = main([p['id'] if x == 'ALL' else x for x in argv], ask)
@@ -135,28 +144,28 @@ def main(argv=None, ask=None):
     hits, near = places.find(a.place, L)
     if len(hits) != 1:
         for p in hits or near[:12]: print(f"{'MATCH' if hits else 'NEAR'}\t{p['id']}\t{p['name']}, {p['state']}")
-        return end_with('PLACE UNKNOWN', f'{len(hits)} places have this name: ask again with the number' if hits else 'not on the place list' + (': is it one of these?' if near else ''))
+        return end_with('PLACE UNKNOWN', f'{len(hits)} places have this name: ask again with the number' if hits else 'write the state too: "Columbus, GA"' if ',' not in a.place and ':' not in a.place else 'not on the place list' + (': is it one of these?' if near else ''))
     p = hits[0]; print(f"PLACE\t{p['name']}, {p['state']}\t{p['id']}" + (f"\t{p['site']}" if p.get('site') else ''))
     for s in p['systems']:
         k = SYSTEMS[s['system']]; print(f"SYSTEM\t{s['system']}\t{s['base']}\t" + ('our tools may open it' + ('' if k['reader'] else ', no reader yet') if k['open'] else 'closed to us: ' + k['why']))
     q = Query(a.words, start, end, a.file, a.limit, a.text)
     if a.where: return 0
-    said, own = held(p, q)
+    said, own, own_unread = held(p, q)
     if said: print('\n' + said)
-    research = os.path.realpath(os.environ.get('EV_RESEARCH') or os.path.expanduser('~/Documents/GitHub/.planning/research'))
-    ask = ask or A.Ask(os.path.join(research, 'council', 'answers')); results = []
+    research = home(); ask = ask or new_ask(); results = []
     for s in p['systems']:
         k = SYSTEMS[s['system']]
         if not k['open']: results.append((s, 'closed', f"{k['why']}. Page to open: {s['base']}")); continue
         if not k['reader']: results.append((s, 'down', f"no reader yet. Page to open: {s['base']}")); continue
         try: results.append((s, 'ok', importlib.import_module(k['reader']).search(s, q, ask)))
         except A.Closed as e: results.append((s, 'closed', f'{e}. Page to open: {e.page or s["base"]}'))
-        except A.Down as e: results.append((s, 'down', f'{e}. Page to open: {s["base"]}'))
+        except A.Down as e: results.append((s, 'down', f'{e}. Page to open: {e.page or s["base"]}'))
         except (KeyError, TypeError, AttributeError, ValueError, IndexError) as e: results.append((s, 'down', f'its answer has a form our reader does not know ({type(e).__name__}: {e}). Page to open: {s["base"]}'))
     for s, state, r in results:
         if state != 'ok': print(f"\n{'CLOSED' if state == 'closed' else 'NOT CHECKED'}\t{s['system']}\t{r}"); continue
         print(f"\nSEARCHED\t{s['system']}\t{len(r.items) + r.more} records\tit holds {r.first or '?'} to {r.last or '?'}")
         for n in r.notes: print('  NOTE ' + n)
+        for n in r.unread: print('  NOT READ ' + n)
         for x in r.items: print(show(x))
         if r.more: print(f'\n{r.more} more records match and are not listed: use more words or a shorter period')
     items = [x for _, state, r in results if state == 'ok' for x in r.items]
@@ -164,8 +173,7 @@ def main(argv=None, ask=None):
     if any(s == 'closed' for _, s, _ in results): print('\nA closed page may be opened only in the browser of a person who is present and says yes: backend/scripts/stage5/save-from-own-browser.sh, one page at a time.')
     if not p['systems'] and not own:
         return end_with('PLACE UNKNOWN', 'we know the place, not where it keeps its records.' + (f" Look on {p['site']}" if p.get('site') else '') + ' Then add the system to backend/data/council-places.json')
-    if not p['systems']: return end_with('FOUND', 'in our own documents only')
-    name, why = outcome(results, q, own)
+    name, why = outcome(results, q, own, own_unread)
     return end_with(name, why, dict(place=p['id'], systems=[dict(system=s['system'], state=state, **(dict(first=r.first, last=r.last, notes=r.notes, more=r.more, items=[dataclasses.asdict(x) for x in r.items]) if state == 'ok' else dict(why=r))) for s, state, r in results]))
 
 

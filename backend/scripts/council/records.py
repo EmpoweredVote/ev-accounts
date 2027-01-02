@@ -25,6 +25,7 @@ class Action:
     votes: dict = field(default_factory=dict)   # {'Yea': [names]}, in the words of the council
     worked_out: str = ''                        # how names were worked out, when the record does not print them itself
     page: str = ''                              # the page of this vote that a person can read
+    name: str = ''                              # the action in the council's own two or three words
 
 
 @dataclass
@@ -49,25 +50,29 @@ class Answer:
     first: str = ''                             # the system covers first..last; '' = not known
     last: str = ''
     notes: list = field(default_factory=list)   # what this search did not read
+    unread: list = field(default_factory=list)  # what may hold a match and was not read: with any of these, "no match" is not true
     more: int = 0                               # records that match and were not listed
 
 
 def word_start(phrase):
-    """`rent` matches "rental" and never "concurrent". Spaces match any run of spaces or line breaks."""
-    return re.compile(r'(?<!\w)' + r'\s+'.join(re.escape(x) for x in phrase.split()), re.I)
+    """`rent` matches "rental" and never "concurrent". A space matches any run of spaces or line breaks, and ' matches the curly one."""
+    one = lambda x: re.sub(r'\\?[-–—]', '[-–—]', re.sub("['‘’]", "['‘’]", re.escape(x)))
+    return re.compile(r'(?<!\w)' + r'\s+'.join(one(x) for x in phrase.split()), re.I)
 
 
 PRINTED = re.compile(r'\b(yeas?|ayes?|nays?|noes|not present|present|absent|abstain(?:ed|ing)?|abstentions?|recused)[ :-]*(\d+) ?\(([^()]+)\)', re.I)
 
 
 def printed_votes(text):
-    """{'yeas': [names]} where a council prints them in a sentence: "yeas 8 (Breadon, ...), nays 3 (...)". Only when every list is as long as its number says."""
+    """{'yeas': [names]} where a council prints them in a sentence: "yeas 8 (Breadon, ...), nays 3 (...)". Only when every list is as long as its number says,
+    and both sides are there when both are counted."""
     out = {}
     for what, n, names in PRINTED.findall(text or ''):
         L = [x for x in re.split(r'\s*[,;]\s*(?:and\s+)?|\s+and\s+', re.sub(r'\s+', ' ', names).strip()) if x]
         if len(L) != int(n) or what.lower() in out: return {}
         out[what.lower()] = L
-    return out
+    numbers = len(re.findall(r'\b(?:yeas?|ayes?|nays?|noes)[ :-]*[1-9]\d*\b', text or '', re.I)); sides = sum(k[0] in 'yan' and k[:3] in ('yea', 'aye', 'nay', 'noe') for k in out)
+    return out if sides and numbers == sides else {}   # "yeas 2 (A, B), nays 1: C" is half a vote, and "present 3 (...)" alone is none
 
 
 def inside(day, q): return bool(day) and (not q.start or day >= q.start) and (not q.end or day <= q.end)
