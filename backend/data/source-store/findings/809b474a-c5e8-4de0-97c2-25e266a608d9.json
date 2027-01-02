@@ -1,6 +1,31 @@
 {
   "politician_id": "809b474a-c5e8-4de0-97c2-25e266a608d9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "923a24449f560d563074bf04c83d727a6a5090bc8e8b7d36a2ad3216174d868a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/59949/race/15696/election/972",
+      "date": "undated",
+      "date_precision": "unknown",
+      "passage": "I support school choice, including voucher programs, tax credits, charter schools, private schools, and home schools. Agree",
+      "note": "own words on public money for private school (step 62)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/3c21523da1c4807e21f181d850a81a0e6434bd0a8053f5d493e892384c4ec989",
+          "sha256": "3c21523da1c4807e21f181d850a81a0e6434bd0a8053f5d493e892384c4ec989"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

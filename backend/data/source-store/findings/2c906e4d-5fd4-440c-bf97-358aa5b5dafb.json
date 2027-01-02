@@ -499,7 +499,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 20",
         "fetched_at": "2026-12-30T01:50:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/84dac18e2b091977b97f73aa1a40ee12752d60db6ebfe041d87aa026837fd383",
+          "sha256": "84dac18e2b091977b97f73aa1a40ee12752d60db6ebfe041d87aa026837fd383"
+        }
       }
     },
     {
@@ -519,7 +523,35 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 28",
         "fetched_at": "2026-12-30T19:00:00Z",
-        "method": "hand-saved"
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/84dac18e2b091977b97f73aa1a40ee12752d60db6ebfe041d87aa026837fd383",
+          "sha256": "84dac18e2b091977b97f73aa1a40ee12752d60db6ebfe041d87aa026837fd383"
+        }
+      }
+    },
+    {
+      "id": "7cbf399cfbf19f36dbbf21ca9de2329c14381aa88b34c31176579e3e444652bf",
+      "kind": "own-words",
+      "url": "https://www.azvoterguide.com/candidate/gannuscio-mike/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Maintaining the universal Empowerment Scholarship Account (ESA) program without limiting eligibility.",
+      "note": "Arizona Voter Guide survey: the mark S (Supports) stands beside the statement.",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 62",
+        "fetched_at": "2027-01-02T18:39:12Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/118d9a32dd748d58fe437037774981f29130519fe737a322d32d87a78928c5c8",
+          "sha256": "118d9a32dd748d58fe437037774981f29130519fe737a322d32d87a78928c5c8"
+        }
       }
     }
   ],
