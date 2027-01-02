@@ -1,6 +1,27 @@
 {
   "politician_id": "3d541a36-ded8-4526-ab81-a19e347dc7cd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9a1632df8f6535cc6ff395b119704d22691ba17f871391344d4c939152e7671e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20191020121650/https://multco.us/elections/november-2004-general-election-city-troutdale-council-pos-no-2",
+      "date": "2004-11",
+      "date_precision": "month",
+      "passage": "I will not accept campaign contributions from any person or organization with business before the city. Such contributions create a serious conflict of interest.",
+      "note": "Own words about campaign money (step 76). The candidate's own statement in the county's pamphlet for the election of November 2004. The page prints: \"This information furnished by David Ripma\". Just before these words: \"direct future growth in ways that are best for Troutdale. That includes actively participating in the development of our remaining industrial land to ensure that what is built benefits our citizens.\".",
+      "subjects": [
+        "rules for giving money to political campaigns"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 76",
+        "fetched_at": "2027-01-02T17:09:55Z",
+        "method": "hand-saved"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

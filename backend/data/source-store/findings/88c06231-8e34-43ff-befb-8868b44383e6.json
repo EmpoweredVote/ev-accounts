@@ -2933,6 +2933,28 @@
         "fetched_at": "2026-12-31T04:52:45Z",
         "method": "api"
       }
+    },
+    {
+      "id": "fe08cd1b734e3bc3d068db8490b65a290172393d007bc6ac481b844278e7ee7f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2428",
+      "date": "2025-07-28",
+      "date_precision": "day",
+      "instrument_id": "US-S-2428-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of S. 2428 (2025): STUDENT Act",
+      "subjects": [
+        "to set new rules for the National Education Association, a teachers' union, including a ban on giving to or taking part in political campaig"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 76 (sponsor lists from the datasets on disk), by member id",
+        "fetched_at": "2027-01-02T18:06:21Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

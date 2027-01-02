@@ -801,6 +801,28 @@
         "fetched_at": "2026-12-31T05:02:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "346e32e735e6a22d5a670a10606ea1053ee38fcee2a44f8ff13faad83f0c7f67",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6738",
+      "date": "2025-12-16",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6738-2025",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "note": "Cosponsor of H.R. 6738 (2025): Protecting Ballot Measures From Foreign Influence Act of 2025",
+      "subjects": [
+        "to ban people and groups from other countries from giving money for or against state and local ballot questions"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 76 (sponsor lists from the datasets on disk), by member id",
+        "fetched_at": "2027-01-02T18:06:21Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
