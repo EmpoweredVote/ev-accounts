@@ -1211,6 +1211,58 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "da529a7aafc2d1c9b74c389bfe2e0574a4cd17f456f48d1e05e9b06c0fed94bc",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/uploads/visual_edit/roll-call-258-ld-726.pdf",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "passage": "Committee on Veterans and Legal Affairs (LD 726) (SP 284) YEA: 29 NAY: 5 ABSENT: 0 EXCUSED: 1 MOTION: PREVAILS",
+      "act": "yea",
+      "motion": "Senate Accept Ought to Pass as Amended by Committee Amendment \"A\"",
+      "instrument_id": "ME-LD-726-2023",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine Senate roll call 258 on LD 726, 2023-06-08: yes (29 to 5). Henry L. Ingwersen has the mark in the yes column.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6423c05b78298100a1d73dcc9c29ba96a87040e9557264454b32080eab335a5",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0284&item=2&snum=131",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "passage": "It removes the prohibition on business entities making contributions to candidates.",
+      "act": "yea",
+      "motion": "Senate Accept Ought to Pass as Amended by Committee Amendment \"A\"",
+      "instrument_id": "ME-LD-726-2023",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "What the version voted on does, as its summary says. It also says that a \"firm, partnership, corporation, association or organization\" may not give a candidate more than \"an individual may contribute\". It ended changes made by a law of 2021 (chapter 274, LD 1417).",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

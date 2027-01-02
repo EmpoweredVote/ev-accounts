@@ -1440,6 +1440,60 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "20f7a40fbeaebabdb8b8db8825dbb78d759d80cd2f905dd39358a30d5064bbd9",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/009.043.131S1.pdf#LD567",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "Maine House roll call 43 (131st Legislature, First Special Session), LD 567 - ACC MAJ OUGHT NOT TO PASS REP (2023-04-27): Hymes, B.C. voted Nay.",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "instrument_id": "ME-LD-567-2023",
+      "against_bill": true,
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The line gives the official roll call as our reader of Maine's own record prints it. Maine House roll call 43 on LD 567, 2023-04-27: no (79 to 63). The motion was to accept the report against the bill, so a yes is a vote against the bill and a no is a vote for it.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "165f6a0c23f673479e6278b6b928eb5bdde4ab3e007e21ec6da3b6490eb82b1a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0238&item=1&snum=131",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "This bill provides that a constitutional officer may not make campaign contributions to",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "instrument_id": "ME-LD-567-2023",
+      "against_bill": true,
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "What the bill does, as its summary begins; it goes on: \"gubernatorial or legislative candidates unless those candidates will appear on the ballot in the district where the constitutional officer is or will be eligible to vote\". Constitutional officers of Maine are the attorney general, the secretary of state and the state treasurer.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

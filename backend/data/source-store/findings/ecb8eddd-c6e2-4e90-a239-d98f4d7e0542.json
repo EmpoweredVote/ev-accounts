@@ -1627,6 +1627,112 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "2907297330c0413531d4e05620cffe2c559592f41e8a7532672fd00fbe9d1240",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/009.250.130S1.pdf",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "ROLL CALL NO. 250 MAINE HOUSE OF REPRESENTATIVES LD 1417 AN ACT REGARDING CAMPAIGN FINANCE REFORM DATE: 6/14/2021 MOTION: ACC MAJ OTP AS AMENDED REP VOTES REQUIRED: 72 YES: 80 NO: 62 NV: 9 EXC DAY: 0 EXC VOTE: 0 VACANT: 0 MOTION: PREVAILS",
+      "act": "nay",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine House roll call 250 on LD 1417, 2021-06-14: no (80 to 62). The vote was on the bill as the committee changed it. The page lists James Thorne with the no votes.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "276f81f1ee83ae45d6858d40ef76330571849c5a08dee991e3ba0365d2f8055a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0467&item=5&snum=130",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "Contributions by business entities. A business entity may not make contributions to a candidate.",
+      "act": "nay",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The rule as the law of 2021 has it; the version voted on holds the same words. The law says: \"business entity\" includes a firm, partnership, corporation, incorporated association, labor organization or other organization. A labor organization is a union.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b0788138ee12033b5d92674c09a8dbf94f9f3f296df048f846320536de22dd0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/009.043.131S1.pdf",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "ROLL CALL NO. 43 MAINE HOUSE OF REPRESENTATIVES LD 567 PROVIDE FOR THE ETHICAL ELECTION OF CONSTITUTIONAL OFF DATE: 4/27/2023 MOTION: ACC MAJ OUGHT NOT TO PASS REP VOTES REQUIRED: 72 YES: 79 NO: 63 NV: 8 EXC DAY: 0 EXC VOTE: 0 VACANT: 1 MOTION: PREVAILS",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "instrument_id": "ME-LD-567-2023",
+      "against_bill": true,
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine House roll call 43 on LD 567, 2023-04-27: no (79 to 63). The motion was to accept the report against the bill, so a yes is a vote against the bill and a no is a vote for it. The page lists James Thorne with the no votes.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "165f6a0c23f673479e6278b6b928eb5bdde4ab3e007e21ec6da3b6490eb82b1a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0238&item=1&snum=131",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "This bill provides that a constitutional officer may not make campaign contributions to",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "instrument_id": "ME-LD-567-2023",
+      "against_bill": true,
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "What the bill does, as its summary begins; it goes on: \"gubernatorial or legislative candidates unless those candidates will appear on the ballot in the district where the constitutional officer is or will be eligible to vote\". Constitutional officers of Maine are the attorney general, the secretary of state and the state treasurer.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
