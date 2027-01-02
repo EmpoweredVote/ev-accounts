@@ -884,6 +884,58 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "a3582acc82c3ff10ee9111028a3f89b90fc6830059c3967992dd08270c80cb51",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/021.224.132S1.pdf",
+      "date": "2025-05-28",
+      "date_precision": "day",
+      "passage": "ROLL CALL NO. 224 MAINE HOUSE OF REPRESENTATIVES LD 818 ALLOW EXPENDITURE OF MAINE CLEAN ELECTION ACT FUNDING FOR DATE: 5/28/2025 MOTION: ACC MAJ OUGHT TO PASS REP VOTES REQUIRED: 67 YES: 67 NO: 66 NV: 18 EXC DAY: 0 EXC VOTE: 0 RES: 0 VACANT: 0 MOTION: PREVAILS",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT TO PASS REP",
+      "instrument_id": "ME-LD-818-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine House roll call 224 on LD 818, 2025-05-28: yes (67 to 66). The page lists Christina Mitchell with the yes votes.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "51ce9d4e83780c85f9147483772b189148ca44084797ed4ac0643498849cd389",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0525&item=1&snum=132",
+      "date": "2025-05-28",
+      "date_precision": "day",
+      "passage": "This bill allows a Maine Clean Election Act candidate to use Maine Clean Election",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT TO PASS REP",
+      "instrument_id": "ME-LD-818-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "What the bill does, as its summary begins; it goes on: the money may pay for \"paid caregiving services\" for \"the direct care of a dependent family member\" where the need comes from the campaign.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

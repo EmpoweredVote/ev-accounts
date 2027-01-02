@@ -1596,6 +1596,104 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "b06f844892cf74346a0689d8cf60378024713ef1907b2a561c36aaab3a4e196c",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/009.250.130S1.pdf",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "ROLL CALL NO. 250 MAINE HOUSE OF REPRESENTATIVES LD 1417 AN ACT REGARDING CAMPAIGN FINANCE REFORM DATE: 6/14/2021 MOTION: ACC MAJ OTP AS AMENDED REP VOTES REQUIRED: 72 YES: 80 NO: 62 NV: 9 EXC DAY: 0 EXC VOTE: 0 VACANT: 0 MOTION: PREVAILS",
+      "act": "yea",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine House roll call 250 on LD 1417, 2021-06-14: yes (80 to 62). The vote was on the bill as the committee changed it. The page lists Sophia Warren with the yes votes.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44fcacf73dcbec0fd47fc40fa840b6f8763c9f403fd6cd973be39160b0579dc6",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0467&item=5&snum=130",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "Contributions by business entities. A business entity may not make contributions to a candidate.",
+      "act": "yea",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The rule as the law of 2021 has it; the version voted on holds the same words. The law says: \"business entity\" includes a firm, partnership, corporation, incorporated association, labor organization or other organization. A labor organization is a union.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "07e60e851b53238b603ed287102d8f0d2c255b02e7dd23c288874ad528905b0a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0025&item=1&snum=130",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Legislative Document No. 59 H.P. 25 House of Representatives, January 13, 2021 An Act To Define the Term \"Unenrolled Political Action Committee\" Received by the Clerk of the House on January 11, 2021. Referred to the Committee on Veterans and Legal Affairs pursuant to Joint Rule 308.2 and ordered printed pursuant to Joint Rule 401. ROBERT B. HUNT Clerk Presented by Representative PLUECKER of Warren. Cosponsored by Senator MAXMIN of Lincoln and Representatives: EVANGELOS of Friendship, RISEMAN of Harrison, TALBOT ROSS of Portland, WARREN of Scarborough.",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "instrument_id": "ME-LD-59-2021",
+      "note": "Sophia Warren is named as a cosponsor on the printed bill.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b2e33ad8f4cb0d05049489a9844c01fd0224f85d29a1d5cb35565533912d32a5",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0025&item=1&snum=130",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "limitation applies to donations from party committees, unenrolled political action",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "instrument_id": "ME-LD-59-2021",
+      "note": "The rule on gifts for a recount after an election, \"except that no limitation applies\" to them. The bill adds the \"unenrolled\" committees, which help candidates without a party; party committees and caucus committees already had no limit here. Its summary says: \"Like a caucus political action committee, an unenrolled political action committee may make unlimited donations to a candidate to fund a recount\".",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

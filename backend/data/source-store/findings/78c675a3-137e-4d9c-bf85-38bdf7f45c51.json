@@ -1472,6 +1472,58 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "f371a3b563aa08ca27c7825aa84831c581da28c19dfe75a372b554a3ff4d204e",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/036.356.131S1.pdf",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "passage": "ROLL CALL NO. 356V MAINE HOUSE OF REPRESENTATIVES LD 1610 PROHIBIT CAMPAIGN SPENDING BY FOREIGN GOVERNMENTS AND PROMOT DATE: 7/25/2023 MOTION: Reconsideration - Veto VOTES REQUIRED: 82 YES: 73 NO: 50 NV: 27 EXC DAY: 0 EXC VOTE: 0 VACANT: 1 MOTION: FAILS",
+      "act": "nay",
+      "motion": "House Reconsideration - Veto",
+      "instrument_id": "ME-LD-1610-2023",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine House roll call 356 on LD 1610, 2023-07-25: no (73 to 50; 82 were needed). The vote was whether the bill should become law over the veto of the governor. The page lists Michael Soboleski with the no votes.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "34b0df94697c395099bb66f15b1ccca9e5bda977ae72779c8634529017fa0d04",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=IB0001&item=4&snum=131",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "passage": "A foreign government- influenced entity may not make, directly or indirectly, a contribution, expenditure, independent expenditure, electioneering communication",
+      "act": "nay",
+      "motion": "House Reconsideration - Veto",
+      "instrument_id": "ME-LD-1610-2023",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The ban. The bill counts as such an entity a foreign government, and a company or group of which a foreign government owns 5% or more or whose decisions it directs. A second part calls on Maine's members of Congress to support a change to the U.S. Constitution, to \"regulate the raising and spending of money in elections\".",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

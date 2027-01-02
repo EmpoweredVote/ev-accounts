@@ -1676,6 +1676,58 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "a8f358f749b5e7f320fff30b813bfb109e0c671e711bbf885a1b22e275d30076",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/009.250.130S1.pdf#LD1417",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "Maine House roll call 250 (130th Legislature, First Special Session), LD 1417 - ACC MAJ OTP AS AMENDED REP (2021-06-14): Michele Meyer voted Yea.",
+      "act": "yea",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The line gives the official roll call as our reader of Maine's own record prints it. Maine House roll call 250 on LD 1417, 2021-06-14: yes (80 to 62). The vote was on the bill as the committee changed it.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "44fcacf73dcbec0fd47fc40fa840b6f8763c9f403fd6cd973be39160b0579dc6",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0467&item=5&snum=130",
+      "date": "2021-06-14",
+      "date_precision": "day",
+      "passage": "Contributions by business entities. A business entity may not make contributions to a candidate.",
+      "act": "yea",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The rule as the law of 2021 has it; the version voted on holds the same words. The law says: \"business entity\" includes a firm, partnership, corporation, incorporated association, labor organization or other organization. A labor organization is a union.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

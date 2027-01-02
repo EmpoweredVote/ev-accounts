@@ -713,6 +713,58 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "15c98e2b7ecc4a61c65570a0cdc7b7f83de8dfd13e298daacb4788dcde1b2869",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/uploads/visual_edit/roll-call-369-ld-1787.pdf",
+      "date": "2025-06-05",
+      "date_precision": "day",
+      "passage": "YEA: 20 NAY: 12 ABSENT: 0 EXCUSED: 3 MOTION: PREVAILS",
+      "act": "nay",
+      "motion": "Senate Accept Majority Ought to Pass as Amended by Committee Amendment \"A\"",
+      "instrument_id": "ME-LD-1787-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine Senate roll call 369 on LD 1787, 2025-06-05: no (20 to 12). Martin has the mark in the no column.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b10a6d469b49264a75261433cb735c300b3405d984afd6008f0657704f0c2715",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP1198&item=2&snum=132",
+      "date": "2025-06-05",
+      "date_precision": "day",
+      "passage": "The amendment increases the 28 contribution limits for gubernatorial seed money contributions to $250 per individual.",
+      "act": "nay",
+      "motion": "Senate Accept Majority Ought to Pass as Amended by Committee Amendment \"A\"",
+      "instrument_id": "ME-LD-1787-2025",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "What the version voted on does (28 is a line number of the page). Seed money is what a candidate in the program may take from people at the start.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
