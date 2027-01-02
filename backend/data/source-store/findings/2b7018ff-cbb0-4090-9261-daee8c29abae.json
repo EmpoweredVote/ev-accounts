@@ -18,7 +18,11 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 23",
         "fetched_at": "2026-12-30T05:31:20Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ebdae6ad9479a223a18d46e68c9325ff771b3dca433816b8ccdeb0c03290d15a",
+          "sha256": "ebdae6ad9479a223a18d46e68c9325ff771b3dca433816b8ccdeb0c03290d15a"
+        }
       }
     },
     {
@@ -38,7 +42,35 @@
       "provenance": {
         "fetched_by": "healthcare Stage 5 step 23",
         "fetched_at": "2026-12-30T05:31:20Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/ebdae6ad9479a223a18d46e68c9325ff771b3dca433816b8ccdeb0c03290d15a",
+          "sha256": "ebdae6ad9479a223a18d46e68c9325ff771b3dca433816b8ccdeb0c03290d15a"
+        }
+      }
+    },
+    {
+      "id": "2a9e4756f1f9a56bc090b3751e124a92270b69cd8284e87d6b65718dbb3c229b",
+      "kind": "own-words",
+      "url": "https://wisconsinexaminer.com/?p=41231",
+      "date": "2025-09-18",
+      "date_precision": "day",
+      "passage": "“We’re funding two education systems, and that’s not efficient,” Jung said, referring to the expansion of taxpayer-funded private schools — though he fell short of saying he’d want to see an end to the state’s school voucher system.",
+      "note": "own words on public money for private school (step 57)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 57",
+        "fetched_at": "2027-01-02T03:33:37Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/03b48736dd8bbbdaf997bb4cd66370dd8c6d4762adbaf895e9dd3eb09e311d63",
+          "sha256": "03b48736dd8bbbdaf997bb4cd66370dd8c6d4762adbaf895e9dd3eb09e311d63"
+        }
       }
     }
   ],

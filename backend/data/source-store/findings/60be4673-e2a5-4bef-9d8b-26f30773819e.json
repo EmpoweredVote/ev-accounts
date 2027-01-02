@@ -274,7 +274,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T22:26:58.100Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/907001277bf3da09a13f51fd5e1e04ee2f35b90fe8ab4e4eee2e2cf92542742c",
+          "sha256": "907001277bf3da09a13f51fd5e1e04ee2f35b90fe8ab4e4eee2e2cf92542742c"
+        }
       }
     },
     {
@@ -344,7 +348,11 @@
       "provenance": {
         "fetched_by": "education-library-books Stage 5 step 16 search",
         "fetched_at": "2026-12-27T20:26:24.247Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4a3029fb6a7ecd37feb66b05ad340e43d1a56ff0a6563aa77057311e4bfb995e",
+          "sha256": "4a3029fb6a7ecd37feb66b05ad340e43d1a56ff0a6563aa77057311e4bfb995e"
+        }
       }
     },
     {
@@ -364,7 +372,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.124Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508",
+          "sha256": "43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508"
+        }
       }
     },
     {
@@ -384,7 +396,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.124Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508",
+          "sha256": "43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508"
+        }
       }
     },
     {
@@ -404,7 +420,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.124Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508",
+          "sha256": "43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508"
+        }
       }
     },
     {
@@ -424,7 +444,11 @@
       "provenance": {
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-28T17:20:16.124Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508",
+          "sha256": "43d07391f3254b1ae72b3bb8fac25f4a7a8f7fd23437aa7ca433dcbaecbe9508"
+        }
       }
     },
     {
@@ -444,7 +468,11 @@
       "provenance": {
         "fetched_by": "same-sex-marriage Stage 5 step 33",
         "fetched_at": "2026-12-31T02:35:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/98d0ef39be46552db02bddd9458cb13a443fa4524f62de13419890bb10cbd2c9",
+          "sha256": "98d0ef39be46552db02bddd9458cb13a443fa4524f62de13419890bb10cbd2c9"
+        }
       }
     },
     {
@@ -464,7 +492,11 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 43",
         "fetched_at": "2027-01-01T05:20:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4a3029fb6a7ecd37feb66b05ad340e43d1a56ff0a6563aa77057311e4bfb995e",
+          "sha256": "4a3029fb6a7ecd37feb66b05ad340e43d1a56ff0a6563aa77057311e4bfb995e"
+        }
       }
     },
     {
@@ -484,7 +516,35 @@
       "provenance": {
         "fetched_by": "school-vouchers Stage 5 step 43",
         "fetched_at": "2027-01-01T05:20:00Z",
-        "method": "curl"
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/4a3029fb6a7ecd37feb66b05ad340e43d1a56ff0a6563aa77057311e4bfb995e",
+          "sha256": "4a3029fb6a7ecd37feb66b05ad340e43d1a56ff0a6563aa77057311e4bfb995e"
+        }
+      }
+    },
+    {
+      "id": "d988415aad2bcf7a402977a984db9dc0b08244f2a6c7bac62cb72cdee157b711",
+      "kind": "own-words",
+      "url": "https://freedomvoterguide.com/candidates/drew-howells/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "That same principle shapes my opposition to school vouchers. Parents absolutely have the right to choose private or religious education for their children, but I do not believe we should divert public education dollars away from public schools that have an obligation to educate every child who walks through their doors. Private schools can choose whom they admit and operate under different standards and accountability requirements. Public schools cannot. Public dollars should come with public accountability, transparency, and a responsibility to serve the entire public.",
+      "note": "own words on public money for private school (step 57)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 57",
+        "fetched_at": "2027-01-02T03:33:37Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/c1feedb76433a699aa7095048a38672a167abb4d6e1ebf3dda78a1e4e2659fb3",
+          "sha256": "c1feedb76433a699aa7095048a38672a167abb4d6e1ebf3dda78a1e4e2659fb3"
+        }
       }
     }
   ],
