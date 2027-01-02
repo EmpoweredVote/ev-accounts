@@ -1,4 +1,30 @@
 /**
+ * Letters with an accent, by the HTML names (`&aacute;`, `&Ntilde;`). A page that prints "Vel&aacute;squez" names the
+ * person, but undecoded it never matched the stored "Velásquez" (valleytimes.news, 2027-01-02). Only the letters that
+ * HTML defines for each mark are listed, so an invented name such as `&qacute;` is left alone.
+ */
+const ACCENTS: Array<[name: string, mark: string, letters: string]> = [
+  ['acute', '\u0301', 'AEIOUYCLNRSZaeiouyclnrsz'],
+  ['grave', '\u0300', 'AEIOUaeiou'],
+  ['circ', '\u0302', 'AEIOUaeiou'],
+  ['uml', '\u0308', 'AEIOUYaeiouy'],
+  ['tilde', '\u0303', 'ANOano'],
+  ['cedil', '\u0327', 'CSTcst'],
+  ['ring', '\u030A', 'AUau'],
+  ['caron', '\u030C', 'CDENRSTZcdenrstz'],
+];
+const ACCENTED_LETTERS: Record<string, string> = Object.fromEntries([
+  ...ACCENTS.flatMap(([name, mark, letters]) =>
+    [...letters].map((letter) => [`&${letter}${name};`, (letter + mark).normalize('NFC')]),
+  ),
+  ['&Oslash;', 'Ø'],
+  ['&oslash;', 'ø'],
+  ['&AElig;', 'Æ'],
+  ['&aelig;', 'æ'],
+  ['&szlig;', 'ß'],
+]);
+
+/**
  * ONE character-reference table, shared by the page extractor and the snippet matcher.
  *
  * There used to be two. `verificationFetch.htmlToText` decoded a page as it was extracted, and
@@ -34,6 +60,7 @@ export const HTML_ENTITIES: Record<string, string> = {
   '&hellip;': '…',
   // § turns up in the statute text this corpus cites constantly ("RCW § 35.21.830").
   '&sect;': '§',
+  ...ACCENTED_LETTERS,
   '&amp;': '&', // last — see the note above
 };
 
