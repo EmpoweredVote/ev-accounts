@@ -62,6 +62,27 @@ export function loadHandOpenedPages(
   return out;
 }
 
+/** A page as a browser showed it: the text below the file's Address and Opened lines. */
+export interface BrowserPage extends HandOpenedMark { text: string }
+
+/**
+ * Copies of pages whose words a script draws, so a plain request gets an empty shell (`topic-stage5-write.ts
+ * --browser-pages`). Same manifest, same saved files and same refusals as `loadHandOpenedPages`, with the page's text.
+ */
+export function loadBrowserPages(
+  manifestPath: string,
+  today?: string,
+  read: (p: string) => string = (p) => readFileSync(p, 'utf8'),
+  exists: (p: string) => boolean = existsSync,
+): Map<string, BrowserPage> {
+  const marks = loadHandOpenedPages(manifestPath, today, read, exists);
+  const { pages } = JSON.parse(read(manifestPath)) as { pages: { url: string; file: string }[] };
+  return new Map(pages.map(({ url, file }) => {
+    const text = read(resolveHumanSavedPath(dirname(manifestPath), file)!);
+    return [url, { ...marks.get(url)!, text: text.replace(/^Address: .*\r?\nOpened: .*\r?\n\r?\n/, '') }];
+  }));
+}
+
 /** Hand-opened addresses the batch itself would request: a row's cited source is fetched, so it cannot be on the list. */
 export function handOpenedCited(hand: Map<string, HandOpenedMark>, cited: Iterable<string>): string[] {
   return [...new Set([...cited].map((u) => u.trim()))].filter((u) => hand.has(u));

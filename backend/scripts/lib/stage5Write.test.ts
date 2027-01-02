@@ -393,6 +393,23 @@ describe('refusePassagesNotOnPage', () => {
     expect(out.passages).toHaveLength(1);
     expect(out.unchecked).toEqual([{ politician_id: PID, reason: expect.stringMatching(/could not re-fetch.*403/) }]);
   });
+  const copyOf = (text: string) => new Map([[words.url, { opened_on: '2027-01-02', sha256: 'a'.repeat(64), text }]]);
+  it('keeps a passage of a page that loads empty only when the saved browser copy holds it, and lists it', async () => {
+    const shell = async () => '<title>Jane Doe for Congress</title><div id="root"></div>';
+    const out = await refusePassagesNotOnPage(r0(), shell, copyOf('He said: “Every voter should be able to vote by mail.”'));
+    expect(out.passages).toHaveLength(1);
+    expect(out.fromBrowser).toEqual([{ politician_id: PID, reason: expect.stringMatching(/browser copy of 2027-01-02 \(sha256 a{12}…/) }]);
+    for (const bad of [undefined, copyOf('Every voter should vote by mail.'), new Map([['https://x.example/other', copyOf(words.passage!).get(words.url)!]])]) {
+      const no = await refusePassagesNotOnPage(r0(), shell, bad);
+      expect(no.passages).toEqual([]);
+      expect(no.refused.at(-1)!.reason).toMatch(/not on the page/);
+      expect(no.fromBrowser).toEqual([]);
+    }
+  });
+  it('a browser copy never overrules a page that loads with text and no longer holds the words', async () => {
+    const out = await refusePassagesNotOnPage(r0(), async () => `<p>${'The page says other things now. '.repeat(20)}</p>`, copyOf(words.passage!));
+    expect(out.passages).toEqual([]);
+  });
   it('drops a local record whose only own words were refused', async () => {
     const both = plan([code({ finding_ids: [words.id, local.id], evidence_basis: 'joint' })], [person(PID, [words, local])], [check(words), check(local)]);
     const out = await refusePassagesNotOnPage(both, async (u) => (u.includes('minutes') ? 'x' : 'nothing here'));

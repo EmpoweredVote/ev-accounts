@@ -33,6 +33,9 @@
  * `--batch-ids` names the file of the people the batch is for. Somebody coded in the unit after the skip list was made is on
  * neither list: a dry run names them, and `--apply` writes nothing (8 people were written that way, 2026-12-31).
  *
+ * `--browser-pages` names a manifest of saved browser copies (lib/handOpenedPages.ts) for pages that load empty because a
+ * script draws their words; `write-batch.sh` passes `<batch>/browser-pages.json` when it is there.
+ *
  * Exit 0 = planned (or written); 3 = some codes or passages were refused (listed); 2 = a usage or input error.
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -48,6 +51,7 @@ import { readQuoteChecks } from './lib/stage5QuoteCheck.js';
 import { parseRosterTsv } from './lib/stage5Roster.js';
 import { loadRungContext } from './lib/stage5RungCheck.js';
 import { applyBatch, applyBlocker, assertDraftSeason, outsideBatch, planBatch, refusePassagesNotOnPage } from './lib/stage5Write.js';
+import { loadBrowserPages } from './lib/handOpenedPages.js';
 import { olderSeasonUnread } from './lib/stage5OlderSeason.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
 import { refusingBarred } from './lib/barredSites.js';
@@ -111,6 +115,8 @@ async function main(): Promise<number> {
     const code = Stage5CodeSchema.parse(JSON.parse(readFileSync(join(dir, name), 'utf8')));
     if (code.topic_key === topic && names.has(code.politician_id)) codes.push(code);
   }
+  const browserFile = flag('--browser-pages');
+  const browserPages = browserFile ? loadBrowserPages(abs('--browser-pages', browserFile)) : undefined;
   const batchFile = flag('--batch-ids');
   const outside = batchFile ? outsideBatch(codes.map((c) => c.politician_id), readFileSync(abs('--batch-ids', batchFile), 'utf8')) : [];
   if (outside.length) {
@@ -145,7 +151,8 @@ async function main(): Promise<number> {
     console.log(`rung check: ${rungs.table.size} bill(s) in the tables, ${rungs.readings.size} later reading(s), ${rungs.ok.size} exception(s)${rungs.sides ? '' : '; the profile names no sides, so "a cited bill goes further" is not checked'}`);
     const planned = planBatch(codes, findings, checks, { seasonId: season.id, names, bareAllowed, rungs });
     const verify = !hasFlag(process.argv, '--no-verify-pages');
-    const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage, robotsBarsClaude)) : { ...planned, unchecked: [] };
+    const plan = verify ? await refusePassagesNotOnPage(planned, refusingBarred(fetchPage, robotsBarsClaude), browserPages)
+      : { ...planned, unchecked: [], fromBrowser: [] };
     if (csvOut) writeFileSync(csvOut, plan.researchCsv, { flag: 'wx' });
     if (csvOut) writeFileSync(join(dirname(csvOut), 'rung-carriers.json'), `${JSON.stringify(plan.rungCarriers, null, 1)}\n`);
 
@@ -158,6 +165,10 @@ async function main(): Promise<number> {
     if (plan.unchecked.length) {
       console.log(`not re-checked on the page (${plan.unchecked.length}) — kept on the quote check alone:`);
       for (const r of plan.unchecked) console.log(`  ${r.politician_id}  ${r.reason}`);
+    }
+    if (plan.fromBrowser.length) {
+      console.log(`read in a saved browser copy (${plan.fromBrowser.length}) — the page itself loads empty:`);
+      for (const r of plan.fromBrowser) console.log(`  ${r.politician_id}  ${r.reason}`);
     }
     if (plan.notInCsv.length) {
       console.log(`not in research.csv (${plan.notInCsv.length}) — add by hand:`);

@@ -9332,6 +9332,10 @@ def write_batch_leaves_out_held_ids_without_moving_codes(t):
     assert f'--skip-ids {os.path.realpath(t)}/batch/skip-ids.txt' in args and '--csv-out' in args, args
     assert open(f'{t}/batch/skip-ids.txt').read().split() == ['h', 'm'] and open(f'{t}/batch/pids-write.txt').read().split() == ['a']
     assert f'--batch-ids {os.path.realpath(t)}/batch/pids-write.txt' in args, 'the writer must know who belongs to the batch: ' + args
+    assert '--browser-pages' not in args, args
+    open(f'{t}/batch/browser-pages.json', 'w').write('{}')   # campaign-finance step 72 (2027-01-02): a page whose words only a browser shows
+    subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), f'{t}/stage5', f'{t}/batch', 'tp', 'state:xx', '0'], check=True, capture_output=True, env=env)
+    assert f'--browser-pages {os.path.realpath(t)}/batch/browser-pages.json' in open(f'{t}/args.txt').read(), 'the saved browser copies must reach the writer'
     os.remove(f'{t}/batch/pids.txt')   # dry run 0 of a new batch: no list yet, and an old pids-write.txt must not be used
     p = subprocess.run(['zsh', os.path.join(TOOLS, 'write-batch.sh'), f'{t}/stage5', f'{t}/batch', 'tp', 'state:xx', '1'], capture_output=True, text=True, env=env)
     assert p.returncode == 0 and '--batch-ids' not in open(f'{t}/args.txt').read(), p.stdout + p.stderr

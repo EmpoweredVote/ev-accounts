@@ -44,6 +44,7 @@ if [[ -z ${LEGISCAN_DATASETS:-} && ${LEGISCAN_LIVE:-} != 1 && $U == state:* ]]; 
 fi
 skip=(--skip-ids ${W:A}/skip-ids.txt)
 [[ -f $W/pids.txt ]] && skip+=(--batch-ids ${W:A}/pids-write.txt)
+[[ -f $W/browser-pages.json ]] && skip+=(--browser-pages ${W:A}/browser-pages.json)   # pages that load empty; checked against the saved copy
 if [[ $M == apply && ${STAGE5_NO_DB_WRITE:-} == 1 ]]; then
   print -u2 "REFUSED: write-batch.sh apply. STAGE5_NO_DB_WRITE=1: this is a slim session, which never writes the database. Stop and hand the write to the desk session."
   exit 5
