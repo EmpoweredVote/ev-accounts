@@ -160,6 +160,10 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
 - 🔴 **Found the official roll call? File it for everyone who voted, not only for the people on your list.** (Guns step 71,
   2026-12-27.) The list held two Bend councilors. The minutes named seven, and four of the others stood as "nothing found" after
   one search. Check every name in the vote against the roster, both sides and the mover and seconder. The same goes for a county board.
+- 🔴 **Never ask for the name near the word in minutes.** (School library books, 2027-01-01.) A search of saved pages that wanted the surname
+  within 600 characters of "banned books" passed over an Atlanta roll call: the names stand in a list after the motion, as surnames. Four
+  council members who voted yes stood as "nothing found" or were about to. In minutes, journals and other papers with a list of votes, take
+  every hit of the topic's words on the page, then read the list of names under that item.
 - **Cite the vote that decided it.** An ordinance has two readings, and a council can vote again: Bend adopted on March 4, 2026, two
   weeks after the first reading, and Spokane passed C36534 on July 8, 2024, agreed on July 15 to vote again, and passed it for good on
   July 22. Search the next three or four weeks of minutes for the item's number or title before you write the date and the count.
