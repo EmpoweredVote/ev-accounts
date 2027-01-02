@@ -1651,6 +1651,110 @@
         "fetched_at": "2026-12-31T17:17:53Z",
         "method": "api"
       }
+    },
+    {
+      "id": "16fbfcbdaf3fbb30754a6f718a6203c385376abf271ad1b7337f472576bf930a",
+      "kind": "record",
+      "url": "https://lldc.mainelegislature.org/Open/LegRec/130/Senate/LegRec_2021-06-10_SD_pS0845-0914.pdf",
+      "date": "2021-06-10",
+      "date_precision": "day",
+      "passage": "S.P. 467 L.D. 1417 24 Senators having voted in the affirmative and 10 Senators",
+      "act": "yea",
+      "motion": "Senate ACCEPT the Majority OUGHT TO PASS AS AMENDED Report",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine Senate roll call 319 on LD 1417, 2021-06-10: yes (24 to 10). Matthea E. L. Daughtry stands in the list of the yes votes. The vote was on the bill as the committee changed it.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "45ef5143e8d0293dada82ebc033333359f40ea9203d41179288e78ff8a70aa5a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0467&item=5&snum=130",
+      "date": "2021-06-10",
+      "date_precision": "day",
+      "passage": "Contributions by business entities. A business entity may not make contributions to a candidate.",
+      "act": "yea",
+      "motion": "Senate ACCEPT the Majority OUGHT TO PASS AS AMENDED Report",
+      "instrument_id": "ME-LD-1417-2021",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "The rule as the law of 2021 has it; the version voted on holds the same words. The law says: \"business entity\" includes a firm, partnership, corporation, incorporated association, labor organization or other organization. A labor organization is a union.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "da529a7aafc2d1c9b74c389bfe2e0574a4cd17f456f48d1e05e9b06c0fed94bc",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/uploads/visual_edit/roll-call-258-ld-726.pdf",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "passage": "Committee on Veterans and Legal Affairs (LD 726) (SP 284) YEA: 29 NAY: 5 ABSENT: 0 EXCUSED: 1 MOTION: PREVAILS",
+      "act": "yea",
+      "motion": "Senate Accept Ought to Pass as Amended by Committee Amendment \"A\"",
+      "instrument_id": "ME-LD-726-2023",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "Maine Senate roll call 258 on LD 726, 2023-06-08: yes (29 to 5). Matthea E. L. Daughtry has the mark in the yes column.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b6423c05b78298100a1d73dcc9c29ba96a87040e9557264454b32080eab335a5",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0284&item=2&snum=131",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "passage": "It removes the prohibition on business entities making contributions to candidates.",
+      "act": "yea",
+      "motion": "Senate Accept Ought to Pass as Amended by Committee Amendment \"A\"",
+      "instrument_id": "ME-LD-726-2023",
+      "gate_by_topic": {
+        "campaign-finance": "none"
+      },
+      "note": "What the version voted on does, as its summary says. It also says that a \"firm, partnership, corporation, association or organization\" may not give a candidate more than \"an individual may contribute\". It ended changes made by a law of 2021 (chapter 274, LD 1417).",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

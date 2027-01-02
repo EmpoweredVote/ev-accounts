@@ -824,6 +824,52 @@
         "fetched_at": "2026-12-30T12:00:00Z",
         "method": "hand-saved"
       }
+    },
+    {
+      "id": "a76ecba968d493c65eabf8abaa23f1b89b91e35b300577c077061df1e6985145",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0804&item=1&snum=132",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "passage": "Legislative Document No. 1229 H.P. 804 House of Representatives, March 25, 2025 An Act to Create Equity in Maine's Campaign Finance Laws Between Enrolled and Unenrolled Candidates Reference to the Committee on Veterans and Legal Affairs suggested and ordered printed. ROBERT B. HUNT Clerk Presented by Representative FAULKINGHAM of Winter Harbor. Cosponsored by Senator HICKMAN of Kennebec and Representatives: BOYER of Poland, CHAPMAN of Auburn, EDER of Waterboro, FROST of Belgrade, SUPICA of Bangor.",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "instrument_id": "ME-LD-1229-2025",
+      "note": "Sharon Frost is named as a cosponsor on the printed bill.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e686b5ba10decdab3448c9970df3beacfdcbe768273afb8c7425ec654c2d75aa",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0804&item=1&snum=132",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "passage": "This bill applies the same contribution limit in any one election cycle to a gubernatorial",
+      "act": "sponsor",
+      "motion": "cosponsored the bill",
+      "instrument_id": "ME-LD-1229-2025",
+      "note": "What the bill does, as its summary begins; it goes on: \"or legislative candidate who is not on the ballot in a primary election as a gubernatorial or legislative candidate who is on the ballot in primary election\". Maine's limits count \"in any election\" (Maine law, title 21-A, section 1015), and a primary and a general election are two elections, so a candidate without a primary can now take one limit from each donor and a candidate with a primary two.",
+      "subjects": [
+        "who may give money to campaigns, and how much"
+      ],
+      "topic_keys": [
+        "campaign-finance"
+      ],
+      "provenance": {
+        "fetched_by": "campaign-finance Stage 5 step 68",
+        "fetched_at": "2027-01-02T02:50:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
