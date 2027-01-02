@@ -425,6 +425,20 @@ zeros: Colorado `SB21-242` is `SB242` in one source, Tennessee `HB0978` is `HB97
 🔴 **Every page a script or a session opens is saved with `npm run page -- save`** (or `saved_pages.keep` inside a script), never with
 a fetch script of your own: 10,078 files of earlier steps have no address, so no topic can use them ([SOURCE-STORE.md](SOURCE-STORE.md) "Web pages").
 
+🔴 **Find the original** (ruling `stage5.find-the-original`, 2027-01-02). A news story quotes words said at a debate, forum, council
+meeting, hearing or news conference: look for the recording or official transcript before you store the words, and cite that.
+1. The story's own links and embedded video first. A forum in Bloomington was linked from a story we had held for a week.
+2. Then one or two SHORT YouTube searches: place, body, date ("Springfield City Council March 18 2024"). Long ones return nothing. For
+   Congress use the Congressional Record or the printed hearing on govinfo.gov; for a legislature or council, its own video or minutes.
+3. Open the video in a browser window, one at a time, and press "Show transcript". No account is needed. Never loop `yt-dlp` over many
+   videos: after well over 100 requests in minutes YouTube refused us, and a refused caption file looks like "no captions".
+4. Find the quoted words in the transcript and note the minute. Same title is not proof: a 17-minute video of the right vote did not hold them.
+   Read the sentences before and after: one story had cut the subject of the quote, another the sentence that limited it.
+5. Cite the video with its time (`&t=<seconds>`). Captions name no speaker: take the name from the person running the meeting or from On the
+   Record's voice step (section 9, point 8), which is also the way when there are no captions.
+6. Not found after this: keep the story when it quotes the person directly, and write "original recording not found" in the finding's note.
+   It is not proof that none exists. Words said to the reporter in an interview need no search.
+
 🔴 **Keep each web search short, and let a script choose the links** (border-security step 36, 2026-12-27). Long queries padded with
 "interview debate op-ed" returned general pages: 14 of 20 missed people were missed because the page never came up. On 16 of those
 misses the old wording found 0 known pages, four short ones found 9. In the test the new search found words that count for 33 of 40 known people (mark 32).
