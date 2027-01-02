@@ -24,7 +24,7 @@ cmd="${1:?usage: see the header of this file}"; shift
 repo=$(cd "$(dirname "${BASH_SOURCE[0]}")" && git rev-parse --show-toplevel)
 
 die() { echo "refused: $*" >&2; exit 2; }
-check_site() { [[ "$1" =~ ^[a-z]{2}/[A-Za-z0-9_-]+$ ]] || die "site must look like 'in/mccsc', got '$1'"; }
+check_site() { [[ "$1" =~ ^[a-z]{2,4}/[A-Za-z0-9_-]+$ ]] || die "site must look like 'in/mccsc', got '$1'"; }
 check_id() { [[ "$1" =~ ^[A-Z0-9]{8,16}$ ]] || die "id must be 8-16 capitals or digits, got '$1'"; }
 check_out() {
   mkdir -p "$(dirname "$1")"

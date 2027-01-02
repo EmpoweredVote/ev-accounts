@@ -1,6 +1,32 @@
 {
   "politician_id": "3ff96381-9fd3-42d9-b6b4-264342f9888f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b72311d00590bba378f06b706dfcda9c9f1e6b95a6aa487417ba7c094664830c",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2026/10/12/nicole-mcdermott-faces-araueni/",
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "passage": "It is well established that pornography has harmful and lasting effects on developing minds, which is why Utah law restricts it in schools. Those laws exist to protect students and should be enforced consistently. At the same time, students benefit from access to a wide range of age-appropriate literature and viewpoints as part of a well-rounded education. Families should have options on other subjects and materials, but pornography has no place in our schools and should never be condoned.",
+      "note": "Written answer to a newspaper's question on book bans, as president of the Granite school board and a candidate for the Utah State Board of Education. Utah law bars school material that it calls pornographic or indecent, and a book that enough districts remove must leave every public school in the state. Page opened with a person present.",
+      "subjects": [
+        "school library books",
+        "content rules for school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/eca4cf576c7d6fe08e6d9a14b8a9f8c27207030540d97abd1ffc1b2fd6fcf1e5",
+          "sha256": "eca4cf576c7d6fe08e6d9a14b8a9f8c27207030540d97abd1ffc1b2fd6fcf1e5"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "education-library-books",
@@ -14,9 +40,10 @@
       "places": [
         "https://votesearch.utah.gov/cb/636528791.pdf",
         "search: westvalleyjournal OR sandyjournal \"school board\" candidates 2024 Granite school board Winder Nguyen Chandler McDermott Nelson Jackson Burgess questions library books",
-        "gap: Statement is from her 2026 run for the State School Board, not Granite."
+        "gap: Statement is from her 2026 run for the State School Board, not Granite.",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2026-12-22T20:38:25.705Z",
       "by": "source-collector (school boards)"
     }

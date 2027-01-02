@@ -23,6 +23,31 @@
         "fetched_at": "2027-01-01T16:09:17.797Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "64d0c70f54f71c22b0dcbd6237d5d3606a3336d4db600b53dbd80904f117a41a",
+      "kind": "own-words",
+      "url": "https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
+      "date": "2026-10-16",
+      "date_precision": "day",
+      "passage": "Yeah, we should be doing more. I truly believe that as public officials, whether you're a candidate or you're a sitting official public official, we need to be stepping up more. We need to be out there saying that we aren't okay with this. So, first and foremost [...] we needed to report more on APD and ICE collaboration. [...] We also need to increase pro bono support for folks that are impacted, are detained, and facing deportation. And we can actually challenge the state. They're out of sync with a lot of our constitutional rights, and we need to step up and challenge them.",
+      "note": "Answer in a radio station's questions to candidates for the Austin City Council. The question was whether the city should do more to stop a surge of immigration officers (ICE). APD is the city police. Asylum and the border are not named. Page opened with a person present.",
+      "subjects": [
+        "immigration enforcement",
+        "city police and ICE"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/da94f2a4c37eefce19227871378d16ea5173364ce10644fcf5d1e78be5f37c8b",
+          "sha256": "da94f2a4c37eefce19227871378d16ea5173364ce10644fcf5d1e78be5f37c8b"
+        }
+      }
     }
   ],
   "searches": [
@@ -115,7 +140,6 @@
         "takes office in January 2027, so there are no votes in this office yet",
         "the council candidate of 2022 and of 2026 is the same person",
         "a newspaper reports an arrest at a protest over a shooting by immigration officers in September 2026; it is about enforcement inside the country and gives no words of this person; not filed",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://rawstory.com/misael-ramos",
         "closed to our tools: https://thegrio.com/2026/09/27/misael-ramos-austin-city-council-arrest-ice-protest/",
         "closed to our tools: https://www.kut.org/crime-justice/2026-09-26/austin-texas-tx-city-council-candidate-arrested-ice-protest",
@@ -126,11 +150,11 @@
         "closed to our tools: https://www.statesman.com/news/local/article/austin-city-council-runoff-results-22571225.php",
         "closed to our tools: https://ballotpedia.org/Misael_Ramos",
         "closed to our tools: https://cbsaustin.com/news/local/misael-ramos-campaign-calls-austin-city-council-district-1-runoff",
-        "closed to our tools: https://www.kut.org/politics/2026-10-16/austin-city-council-district-1-candidates-election-2026",
         "closed to our tools: https://www.statesman.com/news/politics/elections/local/article/austin-council-district-1-election-2026-22433655.php",
-        "closed to our tools: https://www.kut.org/austin/2026-12-12/austin-city-council-runoff-election-2026"
+        "closed to our tools: https://www.kut.org/austin/2026-12-12/austin-city-council-runoff-election-2026",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T16:09:17.796Z",
       "by": "late additions step 41"
     },

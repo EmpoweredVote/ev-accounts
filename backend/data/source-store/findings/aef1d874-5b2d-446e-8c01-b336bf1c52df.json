@@ -1,6 +1,31 @@
 {
   "politician_id": "aef1d874-5b2d-446e-8c01-b336bf1c52df",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9c13ee34b85fa7b52ad83cd00cc98d339e6aaba0bb89cda7ce0d25d1e9be1785",
+      "kind": "own-words",
+      "url": "https://votetonynunez.com/#wp--skip-link--target",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Healthcare close to home: Protect emergency and essential care, strengthen coordination, and expand services.",
+      "note": "Own campaign site, as a candidate for the county board. It is about local care. Health insurance is not named. The page has no date and was read on 2027-01-01. Page opened with a person present.",
+      "subjects": [
+        "access to health care"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/f9dba91244799b533edf271d2be7e5c7bcb808793a4aa01b4dccf378ef528576",
+          "sha256": "f9dba91244799b533edf271d2be7e5c7bcb808793a4aa01b4dccf378ef528576"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "school-vouchers",
@@ -307,17 +332,13 @@
         "local-record documents: this place is not covered",
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
-        "real lead: an own campaign website is closed to our tools",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://santacruzlocal.org/election/2026-jun-02/supervisor-d4/",
         "closed to our tools: https://santacruzlocal.org/2026/06/02/election-results-santa-cruz-county-board-of-supervisors-district-4/",
         "closed to our tools: https://santacruzlocal.org/election/supervisor-d4/",
         "closed to our tools: https://VoteTonyNunez.com",
-        "closed to our tools: https://votetonynunez.com/news/",
         "closed to our tools: https://ballotpedia.org/Tony_Nunez_(Santa_Cruz_County_Board_of_Supervisors_District_4,_California,_candidate_2026)",
-        "closed to our tools: https://votetonynunez.com/"
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-02T01:56:52.980Z",
       "by": "late additions, step 50: search for own words and acts"
     },

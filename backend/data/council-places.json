@@ -280,7 +280,7 @@
 {"id": "place:1224000", "name": "City of Fort Lauderdale", "state": "FL", "site": "https://www.fortlauderdale.gov/Government/City-Commission", "systems": [{"system": "legistar", "client": "fortlauderdale", "base": "https://fortlauderdale.legistar.com/Calendar.aspx", "confirmed": "its calendar page is headed \"City of Fort Lauderdale - Calendar\""}]},
 {"id": "place:1245000", "name": "City of Miami", "state": "FL", "site": "https://www.miami.gov/Home", "systems": [{"system": "legistar", "client": "miamifl", "base": "https://miamifl.legistar.com/Calendar.aspx", "confirmed": "its calendar page is headed \"City of Miami - Calendar\""}, {"system": "iqm2", "base": "https://miamifl.iqm2.com/Citizens/Default.aspx", "confirmed": "linked from its own website"}]},
 {"id": "place:1270600", "name": "City of Tallahassee", "state": "FL", "systems": []},
-{"id": "body:clay-county-school-district-fl", "name": "Clay County School District", "state": "FL", "kind": "school", "site": "https://www.oneclay.net/o/ccds/page/school-board", "systems": [{"system": "boarddocs", "base": "https://go.boarddocs.com/fl/myoneclay/Board.nsf/Public", "confirmed": "linked from its own website"}]},
+{"id": "body:clay-county-school-district-fl", "name": "Clay County School District", "state": "FL", "kind": "school", "site": "https://www.oneclay.net/o/ccds/page/school-board", "systems": []},
 {"id": "body:escambia-county-school-district-fl", "name": "Escambia County School District", "state": "FL", "kind": "school", "systems": []},
 {"id": "county:12073", "name": "Leon County", "state": "FL", "site": "https://cms.leoncountyfl.gov/", "systems": []},
 {"id": "county:12081", "name": "Manatee County", "state": "FL", "site": "https://www.manateepao.gov/", "systems": []},

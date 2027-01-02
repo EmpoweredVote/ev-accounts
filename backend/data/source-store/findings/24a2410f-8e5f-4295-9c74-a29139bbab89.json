@@ -599,6 +599,54 @@
         "fetched_at": "2026-12-30T23:33:57Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9aaac6e22d46ca28a3bd22510dd698de14b69178c5cc996eeb7eed17eab0fd39",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/politics/articles/meet-candidates-nc-senate-district-090251792.html",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "Families need care they can reach, providers they can see and bills they can afford. I helped pass the 2023 law that covers more than 650,000 North Carolinians, and this budget funds Medicaid in full.",
+      "note": "Written answer to a newspaper's question on access to health care, as a senator who ran again. The 2023 law widened Medicaid in North Carolina to more adults with low incomes. Page opened with a person present.",
+      "subjects": [
+        "Medicaid"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d58985ac416330b530378af5a3ad3f27c875b313a7918c6a85a64b01e2b4d6cf",
+          "sha256": "d58985ac416330b530378af5a3ad3f27c875b313a7918c6a85a64b01e2b4d6cf"
+        }
+      }
+    },
+    {
+      "id": "4a7a9cb0578d371b6e80d9f04be96d4cb75721d765d981fa84d17cb30c754c48",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/politics/articles/meet-candidates-nc-senate-district-090251792.html",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "Health care: more competition and fewer barriers to new providers, so families have choices and lower bills.",
+      "note": "Written answer to a newspaper's question on the cost of living, as a senator who ran again. Health insurance is not named. Page opened with a person present.",
+      "subjects": [
+        "health care costs"
+      ],
+      "topic_keys": [
+        "healthcare"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/d58985ac416330b530378af5a3ad3f27c875b313a7918c6a85a64b01e2b4d6cf",
+          "sha256": "d58985ac416330b530378af5a3ad3f27c875b313a7918c6a85a64b01e2b4d6cf"
+        }
+      }
     }
   ],
   "searches": [
@@ -711,9 +759,10 @@
       "places": [
         "search 1 \"What has Michael V. Lee of North Carolina state senate said about health insurance and the Affordable Care Act?\": finished",
         "search 2 \"Michael V. Lee North Carolina state senate official website issues health care\": finished",
-        "18 pages listed, 12 opened and read, 6 not opened (closed to our tools, gone or empty)"
+        "18 pages listed, 12 opened and read, 6 not opened (closed to our tools, gone or empty)",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 2,
       "at": "2026-12-30T03:20:38Z",
       "by": "healthcare Stage 5 steps 17 to 29 search"
     },

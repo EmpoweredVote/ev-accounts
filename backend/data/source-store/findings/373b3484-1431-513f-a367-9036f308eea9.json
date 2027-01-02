@@ -1,6 +1,32 @@
 {
   "politician_id": "373b3484-1431-513f-a367-9036f308eea9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7a00519734aaf9381a33e107382177c1685723e44825ecce7dd91f6268394ab6",
+      "kind": "own-words",
+      "url": "https://www.youarecurrent.com/2026/09/23/qa-meet-the-candidates-for-hamilton-county-circuit-court-clerk/",
+      "date": "2026-09-23",
+      "date_precision": "day",
+      "passage": "Approachable court services, accessible elections and accountable government. I want every resident treated with dignity, every eligible voter given a fair opportunity to participate and the clerk’s office to operate with accuracy, transparency and efficiency.",
+      "note": "Answer to a newspaper's question on what makes this candidate the best choice, as a candidate for clerk of Hamilton County, Indiana. Proof of identity or citizenship is not named. Page opened with a person present.",
+      "subjects": [
+        "elections",
+        "access to voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 81 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:28:44.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/fdb5444a8a7718cb38f7730dd3204e74485e86229f0c8cb9c70fd82fd67a1536",
+          "sha256": "fdb5444a8a7718cb38f7730dd3204e74485e86229f0c8cb9c70fd82fd67a1536"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -292,15 +318,13 @@
         "no earlier vote in a legislature, council or board found on file",
         "this office casts no votes: only own words and acts of the office can count",
         "namesake left out: a candidate for the Indiana Senate in the primary of May 2026 with this name",
-        "real lead: a newspaper's questions to the candidates for clerk are closed to our tools",
-        "no own words on this topic found on a page our tools may read",
-        "closed to our tools: https://www.youarecurrent.com/2026/09/23/qa-meet-the-candidates-for-hamilton-county-circuit-court-clerk/",
         "closed to our tools: https://youarecurrent.com/2026/11/16/newly-elected-hamilton-county-clerk-optimistic-about-the-future/",
         "closed to our tools: https://www.youarecurrent.com/2026/07/11/hamilton-county-democratic-party-announces-new-candidates/",
         "closed to our tools: https://www.in.gov/sos/elections/files/IEC-Meeting-Minutes-April-8,-2026.pdf",
-        "closed to our tools: https://www.yahoo.com/news/articles/indiana-attorney-general-involved-ballot-110031215.html"
+        "closed to our tools: https://www.yahoo.com/news/articles/indiana-attorney-general-involved-ballot-110031215.html",
+        "a page that is closed to our tools was opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T16:09:17.820Z",
       "by": "late additions step 41"
     },

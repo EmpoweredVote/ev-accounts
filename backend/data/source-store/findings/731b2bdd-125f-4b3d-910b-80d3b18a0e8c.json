@@ -1,6 +1,31 @@
 {
   "politician_id": "731b2bdd-125f-4b3d-910b-80d3b18a0e8c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1de5ec6d2a7235351dbeb865a98d67e09f6f6abc19ec10b678616bac914a291a",
+      "kind": "own-words",
+      "url": "https://votestrada.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Expand School Choice Empower families with the freedom to choose the school, public, charter, private, or homeschool, that fits their child best.",
+      "note": "own words on public money for private school (step 57)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 57",
+        "fetched_at": "2027-01-02T03:33:37Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/7ef2c5dd7e67a2b206362e1ba90a459aae86664ae55fa777e72a0d110cdb1d26",
+          "sha256": "7ef2c5dd7e67a2b206362e1ba90a459aae86664ae55fa777e72a0d110cdb1d26"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

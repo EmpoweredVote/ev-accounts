@@ -20,6 +20,31 @@
         "fetched_at": "2027-01-01T20:31:00.337Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "90275e2be37fd834da9322b90e94bc2ff7ee15452dd4c0d72583840946a21908",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/politics/articles/meet-candidates-nc-house-district-090501262.html",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "What do you view as the role of government in everyday Gaston County residents' lives? Carver: To use taxpayer money to feed the hungry, house the homeless, and train those who need to learn a trade.",
+      "note": "First a newspaper's question to candidates, then the written answer, as a candidate for the North Carolina House. Page opened with a person present.",
+      "subjects": [
+        "homelessness",
+        "role of government"
+      ],
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "provenance": {
+        "fetched_by": "late additions, step 82 (pages opened with the runner present)",
+        "fetched_at": "2027-01-02T03:52:28.000Z",
+        "method": "hand-saved",
+        "saved_copy": {
+          "path": "saved-pages/3cf269c56904ccdbfdfaf36edaa90243ab253f1f207dbb3c42d739dedaf3043a",
+          "sha256": "3cf269c56904ccdbfdfaf36edaa90243ab253f1f207dbb3c42d739dedaf3043a"
+        }
+      }
     }
   ],
   "searches": [
@@ -250,12 +275,11 @@
         "no earlier vote in a legislature, council or board found on file",
         "takes office in January 2027, so there are no votes in this office yet",
         "namesake left out: Todd Carver",
-        "no own words on this topic found on a page our tools may read",
         "closed to our tools: https://ballotpedia.org/Mark_Carver",
-        "closed to our tools: https://www.yahoo.com/news/politics/articles/meet-candidates-nc-house-district-090501262.html",
-        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-11-03/north-carolina-state-house-109-general-election"
+        "closed to our tools: https://votes.decisiondeskhq.com/races/2026-11-03/north-carolina-state-house-109-general-election",
+        "a page opened with a person present on 2027-01-01; its words on this topic are filed"
       ],
-      "found": 0,
+      "found": 1,
       "at": "2027-01-01T20:31:00.338Z",
       "by": "late additions, step 46 (Haiku web search; saved pages; legislature data)"
     },

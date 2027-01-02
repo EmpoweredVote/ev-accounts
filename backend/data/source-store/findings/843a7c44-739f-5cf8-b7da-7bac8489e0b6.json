@@ -19,7 +19,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.322Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eb0ffdc57b5a09d9a97c56c22b705ea2148565ee92bc328f6827221cd19ddd28",
+          "sha256": "eb0ffdc57b5a09d9a97c56c22b705ea2148565ee92bc328f6827221cd19ddd28"
+        }
       }
     },
     {
@@ -40,7 +44,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.322Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ab3813a09e13a26c7083c5f8be12dad010350c7f3f30bece9b40570fae045960",
+          "sha256": "ab3813a09e13a26c7083c5f8be12dad010350c7f3f30bece9b40570fae045960"
+        }
       }
     },
     {
@@ -63,7 +71,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.322Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ab3813a09e13a26c7083c5f8be12dad010350c7f3f30bece9b40570fae045960",
+          "sha256": "ab3813a09e13a26c7083c5f8be12dad010350c7f3f30bece9b40570fae045960"
+        }
       }
     },
     {
@@ -85,7 +97,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.322Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/db6f91a7815a2c04bee41b1f025a90f660817627507f9ec75717d03d6796c18a",
+          "sha256": "db6f91a7815a2c04bee41b1f025a90f660817627507f9ec75717d03d6796c18a"
+        }
       }
     },
     {
@@ -106,7 +122,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.323Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/eb0ffdc57b5a09d9a97c56c22b705ea2148565ee92bc328f6827221cd19ddd28",
+          "sha256": "eb0ffdc57b5a09d9a97c56c22b705ea2148565ee92bc328f6827221cd19ddd28"
+        }
       }
     },
     {
@@ -127,7 +147,11 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.323Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/ab3813a09e13a26c7083c5f8be12dad010350c7f3f30bece9b40570fae045960",
+          "sha256": "ab3813a09e13a26c7083c5f8be12dad010350c7f3f30bece9b40570fae045960"
+        }
       }
     },
     {
@@ -147,7 +171,35 @@
       "provenance": {
         "fetched_by": "late additions, step 46 (Haiku web search; saved pages; legislature data)",
         "fetched_at": "2027-01-01T20:31:00.323Z",
-        "method": "webfetch"
+        "method": "webfetch",
+        "saved_copy": {
+          "path": "saved-pages/db6f91a7815a2c04bee41b1f025a90f660817627507f9ec75717d03d6796c18a",
+          "sha256": "db6f91a7815a2c04bee41b1f025a90f660817627507f9ec75717d03d6796c18a"
+        }
+      }
+    },
+    {
+      "id": "cc1a86e536f6f4d8a79371c0af96fd88ae2eea9df22323002f84b991922dd1fe",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections-news/candidate-questionnaire-evonne-hopkins-nc-house-district-35",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "No, I do not support the expansion of the Opportunity Scholarship. Hard earned taxpayer dollars should not be funneled into private schools with no accountability or standards for education, especially when our public schools are underfunded. Families have every right to choose to send their children to private schools, but that does not mean that taxpayers should pay for it.",
+      "note": "own words on public money for private school (step 57)",
+      "subjects": [
+        "public money for private school"
+      ],
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "provenance": {
+        "fetched_by": "school-vouchers Stage 5 step 57",
+        "fetched_at": "2027-01-02T03:33:37Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": "saved-pages/d2ee89e7122ee9871092fa4eae021cb503410239a14caa2a20d43c204a492215",
+          "sha256": "d2ee89e7122ee9871092fa4eae021cb503410239a14caa2a20d43c204a492215"
+        }
       }
     }
   ],
